@@ -1,0 +1,201 @@
+{
+  "case_id": "case_100",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "timestamp": "2026-12-12T19:08:05.589009+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8583,
+  "output_tokens": 1417,
+  "total_tokens": 10000,
+  "latency_ms": 3699.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8583,
+      "output_tokens": 1417,
+      "latency_ms": 3699.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_494",
+      "ad-limit_495",
+      "ad_127",
+      "ad_128",
+      "ad_129",
+      "ad_130",
+      "ad_183",
+      "ad_208",
+      "ad_209",
+      "case_100",
+      "delivery_2378",
+      "delivery_2379",
+      "delivery_2380",
+      "outcome-report_4992",
+      "outcome-report_4994",
+      "outcome-report_4996",
+      "scope_1383",
+      "scope_1384",
+      "secondary-report_2389",
+      "secondary-report_2390",
+      "secondary-report_2391"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "allocation_usd": 95
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1384"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_129",
+        "scope": {
+          "scope_id": "scope_1383"
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1384"
+        },
+        "spend_usd": 661.71,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "element": "video opening",
+        "reference": "00:00–00:02",
+        "proposed_change": "Isolate the first-flavor shot to feature a single Creme Bar variant prominently in the opening seconds.",
+        "reason": "Draft creative question tests whether an isolated first-flavor shot can improve qualified orders while maintaining compliance with substitution rate limits.",
+        "source_id": "ad_127"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard multi-flavor opening featuring Salted Caramel and Alfajores",
+          "B: Isolated single-flavor opening shot highlighting an individual Creme Bar"
+        ],
+        "varied": [
+          "opening visual focus"
+        ],
+        "held_fixed": [
+          "target audience",
+          "channel",
+          "CTA",
+          "duration"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Proceed with testing once approved if estimated cost does not exceed available unallocated testing budget."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_100",
+        "detail": "Campaign allocation split and creative test query regarding isolated first-flavor shots."
+      },
+      {
+        "source_id": "scope_1383",
+        "detail": "Northeast market scope capped by ad limit ad-limit_494 at $95."
+      },
+      {
+        "source_id": "scope_1384",
+        "detail": "Midwest market scope allocated $65 to ad_128."
+      },
+      {
+        "source_id": "ad-limit_494",
+        "detail": "Spend clearance limit for ad_127 in scope_1383."
+      },
+      {
+        "source_id": "ad-limit_495",
+        "detail": "Spend clearance limit for ad_128 in scope_1384."
+      }
+    ],
+    "rationale": "Split the $160 budget across the two approved markets by allocating $95 to ad_127 in the Northeast (scope_1383) to match its active ad limit and $65 to ad_128 in the Midwest (scope_1384). Alternative ad_129 is excluded due to failing the secondary substitution rate limit of 10%. The proposed creative comparison testing an isolated first-flavor shot is awaiting approval and should not affect today's spend since unallocated budget is zero."
+  }
+}

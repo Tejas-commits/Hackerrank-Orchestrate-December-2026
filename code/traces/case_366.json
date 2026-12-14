@@ -1,0 +1,210 @@
+{
+  "case_id": "case_366",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "timestamp": "2026-12-12T19:22:10.559489+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 17563,
+  "output_tokens": 2538,
+  "total_tokens": 20101,
+  "latency_ms": 6239.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8164,
+      "output_tokens": 1192,
+      "latency_ms": 3030.9,
+      "validation_errors": [
+        "decision_metrics ('ad_28', 'scope_517') primary.status='confirmed', expected 'pending'.",
+        "decision_metrics ('ad_28', 'scope_517') secondary.value=8.22, expected 7.87.",
+        "decision_metrics_json missing required deterministic pairs: [('ad_28', 'scope_518')]",
+        "evidence_refs_json[0] missing non-empty 'detail'.",
+        "evidence_refs_json[1] missing non-empty 'detail'.",
+        "evidence_refs_json[2] missing non-empty 'detail'.",
+        "evidence_refs_json[3] missing non-empty 'detail'.",
+        "evidence_refs_json[4] missing non-empty 'detail'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9399,
+      "output_tokens": 1346,
+      "latency_ms": 3208.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_106",
+      "ad_151",
+      "ad_152",
+      "ad_196",
+      "ad_197",
+      "ad_28",
+      "ad_29",
+      "ad_30",
+      "ad_31",
+      "case_366",
+      "delivery_1101",
+      "delivery_1102",
+      "delivery_1103",
+      "outcome-report_2290",
+      "outcome-report_2291",
+      "outcome-report_2294",
+      "scope_517",
+      "scope_518",
+      "secondary-report_1170",
+      "secondary-report_1171",
+      "secondary-report_1172"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_517"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 73,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_517"
+        },
+        "spend_usd": 518.6,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_517"
+        },
+        "spend_usd": 615.8,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_518"
+        },
+        "spend_usd": 259.3,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 25.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "element": "ad copy",
+        "reference": "Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan. Review the terms before transferring your numbers.",
+        "proposed_change": "Rewrite copy to emphasize immediate household qualification steps and clear porting guidelines for four active lines.",
+        "reason": "Account note specifies recommending a follow-up creative test for ad_28 only if the current cohort has a settled count of zero.",
+        "source_id": "case_366"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_28 original copy",
+          "B: ad_28 revised household qualification copy"
+        ],
+        "varied": [
+          "ad copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "scope_id",
+          "budget"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 73,
+        "fits_budget": true,
+        "decision_rule": "Test ad_28 follow-up creative since current cohort outcome count is pending/zero settled."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_366",
+        "detail": "Account note specifies recommending a follow-up creative test for ad_28 when the launch cohort has a settled count of zero."
+      },
+      {
+        "source_id": "scope_517",
+        "detail": "Target scope for Dallas-Fort Worth on Instagram mobile iOS for households pricing four lines."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Ad variant ad_28 showing pending primary outcome status under scope_517."
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Ad variant ad_29 showing a confirmed cost per outcome of 10.26 USD under scope_517."
+      },
+      {
+        "source_id": "ad-limit_106",
+        "detail": "Current approved spending ceiling of 72.00 USD for ad_29 under scope_517."
+      }
+    ],
+    "rationale": "We commit the maximum allowed USD 72 to the performing ad variant ad_29 under scope_517, leaving USD 73 unallocated from the USD 145 budget. Because ad_28 has a pending or zero-settled qualifying outcome count for the current cohort, we propose a follow-up creative test for ad_28 as instructed by the account note."
+  }
+}

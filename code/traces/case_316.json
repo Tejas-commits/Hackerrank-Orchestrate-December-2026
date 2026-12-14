@@ -1,0 +1,182 @@
+{
+  "case_id": "case_316",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "timestamp": "2026-12-12T19:19:10.074284+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6893,
+  "output_tokens": 1107,
+  "total_tokens": 8000,
+  "latency_ms": 2561.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6893,
+      "output_tokens": 1107,
+      "latency_ms": 2561.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 4,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_149",
+      "ad_150",
+      "ad_210",
+      "ad_211",
+      "ad_24",
+      "ad_25",
+      "ad_26",
+      "ad_27",
+      "case_316",
+      "delivery_1604",
+      "delivery_1605",
+      "delivery_1606",
+      "delivery_1607",
+      "outcome-report_3373",
+      "outcome-report_3375",
+      "outcome-report_3377",
+      "outcome-report_3379",
+      "scope_840",
+      "scope_841",
+      "scope_842",
+      "scope_843",
+      "secondary-report_1673",
+      "secondary-report_1674",
+      "secondary-report_1675",
+      "secondary-report_1676"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_843"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_840"
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 115,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_841"
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_842"
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_843"
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_316",
+        "detail": "Campaign context and objective for Postman guide downloads."
+      },
+      {
+        "source_id": "scope_843",
+        "detail": "Canada desktop scope delivering efficient qualifying outcomes within limits."
+      },
+      {
+        "source_id": "scope_840",
+        "detail": "US mobile scope with zero remaining allocatable budget."
+      }
+    ],
+    "rationale": "The next spend is backed by the most efficient qualified delivery in scope_843 using ad_25, achieving a cost per outcome of USD 2.57 and meeting the secondary delivery failure limit. Scope_840 has reached its max spend limit of USD 0.0, and scope_842 is ineligible. Therefore, the entire available budget of USD 140 is allocated to scope_843."
+  }
+}

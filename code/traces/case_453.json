@@ -1,0 +1,186 @@
+{
+  "case_id": "case_453",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "timestamp": "2026-12-12T19:29:04.199756+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 10825,
+  "output_tokens": 2143,
+  "total_tokens": 12968,
+  "latency_ms": 9533.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4865,
+      "output_tokens": 1174,
+      "latency_ms": 6381.5,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5960,
+      "output_tokens": 969,
+      "latency_ms": 3151.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_100",
+      "ad_174",
+      "ad_97",
+      "ad_98",
+      "ad_99",
+      "case_453",
+      "delivery_1163",
+      "delivery_1164",
+      "delivery_1165",
+      "outcome-report_2431",
+      "outcome-report_2433",
+      "outcome-report_2435",
+      "scope_558",
+      "scope_559",
+      "secondary-report_1232",
+      "secondary-report_1233",
+      "secondary-report_1234"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_558"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_558"
+        },
+        "spend_usd": 652.8,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_558"
+        },
+        "spend_usd": 652.8,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_559"
+        },
+        "spend_usd": 816,
+        "qualifying_outcomes": 216,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "ad_copy",
+        "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "proposed_change": "Update copy to emphasize app-exclusive benefits and retention-focused messaging to lower uninstall rates.",
+        "reason": "Ad 97 currently exceeds the 10% uninstall rate limit (11%) despite having a lower cost per outcome than Ad 98.",
+        "source_id": "ad_97"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current Ad 97 copy",
+          "B: Revised retention-focused copy"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test if copy refinement can bring Ad 97's uninstall rate below 10% while maintaining its superior cost per outcome."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_453",
+        "detail": "Client requires fulfilled first app orders while capping seven-day uninstall rate at 10%."
+      },
+      {
+        "source_id": "scope_558",
+        "detail": "Targeting Colorado mobile shoppers on iOS."
+      }
+    ],
+    "rationale": "Ad 98 is the only eligible creative in scope 558 that meets the 10% uninstall rate limit, so the full $130 budget is allocated there. Ad 97 performs better on cost but fails the secondary metric, necessitating a creative copy test to improve retention before further investment. The proposed test is budget-neutral and ready for implementation when additional funds are available."
+  }
+}

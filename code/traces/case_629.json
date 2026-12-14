@@ -1,0 +1,166 @@
+{
+  "case_id": "case_629",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-23",
+  "timestamp": "2026-12-12T19:43:18.723682+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 12804,
+  "output_tokens": 1746,
+  "total_tokens": 14550,
+  "latency_ms": 8758.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5955,
+      "output_tokens": 890,
+      "latency_ms": 2785.3,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6849,
+      "output_tokens": 856,
+      "latency_ms": 5972.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_484",
+      "ad-limit_486",
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80",
+      "case_629",
+      "delivery_1955",
+      "delivery_1956",
+      "outcome-report_4109",
+      "outcome-report_4111",
+      "scope_1077",
+      "scope_1078",
+      "secondary-report_2024",
+      "secondary-report_2025"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1078"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1077"
+        },
+        "spend_usd": 290.96,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1078"
+        },
+        "spend_usd": 290.96,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "video opening",
+        "reference": "00:00–00:05",
+        "proposed_change": "Introduce a 5-second interior walk-through of the Kangoo E-Tech cargo space.",
+        "reason": "Current static imagery (ad_76) lacks interior context; a video opening focusing on utility may improve conversion rates in the West Midlands.",
+        "source_id": "ad_76"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current static image (ad_76)",
+          "B: New video creative highlighting Kangoo E-Tech interior features"
+        ],
+        "varied": [
+          "media_type"
+        ],
+        "held_fixed": [
+          "audience",
+          "region",
+          "cta"
+        ],
+        "estimated_cost_usd": 78,
+        "available_for_test_usd": 78,
+        "fits_budget": true,
+        "decision_rule": "If B achieves a lower cost_per_outcome than A while maintaining a no-show rate <= 18%, scale B in the next cycle."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_484",
+        "detail": "Scope 1077 is currently restricted to 0 spend until 2026-04-28."
+      },
+      {
+        "source_id": "ad-limit_486",
+        "detail": "Scope 1078 has an approved backup capacity of 77 USD."
+      }
+    ],
+    "rationale": "Due to current operational restrictions in Greater London (scope_1077), we are limited to the West Midlands (scope_1078) for immediate spend. We have allocated the full 77 USD capacity to ad_76 and proposed a test for the remaining 78 USD to evaluate video creative performance against the current static baseline before the next appointment release."
+  }
+}

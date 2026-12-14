@@ -1,0 +1,130 @@
+{
+  "case_id": "case_62",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-07",
+  "timestamp": "2026-12-12T19:06:03.252045+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8540,
+  "output_tokens": 762,
+  "total_tokens": 9302,
+  "latency_ms": 2182.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8540,
+      "output_tokens": 762,
+      "latency_ms": 2182.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_138",
+      "ad-limit_140",
+      "ad_135",
+      "ad_136",
+      "ad_137",
+      "ad_138",
+      "ad_185",
+      "ad_186",
+      "ad_206",
+      "ad_207",
+      "case_62",
+      "delivery_1345",
+      "delivery_1346",
+      "outcome-report_2833",
+      "outcome-report_2835",
+      "scope_674",
+      "scope_675",
+      "secondary-report_1414",
+      "secondary-report_1415"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_675"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_674"
+        },
+        "spend_usd": 447.55,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.72,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_675"
+        },
+        "spend_usd": 447.55,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_138",
+        "detail": "Ad ad_135 in scope_674 has zero max spend due to updated operations approval limiting worker slots prior to the October 11 release."
+      },
+      {
+        "source_id": "ad-limit_140",
+        "detail": "Ad ad_136 in scope_675 has approved local backup capacity up to USD 62."
+      },
+      {
+        "source_id": "case_62",
+        "detail": "Campaign case context specifying budget constraints and operating cutoff rules."
+      }
+    ],
+    "rationale": "Ad ad_135 in scope_674 is capped at USD 0 spend due to active operations limits blocking worker slots until October 11, leaving ad_136 in scope_675 as the only eligible placement to receive the baseline allocation of USD 62. The remaining USD 63 is left unallocated as local capacity cannot be transferred across scopes."
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "case_id": "case_349",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "timestamp": "2026-12-12T19:21:07.022590+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6308,
+  "output_tokens": 936,
+  "total_tokens": 7244,
+  "latency_ms": 2405.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6308,
+      "output_tokens": 936,
+      "latency_ms": 2405.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_149",
+      "ad_150",
+      "ad_210",
+      "ad_211",
+      "ad_24",
+      "ad_25",
+      "ad_26",
+      "ad_27",
+      "case_349",
+      "delivery_1086",
+      "delivery_1087",
+      "delivery_1088",
+      "outcome-report_2256",
+      "outcome-report_2258",
+      "outcome-report_2261",
+      "scope_507",
+      "scope_508",
+      "secondary-report_2501",
+      "secondary-report_2502"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_507"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_507"
+        },
+        "spend_usd": 631.08,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": 77.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_507"
+        },
+        "spend_usd": 631.08,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": 80,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_508"
+        },
+        "spend_usd": 631.08,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 80,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_349",
+        "detail": "Campaign objective is to minimize cost per confirmed intended-guide download while maintaining an audited audience share of at least 80%."
+      },
+      {
+        "source_id": "scope_507",
+        "detail": "Eligible US scope where ad_25 meets the 80% secondary audience threshold."
+      },
+      {
+        "source_id": "scope_508",
+        "detail": "Ineligible DE scope with unavailable secondary metric status."
+      }
+    ],
+    "rationale": "Allocated the full USD 140 budget to ad_25 on scope_507, as it is the only eligible option meeting the required 80% intended audience share limit (80.0% vs ad_24's failing 77.5%). Ad variant ad_24 fails the secondary audience share constraint and cannot be funded."
+  }
+}

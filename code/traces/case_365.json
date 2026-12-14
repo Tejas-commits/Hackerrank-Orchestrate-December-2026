@@ -1,0 +1,129 @@
+{
+  "case_id": "case_365",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-06",
+  "timestamp": "2026-12-12T19:22:06.305345+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8057,
+  "output_tokens": 765,
+  "total_tokens": 8822,
+  "latency_ms": 2219.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8057,
+      "output_tokens": 765,
+      "latency_ms": 2219.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_297",
+      "ad-limit_299",
+      "ad_127",
+      "ad_128",
+      "ad_129",
+      "ad_130",
+      "ad_183",
+      "ad_208",
+      "ad_209",
+      "case_365",
+      "delivery_1662",
+      "delivery_1663",
+      "outcome-report_3495",
+      "outcome-report_3497",
+      "scope_877",
+      "scope_878",
+      "secondary-report_1731",
+      "secondary-report_1732"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_877"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_877"
+        },
+        "spend_usd": 1609.58,
+        "qualifying_outcomes": 336,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_878"
+        },
+        "spend_usd": 1609.58,
+        "qualifying_outcomes": 252,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_365",
+        "detail": "Campaign allocation request evaluating additional spend capacity for retained orders containing a featured Creme Bar."
+      },
+      {
+        "source_id": "ad-limit_297",
+        "detail": "Active ad limit for scope_877 allowing full allocation of 160.0 USD for ad_127 based on updated local retailer stock operations approval."
+      },
+      {
+        "source_id": "scope_877",
+        "detail": "Northeast scope eligible for tablet Instagram feed placement with a max spend of 160.0 USD."
+      }
+    ],
+    "rationale": "Allocated the full USD 160 budget to ad_127 in scope_877, matching the baseline allocation and adhering to active ad limit ad-limit_297. Scope_878 was excluded from additional funding to maximize efficiency given the superior cost per outcome of ad_127 (USD 4.79 vs USD 6.39)."
+  }
+}

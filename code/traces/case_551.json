@@ -1,0 +1,190 @@
+{
+  "case_id": "case_551",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-10",
+  "timestamp": "2026-12-12T19:37:04.901318+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 18282,
+  "output_tokens": 2112,
+  "total_tokens": 20394,
+  "latency_ms": 6349.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8601,
+      "output_tokens": 1161,
+      "latency_ms": 3385.7,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9681,
+      "output_tokens": 951,
+      "latency_ms": 2963.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_135",
+      "ad_136",
+      "ad_137",
+      "ad_138",
+      "ad_185",
+      "ad_186",
+      "ad_206",
+      "ad_207",
+      "case_551",
+      "delivery_1248",
+      "delivery_1249",
+      "delivery_1250",
+      "outcome-report_2618",
+      "outcome-report_2620",
+      "outcome-report_2622",
+      "scope_613",
+      "scope_614",
+      "secondary-report_1317",
+      "secondary-report_1318",
+      "secondary-report_1319"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_613"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_613"
+        },
+        "spend_usd": 307.74,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_613"
+        },
+        "spend_usd": 307.74,
+        "qualifying_outcomes": 51,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_614"
+        },
+        "spend_usd": 384.66,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "element": "video opening",
+        "reference": "00:00–00:03",
+        "proposed_change": "Incorporate a direct visual of the starter repository interface.",
+        "reason": "To improve the conversion rate while maintaining the current passing test failure rate of 10%.",
+        "source_id": "ad_136"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_136 video",
+          "B: ad_136 with modified opening showing starter repo interface"
+        ],
+        "varied": [
+          "video opening"
+        ],
+        "held_fixed": [
+          "ad_copy",
+          "cta",
+          "audience"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test if creative optimization can lower cost_per_outcome while keeping failure rate <= 12%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_551",
+        "detail": "Client requires first_exercise_test_failure_rate <= 12%."
+      },
+      {
+        "source_id": "scope_613",
+        "detail": "Only eligible scope for remaining budget."
+      }
+    ],
+    "rationale": "Ad 136 is the only creative currently meeting the 12% failure rate limit in the eligible Northeast scope. I have allocated the remaining $125 to ad 136 to continue driving compliant outcomes. A creative test is proposed to optimize the opening of ad 136 to improve performance, which is feasible as a zero-cost creative iteration."
+  }
+}

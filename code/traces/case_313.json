@@ -1,0 +1,200 @@
+{
+  "case_id": "case_313",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "timestamp": "2026-12-12T19:19:09.180340+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 9117,
+  "output_tokens": 1402,
+  "total_tokens": 10519,
+  "latency_ms": 3603.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9117,
+      "output_tokens": 1402,
+      "latency_ms": 3603.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_530",
+      "ad-limit_531",
+      "ad_170",
+      "ad_220",
+      "ad_221",
+      "ad_81",
+      "ad_82",
+      "ad_83",
+      "ad_84",
+      "case_313",
+      "delivery_2404",
+      "delivery_2405",
+      "delivery_2406",
+      "outcome-report_5044",
+      "outcome-report_5046",
+      "outcome-report_5048",
+      "scope_1403",
+      "scope_1404",
+      "secondary-report_2415",
+      "secondary-report_2416",
+      "secondary-report_2417"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1403"
+        },
+        "allocation_usd": 95
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1404"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1403"
+        },
+        "spend_usd": 1321.46,
+        "qualifying_outcomes": 322,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_84",
+        "scope": {
+          "scope_id": "scope_1403"
+        },
+        "spend_usd": 1321.46,
+        "qualifying_outcomes": 434,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 14.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1404"
+        },
+        "spend_usd": 1321.46,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "element": "video opening",
+        "reference": "00:00–00:04",
+        "proposed_change": "Introduce the ZIP delivery availability check before showcasing the basket example or delivery doorstep scene.",
+        "reason": "Tests whether front-loading the ZIP availability check reduces unqualified traffic and improves conversion efficiency.",
+        "source_id": "ad_81"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current creative sequence (doorstep/basket example first)",
+          "B: Proposed creative sequence (ZIP availability check before basket example)"
+        ],
+        "varied": [
+          "video opening sequence and framing order"
+        ],
+        "held_fixed": [
+          "target audience",
+          "CTA",
+          "overall audio/visual assets"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Evaluate whether placing the ZIP availability check first improves primary cost per outcome while keeping substitution rate within limits."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_313",
+        "detail": "Campaign request to split $160 across approved markets and assess whether the proposed creative comparison should affect today's spend."
+      },
+      {
+        "source_id": "ad-limit_530",
+        "detail": "Active ad limit restricting ad_81 on scope_1403 to $95.00 spend clearance."
+      },
+      {
+        "source_id": "ad-limit_531",
+        "detail": "Active ad limit restricting ad_82 on scope_1404 to $90.00 spend clearance."
+      },
+      {
+        "source_id": "ad_81",
+        "detail": "Confirmed compliant performance on scope_1403 with meeting substitution limit."
+      },
+      {
+        "source_id": "ad_82",
+        "detail": "Confirmed compliant performance on scope_1404 with meeting substitution limit."
+      }
+    ],
+    "rationale": "We split the $160 budget across the two approved markets by allocating $95 to ad_81 in Atlanta (scope_1403) and $65 to ad_82 in Chicago (scope_1404), respecting active ad spending limits and compliance rules. The proposed creative comparison regarding the ZIP availability check should not affect today's spend because the test is currently awaiting approval and unallocated budget is $0, meaning it does not fit the active testing budget constraints."
+  }
+}

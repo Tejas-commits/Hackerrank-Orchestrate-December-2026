@@ -1,0 +1,169 @@
+{
+  "case_id": "case_293",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "timestamp": "2026-12-12T19:18:07.386861+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10736,
+  "output_tokens": 1009,
+  "total_tokens": 11745,
+  "latency_ms": 2636.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10736,
+      "output_tokens": 1009,
+      "latency_ms": 2636.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 2,
+    "valid_source_ids": [
+      "ad-limit_16",
+      "ad_12",
+      "ad_13",
+      "ad_14",
+      "ad_146",
+      "ad_15",
+      "ad_16",
+      "ad_17",
+      "ad_192",
+      "ad_193",
+      "case_293",
+      "delivery_756",
+      "delivery_757",
+      "delivery_758",
+      "outcome-report_1511",
+      "outcome-report_1513",
+      "outcome-report_1515",
+      "scope_291",
+      "scope_292",
+      "secondary-report_825",
+      "secondary-report_826",
+      "secondary-report_827",
+      "video-segment_445",
+      "video-segment_446"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_291"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_292"
+        },
+        "allocation_usd": 58
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_291"
+        },
+        "spend_usd": 105,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 30,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 12.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_291"
+        },
+        "spend_usd": 105,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 23,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_292"
+        },
+        "spend_usd": 105,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 18,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_293",
+        "detail": "Booked the two-market bundle option allocating $62 to Seattle ad_13 and $58 to Boston ad_12, matching the $120 total budget and satisfying the 10% uninstall rate limit."
+      },
+      {
+        "source_id": "ad-limit_16",
+        "detail": "Ad limit on Seattle scope for ad_13 permits up to $62 spend."
+      },
+      {
+        "source_id": "scope_291",
+        "detail": "Seattle target scope meeting eligibility."
+      },
+      {
+        "source_id": "scope_292",
+        "detail": "Boston target scope meeting eligibility."
+      }
+    ],
+    "rationale": "We book the two-market bundle option allocating $62 to Seattle (ad_13) and $58 to Boston (ad_12) for a total of $120. This satisfies the budget exactly, adheres to the $62 Seattle ad cap, and meets the 10% secondary uninstall rate limit across both markets."
+  }
+}

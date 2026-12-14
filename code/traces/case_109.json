@@ -1,0 +1,161 @@
+{
+  "case_id": "case_109",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "timestamp": "2026-12-12T19:08:07.310929+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 4026,
+  "output_tokens": 1050,
+  "total_tokens": 5076,
+  "latency_ms": 2790.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 4026,
+      "output_tokens": 1050,
+      "latency_ms": 2790.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_79",
+      "ad_162",
+      "ad_163",
+      "ad_58",
+      "ad_59",
+      "ad_60",
+      "ad_61",
+      "ad_62",
+      "case_109",
+      "delivery_871",
+      "delivery_872",
+      "delivery_873",
+      "outcome-report_1760",
+      "outcome-report_1762",
+      "outcome-report_1764",
+      "scope_366",
+      "scope_367",
+      "secondary-report_940",
+      "secondary-report_941",
+      "secondary-report_942"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "spend_usd": 271.52,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "spend_usd": 322.44,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_367"
+        },
+        "spend_usd": 135.76,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 16.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "element": "ad copy",
+        "reference": "Schedule a test post\nOpen on the calendar",
+        "proposed_change": "Update ad_58 copy to match ad_61 or ad_62 by explicitly clarifying the two-channel preview and checklist steps to improve initial conversion outcomes.",
+        "reason": "Ad ad_58 has a settled count of zero qualifying outcomes, satisfying the account note requirement for revision and follow-up testing.",
+        "source_id": "case_109"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_109",
+        "id": "case_109",
+        "detail": "Account note confirms a follow-up creative test for ad_58 since the current cohort has a settled count of zero."
+      },
+      {
+        "source_id": "ad-limit_79",
+        "id": "ad-limit_79",
+        "detail": "Approved delivery ceiling for ad_61 under scope_366 is set at USD 67."
+      }
+    ],
+    "rationale": "Following the baseline allocations and constraints, we commit USD 67 to ad_61 under scope_366 while keeping USD 68 unallocated. Because ad_58 has a settled count of zero qualifying outcomes in scope_366, we recommend revising its creative copy per the account note conditions."
+  }
+}

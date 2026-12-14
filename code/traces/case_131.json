@@ -1,0 +1,187 @@
+{
+  "case_id": "case_131",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "timestamp": "2026-12-12T19:09:12.421675+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5904,
+  "output_tokens": 1282,
+  "total_tokens": 7186,
+  "latency_ms": 3737.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5904,
+      "output_tokens": 1282,
+      "latency_ms": 3737.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_06",
+      "ad_07",
+      "ad_08",
+      "ad_09",
+      "ad_10",
+      "ad_11",
+      "ad_145",
+      "case_131",
+      "delivery_2021",
+      "delivery_2022",
+      "delivery_2023",
+      "outcome-report_4246",
+      "outcome-report_4248",
+      "outcome-report_4250",
+      "scope_1125",
+      "scope_1126",
+      "secondary-report_2083",
+      "secondary-report_2084",
+      "secondary-report_2085"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "spend_usd": 815.2,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 200,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1125"
+        },
+        "spend_usd": 815.2,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 160,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1126"
+        },
+        "spend_usd": 960.2,
+        "qualifying_outcomes": 300,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 300,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "element": "offer tag and hook",
+        "reference": "ad_10",
+        "proposed_change": "Incorporate a bold, highly visible holiday discount callout tag similar to Best Buy's Garmin ad styling to establish an engaging promotional target.",
+        "reason": "Using Best Buy's peer creative approach (ad_10) provides a clear benchmark for setting high-impact engagement targets through prominent promotional value framing.",
+        "source_id": "ad_10"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard Target Apple Watch Creative (ad_09)",
+          "B: Peer-inspired Promotional Tag Creative (ad_10 style)"
+        ],
+        "varied": [
+          "Promotional value tag and engagement callout"
+        ],
+        "held_fixed": [
+          "Target branding",
+          "Scope scope_1125",
+          "Platform and placement"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Select the arm that achieves a higher net fulfilled Apple unit volume while keeping late fulfillment under 6%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_131",
+        "detail": "Campaign case reference for setting engagement targets and determining fulfilled Apple units."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Best performing eligible ad variant for scope_1125."
+      },
+      {
+        "source_id": "ad_10",
+        "detail": "Best Buy peer creative featuring a prominent holiday discount tag inspiring the upcoming creative test."
+      },
+      {
+        "source_id": "scope_1125",
+        "detail": "Eligible scope for budget allocation in the Twin Cities."
+      }
+    ],
+    "rationale": "Allocated the entire USD 125 budget to ad_09 in scope_1125 as it meets all eligibility criteria and delivers confirmed outcomes within safety limits. Best Buy's peer creative (ad_10) can be used as a structural reference to establish an engagement target by incorporating clear promotional value callouts in future creative tests. Client spend continues to make sense exclusively on eligible fulfilled units in scope_1125."
+  }
+}

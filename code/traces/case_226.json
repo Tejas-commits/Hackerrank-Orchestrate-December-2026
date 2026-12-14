@@ -1,0 +1,163 @@
+{
+  "case_id": "case_226",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "timestamp": "2026-12-12T19:14:13.877507+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6019,
+  "output_tokens": 1054,
+  "total_tokens": 7073,
+  "latency_ms": 2719.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6019,
+      "output_tokens": 1054,
+      "latency_ms": 2719.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80",
+      "case_226",
+      "delivery_972",
+      "delivery_973",
+      "delivery_974",
+      "outcome-report_1992",
+      "outcome-report_1994",
+      "outcome-report_1996",
+      "scope_433",
+      "scope_434",
+      "secondary-report_1041",
+      "secondary-report_1042",
+      "secondary-report_1043"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_433"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_433"
+        },
+        "spend_usd": 485.05,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_433"
+        },
+        "spend_usd": 485.05,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_434",
+          "max_spend_usd": null
+        },
+        "spend_usd": 606.3,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_226",
+        "detail": "Campaign request to allocate $155 optimizing for attended Kangoo E-Tech test drives while keeping dealer no-show rate at or below 18%."
+      },
+      {
+        "source_id": "scope_433",
+        "detail": "Eligible target scope in Greater London meeting criteria with a maximum spend of $155."
+      },
+      {
+        "source_id": "scope_434",
+        "detail": "Ineligible scope in West Midlands."
+      },
+      {
+        "source_id": "delivery_972",
+        "detail": "Funnel delivery tracking for ad variant ad_75 showing no-show rate violation (19%)."
+      },
+      {
+        "source_id": "delivery_973",
+        "detail": "Funnel delivery tracking for ad variant ad_76 confirming compliance with the <=18% no-show limit (16%)."
+      }
+    ],
+    "rationale": "Ad variant ad_76 is the only eligible creative in scope_433 that successfully meets the secondary limit constraint by keeping the dealer no-show rate at 16% (below the 18% cap). Although ad_75 has a lower cost per outcome, it violates the secondary no-show limit at 19%, rendering it ineligible. Therefore, the full $155 budget is allocated to ad_76."
+  }
+}

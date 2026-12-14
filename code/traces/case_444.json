@@ -1,0 +1,168 @@
+{
+  "case_id": "case_444",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-18",
+  "timestamp": "2026-12-12T19:27:19.167630+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 8156,
+  "output_tokens": 973,
+  "total_tokens": 9129,
+  "latency_ms": 3441.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8156,
+      "output_tokens": 973,
+      "latency_ms": 3441.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_350",
+      "ad-limit_351",
+      "ad_171",
+      "ad_172",
+      "ad_189",
+      "ad_190",
+      "ad_216",
+      "ad_217",
+      "ad_85",
+      "ad_86",
+      "ad_87",
+      "ad_88",
+      "ad_89",
+      "ad_90",
+      "ad_91",
+      "case_444",
+      "delivery_1727",
+      "delivery_1728",
+      "delivery_1729",
+      "outcome-report_3630",
+      "outcome-report_3632",
+      "outcome-report_3634",
+      "scope_925",
+      "scope_926",
+      "secondary-report_1796",
+      "secondary-report_1797",
+      "secondary-report_1798"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_925"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_926"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_925"
+        },
+        "spend_usd": 562.73,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_925"
+        },
+        "spend_usd": 562.73,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_926"
+        },
+        "spend_usd": 597.94,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_444",
+        "detail": "Performance deck identifies ad_85 as the top performer for first paid delivered eligible app orders in Hyderabad."
+      },
+      {
+        "source_id": "scope_925",
+        "detail": "Max spend limit of 60 USD applied for Hyderabad scope."
+      },
+      {
+        "source_id": "scope_926",
+        "detail": "Max spend limit of 35 USD applied for Pune scope."
+      }
+    ],
+    "rationale": "Ad_85 is the most efficient creative for the primary success metric in Hyderabad, so we have maintained its full allocation. Ad_86 remains the only eligible creative for Pune, and we have maintained its baseline allocation to support the campaign objective within scope limits. The remaining budget is held unallocated as no further eligible placements were identified."
+  }
+}

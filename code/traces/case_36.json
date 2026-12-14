@@ -1,0 +1,130 @@
+{
+  "case_id": "case_36",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "timestamp": "2026-12-12T19:05:01.951229+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5275,
+  "output_tokens": 801,
+  "total_tokens": 6076,
+  "latency_ms": 2662.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5275,
+      "output_tokens": 801,
+      "latency_ms": 2662.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_06",
+      "ad_07",
+      "ad_08",
+      "ad_09",
+      "ad_10",
+      "ad_11",
+      "ad_145",
+      "case_36",
+      "delivery_2372",
+      "delivery_2373",
+      "outcome-report_4980",
+      "outcome-report_4982",
+      "scope_1379",
+      "secondary-report_2383",
+      "secondary-report_2384"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "spend_usd": 1340.64,
+        "qualifying_outcomes": 280,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1379"
+        },
+        "spend_usd": 1340.64,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_36",
+        "detail": "Target campaign instruction to maximize contribution from retained eligible units using signed contribution per qualifying unit ($22 for ad_09 and $25 for ad_11)."
+      },
+      {
+        "source_id": "scope_1379",
+        "detail": "Target scope for Twin Cities on Instagram mobile supporting up to $125 spend."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Apple Watch Series 12 ad variant yielding 280 qualifying outcomes with a signed contribution of $22 per unit."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "AirPods Max 2 ad variant yielding 224 qualifying outcomes with a higher signed contribution of $25 per unit."
+      }
+    ],
+    "rationale": "To maximize net value based on signed contribution per qualifying unit, ad_11 is selected to lead as it yields $25 per qualifying unit compared to $22 for ad_09. The full remaining $125 budget block is allocated to ad_11 on scope_1379 while fully meeting the late gift fulfillment rate limit of 6.0%."
+  }
+}

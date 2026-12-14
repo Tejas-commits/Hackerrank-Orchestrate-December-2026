@@ -1,0 +1,189 @@
+{
+  "case_id": "case_580",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "timestamp": "2026-12-12T19:39:11.926769+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 18387,
+  "output_tokens": 2113,
+  "total_tokens": 20500,
+  "latency_ms": 7504.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8654,
+      "output_tokens": 1160,
+      "latency_ms": 3903.8,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9733,
+      "output_tokens": 953,
+      "latency_ms": 3601.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_170",
+      "ad_220",
+      "ad_221",
+      "ad_81",
+      "ad_82",
+      "ad_83",
+      "ad_84",
+      "case_580",
+      "delivery_1281",
+      "delivery_1282",
+      "delivery_1283",
+      "outcome-report_2693",
+      "outcome-report_2695",
+      "outcome-report_2697",
+      "scope_634",
+      "scope_635",
+      "secondary-report_1350",
+      "secondary-report_1351",
+      "secondary-report_1352"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_634"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_634"
+        },
+        "spend_usd": 1198.68,
+        "qualifying_outcomes": 204,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_634"
+        },
+        "spend_usd": 1198.68,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_635"
+        },
+        "spend_usd": 1498.32,
+        "qualifying_outcomes": 276,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_82",
+        "element": "video opening",
+        "reference": "00:00–00:03",
+        "proposed_change": "Test a variation that emphasizes the 'low prices' value proposition earlier in the opening sequence.",
+        "reason": "Ad 82 is the only creative meeting the substitution rate limit in scope_634, but has a higher cost per outcome than ad 81. Improving the hook may help lower the cost per outcome while maintaining the compliant substitution rate.",
+        "source_id": "ad_82"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_82 (Control)",
+          "B: ad_82 with optimized opening hook"
+        ],
+        "varied": [
+          "video opening sequence"
+        ],
+        "held_fixed": [
+          "CTA",
+          "copy",
+          "target audience"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test if the optimized opening reduces cost per outcome while keeping substitution rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_634",
+        "detail": "Target scope for Atlanta first-order shoppers."
+      },
+      {
+        "source_id": "ad_82",
+        "detail": "Only creative currently meeting the 10% substitution rate limit in scope_634."
+      }
+    ],
+    "rationale": "Ad 82 is the only creative currently compliant with the 10% substitution rate cap in the Atlanta scope, necessitating its continued use despite a higher cost per outcome. I have proposed a creative test to optimize the opening of ad 82 to improve efficiency, which is feasible within the current budget constraints."
+  }
+}

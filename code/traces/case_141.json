@@ -1,0 +1,162 @@
+{
+  "case_id": "case_141",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "timestamp": "2026-12-12T19:10:08.411272+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 12912,
+  "output_tokens": 1735,
+  "total_tokens": 14647,
+  "latency_ms": 4786.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6002,
+      "output_tokens": 847,
+      "latency_ms": 2421.7,
+      "validation_errors": [
+        "decision_metrics ('ad_102', 'scope_388') secondary.status=None, expected 'confirmed'.",
+        "decision_metrics ('ad_102', 'scope_388') secondary.meets_limit=None, expected True.",
+        "decision_metrics ('ad_102', 'scope_388') secondary.value=None, expected 7."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6910,
+      "output_tokens": 888,
+      "latency_ms": 2364.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_101",
+      "ad_102",
+      "ad_103",
+      "ad_104",
+      "ad_105",
+      "ad_106",
+      "ad_175",
+      "ad_176",
+      "case_141",
+      "delivery_903",
+      "delivery_904",
+      "delivery_905",
+      "outcome-report_1835",
+      "outcome-report_1837",
+      "outcome-report_1839",
+      "scope_387",
+      "scope_388",
+      "secondary-report_972",
+      "secondary-report_973",
+      "secondary-report_974"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "spend_usd": 898.7,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_387"
+        },
+        "spend_usd": 898.7,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_388"
+        },
+        "spend_usd": 1123.4,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_141",
+        "detail": "Client is optimizing for fulfilled paid featured-drink orders with a paid pickup cancellation rate cap of 8%."
+      },
+      {
+        "source_id": "scope_387",
+        "detail": "Los Angeles scope where ad_101 meets the cancellation rate limit (6% <= 8%) while ad_102 violates it (9% > 8%)."
+      }
+    ],
+    "rationale": "Ad 101 receives the full $135 budget for scope_387 because alternative ad_102 exceeds the secondary cancellation rate limit of 8% in this market (9%), making ad_101 the only compliant and eligible creative to earn the next $135."
+  }
+}

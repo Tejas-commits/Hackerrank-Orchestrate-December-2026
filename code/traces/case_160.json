@@ -1,0 +1,167 @@
+{
+  "case_id": "case_160",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-13",
+  "timestamp": "2026-12-12T19:11:07.834351+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 9034,
+  "output_tokens": 1134,
+  "total_tokens": 10168,
+  "latency_ms": 2975.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9034,
+      "output_tokens": 1134,
+      "latency_ms": 2975.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_147",
+      "ad_148",
+      "ad_18",
+      "ad_19",
+      "ad_20",
+      "ad_21",
+      "ad_22",
+      "ad_23",
+      "case_160",
+      "delivery_2047",
+      "delivery_2048",
+      "delivery_2049",
+      "outcome-report_4301",
+      "outcome-report_4303",
+      "outcome-report_4305",
+      "scope_1144",
+      "scope_1145",
+      "secondary-report_2104",
+      "secondary-report_2105",
+      "secondary-report_2106"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1144"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1144"
+        },
+        "spend_usd": 1135.4,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1144"
+        },
+        "spend_usd": 1135.4,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1145"
+        },
+        "spend_usd": 1337.2,
+        "qualifying_outcomes": 240,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "copy and visual framing",
+        "reference": "ad_20 image",
+        "proposed_change": "Incorporate premium door-delivery and gift-wrapped visual framing inspired by peer brand Lindt (ad_20) to set a higher engagement benchmark for future creative tests.",
+        "reason": "Peer creative ad_20 demonstrates effective direct-to-door gifting appeal with wrapped presents and ribbon details that can inform our engagement target benchmarks.",
+        "source_id": "ad_20"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_160",
+        "detail": "Reference case context and questions regarding Lindt engagement targets and confirmed free-gift claims."
+      },
+      {
+        "source_id": "scope_1144",
+        "detail": "Eligible scope in Greater London allocated USD 135 to ad_21."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Confirmed best-performing ad variant in scope_1144 achieving $8.11 cost per confirmed gift claim."
+      },
+      {
+        "source_id": "ad_20",
+        "detail": "Peer creative from Lindt showcasing wrapped holiday gift boxes and door delivery appeal."
+      }
+    ],
+    "rationale": "Allocated the entire $135 budget to ad_21 in Greater London (scope_1144), which achieved a confirmed $8.11 cost per confirmed free-gift claim while easily meeting the 8% rejected claim rate limit. Peer creative ad_20 (Lindt) inspires incorporating premium gift-wrapped visuals to set future engagement benchmarks. Confirmed free-gift claims continue to make sense for active eligible spend under our strict performance thresholds."
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "case_id": "case_458",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "timestamp": "2026-12-12T19:29:11.896681+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 9497,
+  "output_tokens": 1176,
+  "total_tokens": 10673,
+  "latency_ms": 6050.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9497,
+      "output_tokens": 1176,
+      "latency_ms": 6050.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_458",
+      "ad_159",
+      "ad_50",
+      "ad_51",
+      "ad_52",
+      "ad_53",
+      "case_458",
+      "delivery_587",
+      "delivery_588",
+      "delivery_589",
+      "outcome-report_1230",
+      "outcome-report_1232",
+      "outcome-report_1234",
+      "scope_169",
+      "scope_170",
+      "secondary-report_678",
+      "secondary-report_679",
+      "secondary-report_680"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_159",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_159",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "spend_usd": 728.28,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "net_value",
+          "value": 3457.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_169"
+        },
+        "spend_usd": 728.28,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "net_value",
+          "value": 1819.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_170"
+        },
+        "spend_usd": 619.08,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "net_value",
+          "value": 4476.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_159",
+        "element": "ad copy",
+        "reference": "Check when the Cozy Cottage playset can arrive before ordering.",
+        "proposed_change": "Maintain the current winning copy variant (ad_159) for the Northeast flight.",
+        "reason": "The A/B test (ab-test_458) confirmed that ad_159 significantly outperformed the control (ad_50) in net contribution while maintaining a safe late delivery rate.",
+        "source_id": "ab-test_458"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_458",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "media asset",
+          "CTA",
+          "total spend"
+        ],
+        "finding": "The treatment (ad_159) achieved 161 outcomes vs 98 for the control (ad_50), with a lower cost per outcome of 4.52 USD."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_458",
+        "detail": "A/B test comparing ad copy opening lines in the Northeast region."
+      },
+      {
+        "source_id": "scope_169",
+        "detail": "Northeast region scope for Instagram feed."
+      }
+    ],
+    "rationale": "The A/B test results clearly favor ad_159, which delivered higher net value and lower cost per outcome compared to the control. We are allocating the full budget to ad_159 in the Northeast to maximize performance before the flight ends. No further testing is required at this time as the winning variant is identified and compliant with delivery limits."
+  }
+}

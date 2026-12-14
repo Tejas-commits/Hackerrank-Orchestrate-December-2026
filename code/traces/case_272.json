@@ -1,0 +1,153 @@
+{
+  "case_id": "case_272",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-18",
+  "timestamp": "2026-12-12T19:17:06.793313+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5787,
+  "output_tokens": 916,
+  "total_tokens": 6703,
+  "latency_ms": 2600.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5787,
+      "output_tokens": 916,
+      "latency_ms": 2600.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_06",
+      "ad_07",
+      "ad_08",
+      "ad_09",
+      "ad_10",
+      "ad_11",
+      "ad_145",
+      "case_272",
+      "delivery_1019",
+      "delivery_1020",
+      "delivery_1021",
+      "outcome-report_2104",
+      "outcome-report_2105",
+      "outcome-report_2107",
+      "scope_463",
+      "scope_464",
+      "secondary-report_1088",
+      "secondary-report_1089",
+      "secondary-report_1090"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_463"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_463"
+        },
+        "spend_usd": 1718.73,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 143,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_463"
+        },
+        "spend_usd": 1718.73,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "initial_orders",
+          "value": 195,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_464"
+        },
+        "spend_usd": 1718.73,
+        "qualifying_outcomes": 338,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 338,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_272",
+        "detail": "Client inquiry regarding the discrepancy between checkout orders and final net fulfilled units, allocating the remaining $125 budget."
+      },
+      {
+        "source_id": "scope_463",
+        "detail": "Eligible target scope for Twin Cities gift shoppers on Instagram feed via tablet."
+      },
+      {
+        "source_id": "scope_464",
+        "detail": "Ineligible international scope in Monterrey, Mexico."
+      }
+    ],
+    "rationale": "Checkout starts represent initial demand and cart additions, whereas gross orders reflect completed checkout transactions before deductions. The final result represents net fulfilled units after accounting for cancellations and returns. The remaining $125 budget is allocated entirely to ad_11 on scope_463, which outperforms ad_09 in confirmed outcomes while meeting the secondary late gift fulfillment rate limit."
+  }
+}

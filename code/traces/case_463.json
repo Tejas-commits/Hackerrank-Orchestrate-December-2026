@@ -1,0 +1,159 @@
+{
+  "case_id": "case_463",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "timestamp": "2026-12-12T19:29:19.502280+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6238,
+  "output_tokens": 949,
+  "total_tokens": 7187,
+  "latency_ms": 2447.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6238,
+      "output_tokens": 949,
+      "latency_ms": 2447.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_358",
+      "ad-limit_359",
+      "ad_173",
+      "ad_218",
+      "ad_219",
+      "ad_92",
+      "ad_93",
+      "ad_94",
+      "ad_95",
+      "ad_96",
+      "case_463",
+      "delivery_1753",
+      "delivery_1754",
+      "delivery_1755",
+      "outcome-report_3684",
+      "outcome-report_3686",
+      "outcome-report_3688",
+      "scope_940",
+      "scope_941",
+      "secondary-report_1822",
+      "secondary-report_1823",
+      "secondary-report_1824"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_941"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "spend_usd": 662.3,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "spend_usd": 662.3,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_941"
+        },
+        "spend_usd": 703.7,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_463",
+        "detail": "Performance deck indicates ad_92 as the top performer for retained Air Monarch IV orders in scope_940."
+      },
+      {
+        "source_id": "ad-limit_358",
+        "detail": "Confirmed placement approval for ad_92 in scope_940."
+      }
+    ],
+    "rationale": "Ad_92 is the most efficient creative for retained orders in scope_940, maintaining a cost per outcome of 3.31 USD and a return rate well within the 10% limit. We have allocated the maximum allowable budget to the top-performing variants in their respective scopes, adhering to all placement limits and eligibility constraints."
+  }
+}

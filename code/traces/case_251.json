@@ -1,0 +1,190 @@
+{
+  "case_id": "case_251",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-08",
+  "timestamp": "2026-12-12T19:16:04.408216+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8621,
+  "output_tokens": 1328,
+  "total_tokens": 9949,
+  "latency_ms": 3330.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8621,
+      "output_tokens": 1328,
+      "latency_ms": 3330.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_251",
+      "ad_127",
+      "ad_128",
+      "ad_129",
+      "ad_130",
+      "ad_183",
+      "ad_208",
+      "ad_209",
+      "case_251",
+      "delivery_687",
+      "delivery_688",
+      "delivery_689",
+      "outcome-report_1430",
+      "outcome-report_1432",
+      "outcome-report_1434",
+      "scope_235",
+      "scope_236",
+      "secondary-report_784",
+      "secondary-report_785",
+      "secondary-report_786"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_183",
+        "scope": {
+          "scope_id": "scope_235"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_235"
+        },
+        "spend_usd": 596.4,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_183",
+        "scope": {
+          "scope_id": "scope_235"
+        },
+        "spend_usd": 596.4,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_236"
+        },
+        "spend_usd": 506.94,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 9.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_183",
+        "element": "ad copy",
+        "reference": "Look for the Affogato Creme Bar in your retailer’s current stock.",
+        "proposed_change": "Retain the added opening line 'Look for the Affogato Creme Bar in your retailer’s current stock.' preceding the original body copy.",
+        "reason": "The A/B test confirms that adding this opening line significantly improves the primary metric cost per retained order from USD 6.09 to USD 3.70 while keeping substitution well below the 10% limit.",
+        "source_id": "ab-test_251"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_251",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy: 'Look for the Affogato Creme Bar in your retailer’s current stock.'"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "The treatment (ad_183) achieved a lower cost per retained order containing a featured Creme Bar ($3.70 vs $6.09) while successfully meeting the secondary substitution rate limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_251",
+        "detail": "Review the A/B report for retained orders containing a featured Creme Bar in Northeast."
+      },
+      {
+        "source_id": "ab-test_251",
+        "detail": "A/B test comparing control ad_127 and treatment ad_183 in Northeast region."
+      },
+      {
+        "source_id": "ad_183",
+        "detail": "Winning ad variant incorporating the proposed creative copy edit."
+      },
+      {
+        "source_id": "scope_235",
+        "detail": "Eligible Northeast scope for the campaign allocation."
+      }
+    ],
+    "rationale": "The A/B test report confirms that applying the proposed creative edit (ad_183) successfully lowers the cost per retained order to $3.70 while meeting the secondary substitution rate limit of 10%. Therefore, the team can and should apply this creative edit in Northeast, allocating the full $160 budget to ad_183."
+  }
+}

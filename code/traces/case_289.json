@@ -1,0 +1,237 @@
+{
+  "case_id": "case_289",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "timestamp": "2026-12-12T19:18:05.865563+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 9992,
+  "output_tokens": 1624,
+  "total_tokens": 11616,
+  "latency_ms": 3994.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9992,
+      "output_tokens": 1624,
+      "latency_ms": 3994.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 6,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_135",
+      "ad_136",
+      "ad_137",
+      "ad_138",
+      "ad_185",
+      "ad_186",
+      "ad_206",
+      "ad_207",
+      "case_289",
+      "delivery_1576",
+      "delivery_1577",
+      "delivery_1578",
+      "delivery_1579",
+      "delivery_1580",
+      "delivery_1581",
+      "outcome-report_3317",
+      "outcome-report_3319",
+      "outcome-report_3321",
+      "outcome-report_3323",
+      "outcome-report_3325",
+      "outcome-report_3327",
+      "scope_821",
+      "scope_822",
+      "scope_823",
+      "secondary-report_1645",
+      "secondary-report_1646",
+      "secondary-report_1647",
+      "secondary-report_1648",
+      "secondary-report_1649",
+      "secondary-report_1650"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_822"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_821"
+        },
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_821"
+        },
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_822"
+        },
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_822"
+        },
+        "spend_usd": 298.44,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_823"
+        },
+        "spend_usd": 795.84,
+        "qualifying_outcomes": 92,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rategit",
+          "value": 9.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_823"
+        },
+        "spend_usd": 563.72,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_289",
+        "detail": "Campaign request to allocate budget to the most efficient qualified delivery for first submitted reviews of passing agent changes."
+      },
+      {
+        "source_id": "scope_822",
+        "detail": "Eligible scope in the US Northeast on desktop/web with a max spend limit of USD 125."
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Ad variant achieving the lowest cost per outcome ($3.11) within scope_822 while successfully meeting secondary failure rate limits."
+      },
+      {
+        "source_id": "delivery_1579",
+        "detail": "Confirmed delivery performance metrics supporting ad_136 on scope_822."
+      }
+    ],
+    "rationale": "The entire $125 budget is allocated to ad_136 in scope_822 (US Northeast, desktop/web), which achieves the most efficient cost per outcome of $3.11 while maintaining a test failure rate of 9.41% well below the 12% limit. Scope_821 has a maximum spend limit of $0.0, and scope_823 is ineligible. Therefore, backing ad_136 on scope_822 maximizes qualified delivery efficiency."
+  }
+}

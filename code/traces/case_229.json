@@ -1,0 +1,183 @@
+{
+  "case_id": "case_229",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-13",
+  "timestamp": "2026-12-12T19:15:04.044137+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 19141,
+  "output_tokens": 2252,
+  "total_tokens": 21393,
+  "latency_ms": 5806.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9016,
+      "output_tokens": 1095,
+      "latency_ms": 2815.3,
+      "validation_errors": [
+        "decision_metrics ('ad_23', 'scope_1177') secondary.status=None, expected 'confirmed'.",
+        "decision_metrics ('ad_23', 'scope_1177') secondary.meets_limit=None, expected True.",
+        "decision_metrics ('ad_23', 'scope_1177') secondary.value=None, expected 5.77."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10125,
+      "output_tokens": 1157,
+      "latency_ms": 2990.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_147",
+      "ad_148",
+      "ad_18",
+      "ad_19",
+      "ad_20",
+      "ad_21",
+      "ad_22",
+      "ad_23",
+      "case_229",
+      "delivery_2093",
+      "delivery_2094",
+      "delivery_2095",
+      "outcome-report_4397",
+      "outcome-report_4399",
+      "outcome-report_4401",
+      "scope_1177",
+      "scope_1178",
+      "secondary-report_2143",
+      "secondary-report_2144",
+      "secondary-report_2145"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "spend_usd": 1011.24,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1177"
+        },
+        "spend_usd": 1011.24,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1178"
+        },
+        "spend_usd": 1190.97,
+        "qualifying_outcomes": 216,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_20",
+        "element": "visual and copy",
+        "reference": "00:00",
+        "proposed_change": "Incorporate premium gift-wrapped visuals and door delivery messaging inspired by Lindt's festive presentation to set an engagement benchmark.",
+        "reason": "Lindt peer ad_20 demonstrates effective direct-to-door gifting appeal with wrapped chocolate presentation that can inform engagement targets for future creative tests.",
+        "source_id": "ad_20"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_229",
+        "detail": "Review scope for budget allocation and Lindt peer inspiration."
+      },
+      {
+        "source_id": "scope_1177",
+        "detail": "Eligible Greater London scope receiving the baseline allocation of USD 135."
+      },
+      {
+        "source_id": "scope_1178",
+        "detail": "Ineligible West Midlands scope with zero spend allocation."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Confirmed best-performing ad variant in scope_1177 with a cost per outcome of USD 8.03."
+      },
+      {
+        "source_id": "ad_20",
+        "detail": "Peer ad variant inspiring premium gift packaging visuals and messaging."
+      }
+    ],
+    "rationale": "Allocated the full USD 135 budget to ad_21 in scope_1177, which maintains a confirmed cost per confirmed free-gift claim of USD 8.03 and successfully meets secondary rejection rate limits. Ineligible scope_1178 receives zero spend. Lindt's peer creative (ad_20) provides inspiration for premium gifting framing to guide future engagement benchmarks."
+  }
+}

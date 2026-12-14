@@ -1,0 +1,198 @@
+{
+  "case_id": "case_85",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-17",
+  "timestamp": "2026-12-12T19:07:10.427377+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 11924,
+  "output_tokens": 2533,
+  "total_tokens": 14457,
+  "latency_ms": 6060.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5377,
+      "output_tokens": 1273,
+      "latency_ms": 3391.4,
+      "validation_errors": [
+        "Allocated ('ad_174', 'scope_213') fails secondary limit check (status=pending, meets_limit=None)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6547,
+      "output_tokens": 1260,
+      "latency_ms": 2668.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_85",
+      "ad_100",
+      "ad_174",
+      "ad_97",
+      "ad_98",
+      "ad_99",
+      "case_85",
+      "delivery_654",
+      "delivery_655",
+      "delivery_656",
+      "outcome-report_1364",
+      "outcome-report_1366",
+      "outcome-report_1368",
+      "scope_213",
+      "scope_214",
+      "secondary-report_748",
+      "secondary-report_749",
+      "secondary-report_751"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_213"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_213"
+        },
+        "spend_usd": 476.84,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_213"
+        },
+        "spend_usd": 476.84,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_214"
+        },
+        "spend_usd": 405.37,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_174",
+        "element": "ad copy opening line",
+        "reference": "Check the PUMA app for products you can order during the drop.",
+        "proposed_change": "Maintain the creative edit in draft awaiting confirmed secondary metric settlement, but hold off on full live allocation until the seven-day uninstall rate limit status is confirmed.",
+        "reason": "Secondary metric status for ad_174 remains pending, preventing live spend allocation under compliance rules.",
+        "source_id": "ab-test_85"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_85",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm 2 (ad_174) achieved a lower cost per fulfilled first app order ($3.24) than control arm 1 ($5.68), though secondary uninstall rate status remains pending."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_85",
+        "detail": "Campaign review for first app orders in Colorado."
+      },
+      {
+        "source_id": "ab-test_85",
+        "detail": "A/B test comparing control ad_97 and treatment ad_174 in Colorado."
+      },
+      {
+        "source_id": "scope_213",
+        "detail": "Colorado mobile shopper scope on Instagram feed."
+      },
+      {
+        "source_id": "delivery_654",
+        "detail": "Delivery metrics for the control arm in Colorado."
+      }
+    ],
+    "rationale": "While treatment variant ad_174 demonstrated superior primary cost efficiency ($3.24 per outcome), its secondary seven-day uninstall rate status is currently pending, violating eligibility rules for live deployment. Therefore, the budget is allocated entirely to the compliant control variant ad_97 in Colorado (scope_213) until settlement is complete."
+  }
+}

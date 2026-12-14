@@ -1,0 +1,160 @@
+{
+  "case_id": "case_520",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "timestamp": "2026-12-12T19:33:22.881617+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 10615,
+  "output_tokens": 947,
+  "total_tokens": 11562,
+  "latency_ms": 2596.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10615,
+      "output_tokens": 947,
+      "latency_ms": 2596.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_722",
+      "ad-limit_724",
+      "ad_12",
+      "ad_13",
+      "ad_14",
+      "ad_146",
+      "ad_15",
+      "ad_16",
+      "ad_17",
+      "ad_192",
+      "ad_193",
+      "case_520",
+      "delivery_1221",
+      "delivery_1222",
+      "delivery_1223",
+      "outcome-report_2557",
+      "outcome-report_2558",
+      "outcome-report_2560",
+      "scope_596",
+      "scope_597",
+      "secondary-report_1290",
+      "secondary-report_1291",
+      "secondary-report_1292"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_596"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_596"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_596"
+        },
+        "spend_usd": 811.3,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 119,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_596"
+        },
+        "spend_usd": 811.3,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 91,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_597"
+        },
+        "spend_usd": 811.3,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 196,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_722",
+        "detail": "Indivisible booking for ad_12 in scope_596 at $60."
+      },
+      {
+        "source_id": "ad-limit_724",
+        "detail": "Indivisible booking for ad_13 in scope_596 at $123."
+      }
+    ],
+    "rationale": "The campaign budget of $130 is allocated to fulfill the signed indivisible blocks for ad_12 ($60) and ad_13 ($70). Ad_12 is prioritized for its higher historical outcome efficiency (119 outcomes vs 91 for ad_13) within the Seattle scope. Both ads meet the seven-day uninstall rate limit of 10%."
+  }
+}

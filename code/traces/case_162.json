@@ -1,0 +1,166 @@
+{
+  "case_id": "case_162",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "timestamp": "2026-12-12T19:11:09.665367+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6393,
+  "output_tokens": 1082,
+  "total_tokens": 7475,
+  "latency_ms": 3004.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6393,
+      "output_tokens": 1082,
+      "latency_ms": 3004.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_686",
+      "ad-limit_689",
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80",
+      "case_162",
+      "delivery_2051",
+      "delivery_2052",
+      "delivery_2053",
+      "outcome-report_4310",
+      "outcome-report_4312",
+      "outcome-report_4314",
+      "scope_1146",
+      "scope_1147",
+      "secondary-report_2107",
+      "secondary-report_2108",
+      "secondary-report_2109"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "spend_usd": 455.64,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "spend_usd": 455.64,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_169",
+        "scope": {
+          "scope_id": "scope_1147"
+        },
+        "spend_usd": 515.28,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.77,
+          "unit": "USD",
+          "space": null,
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "element": "ad copy caption",
+        "reference": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "proposed_change": "Retain the 'Learn More' CTA and ensure the caption explicitly asks how the exact electric trim fits a route, while acknowledging that direct dealer-calendar bookings are handled separately.",
+        "reason": "Ad limits specify that the Greater London consideration page uses 'Learn More' and requires the caption to address route suitability for the exact electric trim.",
+        "source_id": "ad-limit_686"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_162",
+        "detail": "Renault Greater London consideration slot planning and creative conditions."
+      },
+      {
+        "source_id": "scope_1146",
+        "detail": "Greater London eligible scope with max spend USD 155.0."
+      },
+      {
+        "source_id": "ad-limit_686",
+        "detail": "Ad limit guidelines for ad_75 requiring 'Learn More' and specific route-fit caption phrasing."
+      }
+    ],
+    "rationale": "Reserved the eligible Greater London consideration slot for ad_75 with USD 155.0 according to the baseline allocation and ad limit conditions. Retained the 'Learn More' CTA and specified caption requirements addressing route fit for the electric trim. Maintained compliance with budget caps and secondary no-show thresholds."
+  }
+}

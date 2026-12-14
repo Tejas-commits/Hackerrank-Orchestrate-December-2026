@@ -1,0 +1,197 @@
+{
+  "case_id": "case_88",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "timestamp": "2026-12-12T19:07:10.773785+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6565,
+  "output_tokens": 1375,
+  "total_tokens": 7940,
+  "latency_ms": 3680.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6565,
+      "output_tokens": 1375,
+      "latency_ms": 3680.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_13",
+      "ad_01",
+      "ad_02",
+      "ad_03",
+      "ad_04",
+      "ad_05",
+      "ad_143",
+      "ad_144",
+      "ad_212",
+      "ad_213",
+      "case_88",
+      "delivery_753",
+      "delivery_754",
+      "delivery_755",
+      "outcome-report_1505",
+      "outcome-report_1507",
+      "outcome-report_1509",
+      "scope_289",
+      "scope_290",
+      "secondary-report_822",
+      "secondary-report_823",
+      "secondary-report_824"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "allocation_usd": 81
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_290"
+        },
+        "allocation_usd": 68
+      }
+    ],
+    "unallocated_budget_usd": 17,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_289"
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_290"
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "element": "ad copy",
+        "reference": "Check your dresser model before requesting the free anchoring kit.",
+        "proposed_change": "Incorporate a model-check opening framing to screen out ineligible dresser requests before form submission.",
+        "reason": "Reduces kit eligibility rejection rate and verifies model types in NYC.",
+        "source_id": "ad-limit_13"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_01 standard media",
+          "B: ad_01 with model-check opening"
+        ],
+        "varied": [
+          "opening copy / framing"
+        ],
+        "held_fixed": [
+          "budget",
+          "scope_289",
+          "media asset"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 17,
+        "fits_budget": false,
+        "decision_rule": "If available unallocated balance covers the $50 setup and media floor ($22 per arm + $6 setup), proceed; otherwise decline due to insufficient budget and deadline constraints."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_88",
+        "detail": "NYC and Chicago bookings approval request with budget 166 USD and deadline January 30."
+      },
+      {
+        "source_id": "ad-limit_13",
+        "detail": "Signed placement clearance details including test slot, media floor of $22 per arm, and $6 setup fee."
+      },
+      {
+        "source_id": "scope_289",
+        "detail": "New York City scope with maximum spend limit of $99 and ad_01 eligibility."
+      },
+      {
+        "source_id": "scope_290",
+        "detail": "Chicago scope with maximum spend limit of $68 and ad_05 eligibility."
+      }
+    ],
+    "rationale": "Approved baseline allocations for IKEA bookings in New York City (scope_289, $81) and Chicago (scope_290, $68). The remaining unallocated balance of $17 cannot cover the model-check opening test estimated at $50 (two arms at $22 plus $6 setup), so the test cannot be funded. Furthermore, calculating delivery (starting Jan 28, taking 34/18 = 2 days delivery) plus 2 settlement days results in a January 31 result date, which misses the January 30 deadline."
+  }
+}

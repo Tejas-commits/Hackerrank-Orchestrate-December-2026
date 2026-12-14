@@ -1,0 +1,156 @@
+{
+  "case_id": "case_307",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "timestamp": "2026-12-12T19:19:04.389501+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10890,
+  "output_tokens": 967,
+  "total_tokens": 11857,
+  "latency_ms": 2689.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10890,
+      "output_tokens": 967,
+      "latency_ms": 2689.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_716",
+      "ad-limit_718",
+      "ad_156",
+      "ad_194",
+      "ad_195",
+      "ad_41",
+      "ad_42",
+      "ad_43",
+      "ad_44",
+      "ad_45",
+      "case_307",
+      "delivery_1045",
+      "delivery_1046",
+      "delivery_1047",
+      "outcome-report_2161",
+      "outcome-report_2163",
+      "outcome-report_2166",
+      "scope_480",
+      "scope_481",
+      "secondary-report_1114",
+      "secondary-report_1115",
+      "secondary-report_1116"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_480"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 85,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_480"
+        },
+        "spend_usd": 1041.5,
+        "qualifying_outcomes": 190,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 190,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_480"
+        },
+        "spend_usd": 1041.5,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 130,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_481"
+        },
+        "spend_usd": 1041.5,
+        "qualifying_outcomes": 240,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 240,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_307",
+        "detail": "Campaign request to choose one of the two fixed media bookings in scope_480 and estimate projected retained switcher orders."
+      },
+      {
+        "source_id": "ad-limit_716",
+        "detail": "Signed indivisible booking for ad_41 at $75 total with confirmed secondary return rate meeting limit."
+      },
+      {
+        "source_id": "ad-limit_718",
+        "detail": "Signed indivisible booking for ad_42 at $151 total, which exceeds the remaining budget."
+      }
+    ],
+    "rationale": "Selected ad_41 (`ad-limit_716`) for scope_480 at its signed amount of $75 since it fits within the $160 budget limit, leaving $85 unallocated. Ad_42 (`ad-limit_718`) requires $151 which exceeds available budget when combined with any other full block. Ad_41 yields approximately 13 projected outcomes based on historical spend and qualifying outcomes."
+  }
+}

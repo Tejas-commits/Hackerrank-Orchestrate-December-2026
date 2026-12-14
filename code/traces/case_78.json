@@ -1,0 +1,212 @@
+{
+  "case_id": "case_78",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "timestamp": "2026-12-12T19:07:05.300921+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6662,
+  "output_tokens": 1650,
+  "total_tokens": 8312,
+  "latency_ms": 4099.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6662,
+      "output_tokens": 1650,
+      "latency_ms": 4099.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_78",
+      "ad-limit_927",
+      "ad-limit_928",
+      "ad_173",
+      "ad_218",
+      "ad_219",
+      "ad_92",
+      "ad_93",
+      "ad_94",
+      "ad_95",
+      "ad_96",
+      "case_78",
+      "delivery_1992",
+      "delivery_1993",
+      "delivery_1994",
+      "outcome-report_4190",
+      "outcome-report_5270",
+      "outcome-report_5271",
+      "scope_1104",
+      "scope_1105",
+      "secondary-report_2056",
+      "secondary-report_2057",
+      "secondary-report_2058"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_1105"
+        },
+        "spend_usd": 546.98,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_219",
+        "element": "ad_copy",
+        "reference": "Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+        "proposed_change": "Refine the secondary headline copy to emphasize immediate availability for the approved white SKU presentation.",
+        "reason": "Preserves the approved white and navy blue Nike Air Monarch sneaker still presentation while testing a tighter callout for sizing availability.",
+        "source_id": "ad_219"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_78",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad creative presentation and SKU colorway (Black sneaker ad_218 vs. White and navy blue sneaker ad_219)"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "Arm 02 (ad_219) achieved a superior cost per retained order of $5.57 compared to Arm 01 (ad_218) at $7.51, while both met the return rate limit."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_219 with current baseline copy",
+          "B: ad_219 with refined availability copy"
+        ],
+        "varied": [
+          "Ad copy text"
+        ],
+        "held_fixed": [
+          "Approved white SKU visual presentation (media/nike/air-monarch-on-and-off-field-1362780035846833.jpg), audience, placement, offer, and CTA"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Select the copy variant that achieves the lower cost per retained Air Monarch IV order while maintaining a return rate <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_78",
+        "detail": "Campaign context for California Air Monarch IV placement."
+      },
+      {
+        "source_id": "scope_1104",
+        "detail": "Active California scope for Google Display mobile inventory."
+      },
+      {
+        "source_id": "ad_219",
+        "detail": "Winning white and navy blue Nike Air Monarch sneaker ad variant."
+      },
+      {
+        "source_id": "ad_218",
+        "detail": "Black Nike Air Monarch ad variant tested in arm_01."
+      },
+      {
+        "source_id": "ab-test_78",
+        "detail": "Completed A/B test comparing ad_218 and ad_219."
+      },
+      {
+        "source_id": "ad-limit_927",
+        "detail": "Trafficking handoff restricting placement to the white SKU display."
+      }
+    ],
+    "rationale": "The completed A/B test (ab-test_78) confirmed that ad_219 (white and navy blue Nike Air Monarch sneaker) outperformed ad_218 with a lower cost per outcome of $5.57 versus $7.51, while both met the 10% return rate limit. In accordance with trafficking handoff ad-limit_927, the approved white SKU presentation is maintained, allocating the full $125 budget to ad_219 in scope_1104. A follow-up copy test on the winning creative is proposed while holding the visual presentation fixed."
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "case_id": "case_294",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "timestamp": "2026-12-12T19:18:08.915596+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8468,
+  "output_tokens": 1466,
+  "total_tokens": 9934,
+  "latency_ms": 3884.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8468,
+      "output_tokens": 1466,
+      "latency_ms": 3884.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_294",
+      "ad_151",
+      "ad_152",
+      "ad_196",
+      "ad_197",
+      "ad_28",
+      "ad_29",
+      "ad_30",
+      "ad_31",
+      "case_294",
+      "delivery_558",
+      "delivery_559",
+      "delivery_560",
+      "outcome-report_1172",
+      "outcome-report_1174",
+      "outcome-report_1176",
+      "scope_150",
+      "scope_151",
+      "secondary-report_648",
+      "secondary-report_649",
+      "secondary-report_650"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_152",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_152",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "spend_usd": 621.54,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "spend_usd": 621.54,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_151",
+          "country": "US",
+          "region": "Houston",
+          "audience": "Households checking whether four unlocked phones can switch",
+          "platform": "Instagram",
+          "channel": "instagram_feed",
+          "device": "mobile",
+          "os": "Android",
+          "language": "en-US",
+          "age_band": "35-44",
+          "eligible": false,
+          "max_spend_usd": null
+        },
+        "spend_usd": 528.3,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_152",
+        "element": "ad copy opening line",
+        "reference": "Check all four devices before you start switching your household.",
+        "proposed_change": "Maintain the caption opening line focusing on checking all four devices before switching and use the 'Learn More' CTA.",
+        "reason": "The creative edit introduced in ad_152 significantly improved qualifying outcomes and lowered cost per outcome compared to the control ad_28 while maintaining transfer failure rates below the limit.",
+        "source_id": "ab-test_294"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_294",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Caption opening line",
+          "CTA button ('Shop Now' vs 'Learn More')"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "Total arm spend"
+        ],
+        "finding": "Adding the opening line 'Check all four devices before you start switching your household.' and changing the CTA to 'Learn More' (ad_152) more than doubled qualifying outcomes and reduced cost per outcome to USD 3.84 compared to USD 7.97 for the control (ad_28), while keeping transfer failure rates well within the 10% limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_294",
+        "detail": "Campaign context regarding the single creative edit improvement for four active lines and completed ports."
+      },
+      {
+        "source_id": "ab-test_294",
+        "detail": "A/B test comparison between ad_28 and ad_152 demonstrating the impact of the creative edit."
+      },
+      {
+        "source_id": "scope_150",
+        "detail": "Eligible scope for Dallas-Fort Worth where budget is allocated."
+      },
+      {
+        "source_id": "ad_152",
+        "detail": "Winning treatment ad variant with improved copy and CTA."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Control ad variant."
+      }
+    ],
+    "rationale": "The campaign budget is fully allocated to the winning creative variant ad_152 on scope_150, as demonstrated by the analyzed A/B test (ab-test_294) where the creative edit successfully reduced the cost per outcome while keeping the number transfer failure rate well below the 10% threshold."
+  }
+}

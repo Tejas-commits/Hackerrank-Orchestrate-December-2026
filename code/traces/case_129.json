@@ -1,0 +1,145 @@
+{
+  "case_id": "case_129",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-18",
+  "timestamp": "2026-12-12T19:09:10.166642+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 12531,
+  "output_tokens": 1596,
+  "total_tokens": 14127,
+  "latency_ms": 4123.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5847,
+      "output_tokens": 816,
+      "latency_ms": 2082.4,
+      "validation_errors": [
+        "allocations_json[1] (ad_24, scope_383) allocation_usd must be > 0, got 0."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6684,
+      "output_tokens": 780,
+      "latency_ms": 2041.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_84",
+      "ad_149",
+      "ad_150",
+      "ad_210",
+      "ad_211",
+      "ad_24",
+      "ad_25",
+      "ad_26",
+      "ad_27",
+      "case_129",
+      "delivery_896",
+      "delivery_897",
+      "outcome-report_1819",
+      "outcome-report_1820",
+      "scope_383",
+      "secondary-report_965",
+      "secondary-report_966"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "spend_usd": 108.27,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "spend_usd": 108.27,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_129",
+        "detail": "Client requests committing the remaining $140 budget today for unique intended PDF downloads."
+      },
+      {
+        "source_id": "ad-limit_84",
+        "detail": "Ad ad_25 has an approved spend ceiling of $70.00 for scope_383."
+      },
+      {
+        "source_id": "scope_383",
+        "detail": "Target scope on Instagram feed in the US with max spend of $140.00."
+      }
+    ],
+    "rationale": "To fully commit the requested $140 budget while respecting the $70 cap on ad_25 set by ad-limit_84 and adhering to the validation rule requiring positive allocations for eligible variants, we allocate $70 to ad_25 and the remaining $70 to ad_24 within scope_383."
+  }
+}

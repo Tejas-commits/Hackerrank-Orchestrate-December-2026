@@ -1,0 +1,188 @@
+{
+  "case_id": "case_599",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "timestamp": "2026-12-12T19:41:04.958912+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 8816,
+  "output_tokens": 2051,
+  "total_tokens": 10867,
+  "latency_ms": 6881.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3877,
+      "output_tokens": 1140,
+      "latency_ms": 3614.4,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4939,
+      "output_tokens": 911,
+      "latency_ms": 3266.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_162",
+      "ad_163",
+      "ad_58",
+      "ad_59",
+      "ad_60",
+      "ad_61",
+      "ad_62",
+      "case_599",
+      "delivery_2342",
+      "delivery_2343",
+      "delivery_2344",
+      "outcome-report_4918",
+      "outcome-report_4920",
+      "outcome-report_4922",
+      "scope_1358",
+      "scope_1359",
+      "secondary-report_2356",
+      "secondary-report_2357",
+      "secondary-report_2358"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1358"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1358"
+        },
+        "spend_usd": 581.98,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1358"
+        },
+        "spend_usd": 581.98,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_59",
+        "scope": {
+          "scope_id": "scope_1359"
+        },
+        "spend_usd": 614.25,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "element": "ad_copy",
+        "reference": "Scheduling checklist",
+        "proposed_change": "Remove 'Scheduling checklist' line",
+        "reason": "Placement approval requires calendar-first text proof with no checklist to improve clarity and conversion.",
+        "source_id": "case_599"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_61 (current copy)",
+          "B: ad_61 (modified copy without checklist)"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "cta",
+          "scope_1358"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Compare publication failure rates to ensure removal of checklist does not negatively impact cross-post confirmation."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_599",
+        "detail": "Requirement for calendar-first text proof with no checklist."
+      },
+      {
+        "source_id": "scope_1358",
+        "detail": "Eligible scope for US Eastern region."
+      }
+    ],
+    "rationale": "Ad 61 is selected for the US Eastern scope due to its superior secondary metric performance (8.2% failure rate) compared to Ad 58. The creative copy must be updated to remove the 'Scheduling checklist' line to comply with the new placement review requirements. This optimization is applied directly to the active allocation."
+  }
+}

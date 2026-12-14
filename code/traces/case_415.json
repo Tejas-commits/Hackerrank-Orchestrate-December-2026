@@ -1,0 +1,168 @@
+{
+  "case_id": "case_415",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-19",
+  "timestamp": "2026-12-12T19:25:15.841248+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6259,
+  "output_tokens": 1043,
+  "total_tokens": 7302,
+  "latency_ms": 2905.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6259,
+      "output_tokens": 1043,
+      "latency_ms": 2905.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_415",
+      "ad_166",
+      "ad_67",
+      "ad_68",
+      "ad_69",
+      "ad_70",
+      "case_415",
+      "delivery_611",
+      "delivery_612",
+      "delivery_613",
+      "outcome-report_1278",
+      "outcome-report_1280",
+      "outcome-report_1282",
+      "scope_185",
+      "scope_186",
+      "secondary-report_703",
+      "secondary-report_704",
+      "secondary-report_705"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_166",
+        "scope": {
+          "scope_id": "scope_185"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_166",
+        "scope": {
+          "scope_id": "scope_185"
+        },
+        "spend_usd": 584.94,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_185"
+        },
+        "spend_usd": 584.94,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_186"
+        },
+        "spend_usd": 497.22,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_415",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "media asset",
+          "CTA",
+          "total spend"
+        ],
+        "finding": "The treatment (ad_166) significantly outperformed the control (ad_67) in Greater London, achieving a lower cost per outcome (4.24 USD vs 6.96 USD) while maintaining a lower cancellation rate."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_415",
+        "detail": "A/B test confirming the effectiveness of the creative edit in ad_166."
+      },
+      {
+        "source_id": "scope_185",
+        "detail": "Eligible scope for Greater London campaign deployment."
+      }
+    ],
+    "rationale": "The A/B test results confirm that the creative edit in ad_166 is highly effective in Greater London, reducing the cost per outcome to 4.24 USD. Given the success of this variant and its compliance with the cancellation rate limit, we are allocating the full budget to ad_166 for the upcoming flight."
+  }
+}

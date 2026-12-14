@@ -1,0 +1,187 @@
+{
+  "case_id": "case_461",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "timestamp": "2026-12-12T19:29:18.414327+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 10796,
+  "output_tokens": 2321,
+  "total_tokens": 13117,
+  "latency_ms": 6278.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4884,
+      "output_tokens": 1076,
+      "latency_ms": 3102.5,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5912,
+      "output_tokens": 1245,
+      "latency_ms": 3175.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_100",
+      "ad_174",
+      "ad_97",
+      "ad_98",
+      "ad_99",
+      "case_461",
+      "delivery_1166",
+      "delivery_1167",
+      "delivery_1168",
+      "outcome-report_2437",
+      "outcome-report_2439",
+      "outcome-report_2441",
+      "scope_560",
+      "scope_561",
+      "secondary-report_1235",
+      "secondary-report_1236",
+      "secondary-report_1237"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_560"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_560"
+        },
+        "spend_usd": 775.4,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_560"
+        },
+        "spend_usd": 775.4,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_561"
+        },
+        "spend_usd": 969.2,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_99",
+        "element": "visual",
+        "reference": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "proposed_change": "Test the purple-lit studio creative (ad_99) against the current vintage-themed creative (ad_97) to determine if the studio aesthetic improves conversion efficiency.",
+        "reason": "Ad_97 is currently the most efficient performer, but ad_99 offers a distinct visual contrast that may appeal to different segments within the Colorado mobile shopper audience.",
+        "source_id": "ad_99"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_97 (Current high-performer)",
+          "B: ad_99 (Alternative creative)"
+        ],
+        "varied": [
+          "creative_visual"
+        ],
+        "held_fixed": [
+          "scope_560",
+          "audience",
+          "cta"
+        ],
+        "estimated_cost_usd": 130,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Test ad_99 against ad_97 if additional budget becomes available to see if the purple-lit studio creative improves conversion efficiency while maintaining uninstall rates."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_461",
+        "detail": "Campaign objective is to optimize for fulfilled first app orders while keeping 7-day uninstall rate <= 10%."
+      },
+      {
+        "source_id": "scope_560",
+        "detail": "Targeting Colorado mobile shoppers on iOS; ad_97 is the most efficient performer here."
+      }
+    ],
+    "rationale": "Ad_97 is the most efficient creative for scope_560, delivering a cost per outcome of $3.69 while meeting the 10% uninstall rate limit. Given the $130 budget, we are allocating the full amount to ad_97 to maximize fulfilled first app orders. A test of ad_99 is proposed for future budget cycles to evaluate if the alternative visual style can improve performance."
+  }
+}

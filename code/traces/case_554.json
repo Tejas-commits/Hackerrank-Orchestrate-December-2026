@@ -1,0 +1,160 @@
+{
+  "case_id": "case_554",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "timestamp": "2026-12-12T19:37:07.237957+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 22874,
+  "output_tokens": 1829,
+  "total_tokens": 24703,
+  "latency_ms": 5123.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10985,
+      "output_tokens": 916,
+      "latency_ms": 2878.0,
+      "validation_errors": [
+        "evidence_refs_json[1] invalid or future source_id='outcome-report_2631'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 11889,
+      "output_tokens": 913,
+      "latency_ms": 2245.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_113",
+      "ad_114",
+      "ad_115",
+      "ad_116",
+      "ad_179",
+      "ad_180",
+      "ad_198",
+      "ad_199",
+      "case_554",
+      "delivery_1254",
+      "delivery_1255",
+      "delivery_1256",
+      "outcome-report_2632",
+      "outcome-report_2633",
+      "outcome-report_2635",
+      "scope_617",
+      "scope_618",
+      "secondary-report_1323",
+      "secondary-report_1324",
+      "secondary-report_1325"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_617"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_617"
+        },
+        "spend_usd": 689.76,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_617"
+        },
+        "spend_usd": 689.76,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_618"
+        },
+        "spend_usd": 689.76,
+        "qualifying_outcomes": 276,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.58,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_554",
+        "detail": "The discrepancy between starter projects created and final results is addressed by focusing on the higher-performing ad variant (ad_114) which demonstrates a lower cost per outcome and better verification compliance."
+      },
+      {
+        "source_id": "scope_617",
+        "detail": "Performance data confirms ad_114 in scope_617 yields 144 outcomes at 4.79 USD per outcome."
+      }
+    ],
+    "rationale": "Ad_114 significantly outperforms ad_113 in the US Northeast scope, achieving a lower cost per outcome while maintaining a verification failure rate well within the 10% limit. Given the performance gap, the entire 145 USD budget is allocated to ad_114 to maximize verified project publications."
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "case_id": "case_219",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "timestamp": "2026-12-12T19:14:11.754096+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 11114,
+  "output_tokens": 1501,
+  "total_tokens": 12615,
+  "latency_ms": 4100.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 11114,
+      "output_tokens": 1501,
+      "latency_ms": 4100.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_219",
+      "ad_12",
+      "ad_13",
+      "ad_14",
+      "ad_146",
+      "ad_15",
+      "ad_16",
+      "ad_17",
+      "ad_192",
+      "ad_193",
+      "case_219",
+      "delivery_539",
+      "delivery_540",
+      "delivery_541",
+      "delivery_542",
+      "outcome-report_1134",
+      "outcome-report_1136",
+      "outcome-report_1138",
+      "outcome-report_1140",
+      "scope_137",
+      "scope_138",
+      "scope_139",
+      "secondary-report_629",
+      "secondary-report_630",
+      "secondary-report_631",
+      "secondary-report_632"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "spend_usd": 880.16,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "spend_usd": 528.08,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_138"
+        },
+        "spend_usd": 748,
+        "qualifying_outcomes": 232,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_139"
+        },
+        "spend_usd": 352.08,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_146",
+        "element": "caption",
+        "reference": "Choose a pickup time in the Starbucks app before you leave.",
+        "proposed_change": "Isolate delivery block performance for Seattle before promoting ad_146 broadly.",
+        "reason": "Delivery block inspection reveals mixed efficiency when aggregated across scopes; verify Seattle-specific cohort data before credit.",
+        "source_id": "delivery_540"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_219",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption addition: 'Choose a pickup time in the Starbucks app before you leave.'"
+        ],
+        "held_fixed": [
+          "offer and CTA",
+          "same media and original body copy",
+          "same market, channel and delivery dates"
+        ],
+        "finding": "Arm 02 (ad_146) showed strong aggregate outcomes across combined delivery blocks, but Seattle-specific metrics require careful review of delivery_540 and delivery_541."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_219",
+        "detail": "Case context reviewing Starbucks pickup ad delivery blocks in Seattle."
+      },
+      {
+        "source_id": "ab-test_219",
+        "detail": "A/B test comparing incumbent ad_13 against modified caption variant ad_146."
+      },
+      {
+        "source_id": "delivery_539",
+        "detail": "Delivery block for arm 01 using ad_13."
+      },
+      {
+        "source_id": "delivery_540",
+        "detail": "First delivery block behind ad_14."
+      },
+      {
+        "source_id": "delivery_541",
+        "detail": "Second delivery block behind ad_146."
+      },
+      {
+        "source_id": "scope_137",
+        "detail": "Eligible Seattle scope for the current booking."
+      }
+    ],
+    "rationale": "Seattle's active scope scope_137 is allocated the full $130 budget on baseline incumbent ad_13 while delivery blocks delivery_540 and delivery_541 are audited for caption lift. The new caption variant cannot be unconditionally credited until Seattle-specific attribution settlement is verified. Secondary uninstall rates remain compliant across all tested cohorts."
+  }
+}

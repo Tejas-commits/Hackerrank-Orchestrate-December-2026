@@ -1,0 +1,180 @@
+{
+  "case_id": "case_411",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "timestamp": "2026-12-12T19:25:09.028205+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 8219,
+  "output_tokens": 1122,
+  "total_tokens": 9341,
+  "latency_ms": 3936.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8219,
+      "output_tokens": 1122,
+      "latency_ms": 3936.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_411",
+      "ad_171",
+      "ad_172",
+      "ad_189",
+      "ad_190",
+      "ad_216",
+      "ad_217",
+      "ad_85",
+      "ad_86",
+      "ad_87",
+      "ad_88",
+      "ad_89",
+      "ad_90",
+      "ad_91",
+      "case_411",
+      "delivery_637",
+      "delivery_638",
+      "delivery_639",
+      "outcome-report_1330",
+      "outcome-report_1332",
+      "outcome-report_1334",
+      "scope_202",
+      "scope_203",
+      "secondary-report_731",
+      "secondary-report_732",
+      "secondary-report_733"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_171",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_171",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "spend_usd": 640.8,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "spend_usd": 640.8,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_203"
+        },
+        "spend_usd": 544.62,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_171",
+        "element": "ad copy",
+        "reference": "Check delivery for your PIN code before browsing the first-order offer.",
+        "proposed_change": "Apply this PIN-code-first framing to other regional campaigns.",
+        "reason": "The addition of the PIN-code check opening line reduced the cost per first order by 50% compared to the control.",
+        "source_id": "ab-test_411"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_411",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "media asset",
+          "offer"
+        ],
+        "finding": "Adding the PIN-code check opening line (ad_171) significantly improved performance, reducing cost per outcome from 7.63 USD to 3.81 USD."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_411",
+        "detail": "A/B test confirmed that the PIN-code-first copy edit is the primary driver of the improved cost per outcome."
+      }
+    ],
+    "rationale": "The campaign successfully identified that prioritizing PIN-code verification in the ad copy significantly improves conversion efficiency. We are maintaining the current allocation for ad_171 in Hyderabad as it is the top-performing variant. Future efforts should focus on scaling this copy-framing strategy to other regions where delivery eligibility is a key conversion barrier."
+  }
+}

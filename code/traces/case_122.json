@@ -1,0 +1,209 @@
+{
+  "case_id": "case_122",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "timestamp": "2026-12-12T19:08:17.237032+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6244,
+  "output_tokens": 1550,
+  "total_tokens": 7794,
+  "latency_ms": 3585.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6244,
+      "output_tokens": 1550,
+      "latency_ms": 3585.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_67",
+      "ad_101",
+      "ad_102",
+      "ad_103",
+      "ad_104",
+      "ad_105",
+      "ad_106",
+      "ad_175",
+      "ad_176",
+      "case_122",
+      "delivery_807",
+      "delivery_808",
+      "delivery_809",
+      "outcome-report_1613",
+      "outcome-report_1615",
+      "outcome-report_1617",
+      "scope_325",
+      "scope_326",
+      "secondary-report_876",
+      "secondary-report_877",
+      "secondary-report_878"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "allocation_usd": 68
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_326"
+        },
+        "allocation_usd": 71
+      }
+    ],
+    "unallocated_budget_usd": 37,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "spend_usd": 106,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "spend_usd": 106,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_326"
+        },
+        "spend_usd": 106,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "product crop and text annotation",
+        "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "proposed_change": "Enlarge the product crop and polaroid annotation framing to highlight the Da Hong Pao oolong tiramisu layers and compare it against a standard crop.",
+        "reason": "Evaluates whether a larger product crop helps people place and collect an oolong tiramisu drink order within Los Angeles pickup areas.",
+        "source_id": "ad_102"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard product crop featuring Da Hong Pao oolong tiramisu (ad_102)",
+          "B: Larger product crop highlighting the oolong tiramisu layers and descriptive annotations (ad_175)"
+        ],
+        "varied": [
+          "product crop size and detail framing"
+        ],
+        "held_fixed": [
+          "target audience",
+          "geography (Los Angeles)",
+          "channel",
+          "ad copy"
+        ],
+        "estimated_cost_usd": 54,
+        "available_for_test_usd": 37,
+        "fits_budget": false,
+        "decision_rule": "Switch to the larger product crop if cost per fulfilled featured-drink order decreases while keeping the paid pickup cancellation rate at or below 8.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_122",
+        "detail": "Case context and test requirement for product crop evaluation on oolong tiramisu orders."
+      },
+      {
+        "source_id": "scope_325",
+        "detail": "Los Angeles rollout scope with maximum cap and baseline allocations."
+      },
+      {
+        "source_id": "scope_326",
+        "detail": "Orange County rollout scope with maximum cap and baseline allocations."
+      },
+      {
+        "source_id": "ad-limit_67",
+        "detail": "Signed placement clearance limiting ad_102 spend in Los Angeles."
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Campaign ad variant 101 failing secondary cancellation rate limit in LA."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Campaign ad variant 102 meeting limits in LA."
+      },
+      {
+        "source_id": "ad_175",
+        "detail": "Variant ad copy referencing available shop drinks for testing."
+      }
+    ],
+    "rationale": "Funded the approved rollout placements in Los Angeles ($68 for ad_102 due to ad-limit_67 and cancellation rate constraints) and Orange County ($71 for ad_101), totaling $139 against the $176 budget. The remaining $37 unallocated balance falls below the $54 required cost for a two-arm test ($27 per arm), meaning the proposed test does not fit within the current unallocated budget. A creative recommendation is provided to test larger product crops for the oolong tiramisu drink once sufficient testing budget is available."
+  }
+}

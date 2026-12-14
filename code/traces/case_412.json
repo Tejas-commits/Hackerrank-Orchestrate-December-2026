@@ -1,0 +1,174 @@
+{
+  "case_id": "case_412",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "timestamp": "2026-12-12T19:25:09.613526+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 10773,
+  "output_tokens": 1018,
+  "total_tokens": 11791,
+  "latency_ms": 3281.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10773,
+      "output_tokens": 1018,
+      "latency_ms": 3281.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_412",
+      "ad_12",
+      "ad_13",
+      "ad_14",
+      "ad_146",
+      "ad_15",
+      "ad_16",
+      "ad_17",
+      "ad_192",
+      "ad_193",
+      "case_412",
+      "delivery_535",
+      "delivery_536",
+      "delivery_537",
+      "delivery_538",
+      "outcome-report_1126",
+      "outcome-report_1128",
+      "outcome-report_1130",
+      "outcome-report_1132",
+      "scope_135",
+      "scope_136",
+      "secondary-report_625",
+      "secondary-report_626",
+      "secondary-report_627",
+      "secondary-report_628"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_135"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_135"
+        },
+        "spend_usd": 880.16,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_135"
+        },
+        "spend_usd": 880.16,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_136"
+        },
+        "spend_usd": 792.56,
+        "qualifying_outcomes": 232,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_412",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption copy"
+        ],
+        "held_fixed": [
+          "media",
+          "offer",
+          "CTA",
+          "market"
+        ],
+        "finding": "The variant with the added pickup time instruction (ad_146) significantly outperformed the incumbent (ad_13) in cost per outcome (4.58 USD vs 8.46 USD) while maintaining a safe uninstall rate."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_412",
+        "detail": "Performance data comparing ad_13 and ad_146 in Seattle."
+      },
+      {
+        "source_id": "scope_135",
+        "detail": "Target scope for Seattle iPhone users."
+      }
+    ],
+    "rationale": "The A/B test confirms that ad_146, which includes the specific pickup time instruction, is the superior performer for the Seattle market. We are allocating the full budget to ad_146 to maximize fulfilled app orders while remaining within the secondary metric limits."
+  }
+}

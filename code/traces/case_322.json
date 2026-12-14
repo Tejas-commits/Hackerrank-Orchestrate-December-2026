@@ -1,0 +1,154 @@
+{
+  "case_id": "case_322",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "timestamp": "2026-12-12T19:19:14.518200+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6029,
+  "output_tokens": 915,
+  "total_tokens": 6944,
+  "latency_ms": 2467.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6029,
+      "output_tokens": 915,
+      "latency_ms": 2467.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_101",
+      "ad_102",
+      "ad_103",
+      "ad_104",
+      "ad_105",
+      "ad_106",
+      "ad_175",
+      "ad_176",
+      "case_322",
+      "delivery_1058",
+      "delivery_1059",
+      "delivery_1060",
+      "outcome-report_2191",
+      "outcome-report_2193",
+      "outcome-report_2195",
+      "scope_488",
+      "scope_489",
+      "secondary-report_1127",
+      "secondary-report_1128",
+      "secondary-report_1129"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_488"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_488"
+        },
+        "spend_usd": 1002.1,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_488"
+        },
+        "spend_usd": 1002.1,
+        "qualifying_outcomes": 231,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_489"
+        },
+        "spend_usd": 1252.68,
+        "qualifying_outcomes": 297,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_322",
+        "detail": "Campaign optimization for fulfilled paid featured-drink orders with a pickup cancellation rate cap of 8%."
+      },
+      {
+        "source_id": "scope_488",
+        "detail": "Eligible target scope in Los Angeles for ad variants."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Best performing creative variant meeting both cost and secondary cancellation limits."
+      }
+    ],
+    "rationale": "Ad variant ad_102 delivers a superior cost per fulfilled outcome of $4.34 compared to ad_101 at $5.69 while successfully meeting the paid pickup cancellation rate limit of 8% in scope_488. Therefore, the entire $135 budget is allocated to ad_102 on scope_488."
+  }
+}

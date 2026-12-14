@@ -1,0 +1,163 @@
+{
+  "case_id": "case_609",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "timestamp": "2026-12-12T19:41:22.514951+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 20112,
+  "output_tokens": 1719,
+  "total_tokens": 21831,
+  "latency_ms": 7942.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9604,
+      "output_tokens": 871,
+      "latency_ms": 4239.0,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference.",
+        "evidence_refs_json[1] invalid or future source_id='outcome-report_2730'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10508,
+      "output_tokens": 848,
+      "latency_ms": 3703.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_126",
+      "ad_139",
+      "ad_140",
+      "ad_141",
+      "ad_142",
+      "ad_187",
+      "ad_202",
+      "ad_203",
+      "case_609",
+      "delivery_1298",
+      "delivery_1299",
+      "outcome-report_2731",
+      "outcome-report_2732",
+      "scope_646",
+      "secondary-report_1367",
+      "secondary-report_1368"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_646"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_646"
+        },
+        "spend_usd": 106.09,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_646"
+        },
+        "spend_usd": 106.09,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_141",
+        "element": "video opening",
+        "reference": "00:00–00:01",
+        "proposed_change": "Update opening headline to emphasize 'One patch, every repo' to test if scaling messaging improves conversion over current ad_140.",
+        "reason": "Ad 140 is currently capped at 65 USD; testing ad 141 allows us to explore higher-performing messaging within the remaining budget.",
+        "source_id": "ad_141"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_140 (Current)",
+          "B: ad_141 (New)"
+        ],
+        "varied": [
+          "Creative messaging focus"
+        ],
+        "held_fixed": [
+          "Targeting",
+          "Budget"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 65,
+        "fits_budget": true,
+        "decision_rule": "Test ad_141 against ad_140 to see if 'One patch, every repo' messaging improves conversion rate over current baseline."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_126",
+        "detail": "Ad 140 is capped at 65 USD per current delivery line constraints."
+      },
+      {
+        "source_id": "scope_646",
+        "detail": "Scope 646 allows for additional testing within the remaining budget."
+      }
+    ],
+    "rationale": "Ad 140 is the only variant meeting the 10-outcome threshold for proven performance and is currently capped at 65 USD. We are maintaining the baseline allocation for ad 140 and holding the remaining 65 USD unallocated to facilitate a creative test of ad 141, as ad 139 remains pending and lacks sufficient outcome data."
+  }
+}

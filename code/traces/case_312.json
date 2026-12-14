@@ -1,0 +1,127 @@
+{
+  "case_id": "case_312",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "timestamp": "2026-12-12T19:19:07.508985+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5693,
+  "output_tokens": 733,
+  "total_tokens": 6426,
+  "latency_ms": 2311.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5693,
+      "output_tokens": 733,
+      "latency_ms": 2311.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_269",
+      "ad-limit_271",
+      "ad_166",
+      "ad_67",
+      "ad_68",
+      "ad_69",
+      "ad_70",
+      "case_312",
+      "delivery_1602",
+      "delivery_1603",
+      "outcome-report_3369",
+      "outcome-report_3371",
+      "scope_838",
+      "scope_839",
+      "secondary-report_1671",
+      "secondary-report_1672"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "spend_usd": 941.05,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_839"
+        },
+        "spend_usd": 941.05,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_312",
+        "detail": "Campaign context and request for fulfilled featured multipack orders before the next operating cutoff."
+      },
+      {
+        "source_id": "ad-limit_269",
+        "detail": "Ad limit for ad_67 in scope_838 allowing max spend of USD 145.0 for fulfilled featured multipack orders."
+      },
+      {
+        "source_id": "scope_838",
+        "detail": "Greater London scope eligible for the campaign budget allocation."
+      }
+    ],
+    "rationale": "Allocated the entire available budget of USD 145.0 to ad_67 in scope_838, adhering strictly to active local fulfillment limits and operational approval. Ad_67 maintains a strong confirmed cost per outcome of USD 4.75 and satisfies the secondary stock-related cancellation rate limit of 8%."
+  }
+}

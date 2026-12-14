@@ -1,0 +1,158 @@
+{
+  "case_id": "case_282",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "timestamp": "2026-12-12T19:18:04.744879+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6766,
+  "output_tokens": 1154,
+  "total_tokens": 7920,
+  "latency_ms": 2737.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6766,
+      "output_tokens": 1154,
+      "latency_ms": 2737.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_746",
+      "ad-limit_748",
+      "ad_153",
+      "ad_32",
+      "ad_33",
+      "ad_34",
+      "ad_35",
+      "ad_36",
+      "case_282",
+      "delivery_1031",
+      "delivery_1032",
+      "delivery_1033",
+      "outcome-report_2130",
+      "outcome-report_2132",
+      "outcome-report_2135",
+      "scope_471",
+      "scope_472",
+      "secondary-report_1100",
+      "secondary-report_1101",
+      "secondary-report_1102"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_471"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_471"
+        },
+        "spend_usd": 904.12,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_471"
+        },
+        "spend_usd": 904.12,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_472"
+        },
+        "spend_usd": 904.12,
+        "qualifying_outcomes": 231,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_282",
+        "detail": "Mumbai campaign evaluation request for Stack Leatherette case comparing ad_33 and ad_34 reservations."
+      },
+      {
+        "source_id": "ad-limit_746",
+        "detail": "Signed account finance terms for ad_33 ($150 booking, contribution is $6.00 per qualifying order before incentives)."
+      },
+      {
+        "source_id": "ad-limit_748",
+        "detail": "Signed account finance terms for ad_34 ($150 booking, contribution is $9.40 per qualifying order before incentives)."
+      },
+      {
+        "source_id": "scope_471",
+        "detail": "Eligible scope for Mumbai on Facebook mobile iOS."
+      }
+    ],
+    "rationale": "Ad_33 projects 32 qualifying outcomes (150 * 196 / 904.12 = 32.5 -> floor 32) at $6.00 contribution minus $0.65 incentive = $5.35 net per order, total contribution $171.20 minus $150 reservation price = $21.20 net value. Ad_34 projects 25 qualifying outcomes (150 * 154 / 904.12 = 25.5 -> floor 25) at $9.40 contribution minus $0.65 incentive = $8.75 net per order, total contribution $218.75 minus $150 reservation price = $68.75 net value. Both meet the return rate limit of 10% (ad_33 at 7.63% and ad_34 at 7.25%). Since ad_34 yields the stronger net contribution ($68.75 vs $21.20), the full $150 budget is allocated to ad_34."
+  }
+}

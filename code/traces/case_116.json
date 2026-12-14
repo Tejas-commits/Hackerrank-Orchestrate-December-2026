@@ -1,0 +1,161 @@
+{
+  "case_id": "case_116",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "timestamp": "2026-12-12T19:08:12.630705+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6068,
+  "output_tokens": 1051,
+  "total_tokens": 7119,
+  "latency_ms": 2714.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6068,
+      "output_tokens": 1051,
+      "latency_ms": 2714.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_167",
+      "ad_188",
+      "ad_71",
+      "ad_72",
+      "ad_73",
+      "ad_74",
+      "case_116",
+      "delivery_882",
+      "delivery_883",
+      "delivery_884",
+      "outcome-report_1785",
+      "outcome-report_1787",
+      "outcome-report_1789",
+      "scope_373",
+      "scope_374",
+      "scope_375",
+      "secondary-report_951",
+      "secondary-report_952",
+      "secondary-report_953"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_373"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_373"
+        },
+        "spend_usd": 586.98,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_374"
+        },
+        "spend_usd": 586.98,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_375"
+        },
+        "spend_usd": 733.68,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_116",
+        "detail": "Client campaign request optimizing for receipt-verified eligible in-store purchases with an invalid campaign-code rate cap of 10%."
+      },
+      {
+        "source_id": "scope_373",
+        "detail": "Eligible scope in Parbhani with ad variant ad_72 showing a confirmed cost per outcome of $6.52 and 10% invalid rate."
+      },
+      {
+        "source_id": "scope_374",
+        "detail": "Eligible scope in Nashik with ad variant ad_71 showing a higher confirmed cost per outcome of $9.78."
+      },
+      {
+        "source_id": "scope_375",
+        "detail": "Ineligible scope in Nashik for ad variant ad_72."
+      },
+      {
+        "source_id": "delivery_882",
+        "detail": "Delivery tracking reference for scope_373 and ad_72."
+      }
+    ],
+    "rationale": "Allocated the full $150 budget to ad variant ad_72 in scope_373 (Parbhani) as it yields the most efficient confirmed cost per verified in-store purchase ($6.52 USD) while successfully meeting the secondary invalid campaign-code rate limit of 10%. Scope_374 with ad_71 is less efficient ($9.78 USD), and scope_375 is ineligible."
+  }
+}

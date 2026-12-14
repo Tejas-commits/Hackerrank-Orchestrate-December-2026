@@ -1,0 +1,213 @@
+{
+  "case_id": "case_409",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "timestamp": "2026-12-12T19:25:13.514540+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 15550,
+  "output_tokens": 2413,
+  "total_tokens": 17963,
+  "latency_ms": 8797.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7164,
+      "output_tokens": 1349,
+      "latency_ms": 4642.4,
+      "validation_errors": [
+        "comparisons_json[1] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8386,
+      "output_tokens": 1064,
+      "latency_ms": 4155.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_409",
+      "ad-limit_897",
+      "ad-limit_898",
+      "ad_01",
+      "ad_02",
+      "ad_03",
+      "ad_04",
+      "ad_05",
+      "ad_143",
+      "ad_144",
+      "ad_212",
+      "ad_213",
+      "case_409",
+      "delivery_2238",
+      "delivery_2239",
+      "delivery_2240",
+      "outcome-report_4707",
+      "outcome-report_5260",
+      "outcome-report_5261",
+      "scope_1281",
+      "scope_1282",
+      "secondary-report_2266",
+      "secondary-report_2267",
+      "secondary-report_2268"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_212",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 49,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_02",
+        "scope": {
+          "scope_id": "scope_1282"
+        },
+        "spend_usd": 301.59,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.1,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "element": "ad_copy",
+        "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "proposed_change": "Add urgency: 'Check your dresser model now to request your free IKEA wall-anchoring kit.'",
+        "reason": "The current copy is functional but lacks a direct call to action that emphasizes the immediate safety benefit.",
+        "source_id": "ad_213"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_409",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_variant_id"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination"
+        ],
+        "finding": "ad_213 outperformed ad_212 with a lower cost per outcome (14.07 USD vs 19.15 USD) and lower rejection rate (8.82% vs 9.8%)."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_213 copy",
+          "B: Proposed urgent copy"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta",
+          "audience",
+          "placement"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "If cost per outcome decreases by >5% with the new copy, adopt the urgent messaging."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_409",
+        "detail": "Performance data confirms ad_213 is the superior variant for the New York placement."
+      },
+      {
+        "source_id": "ad-limit_897",
+        "detail": "Trafficking handoff confirms ad_213 is approved for the current placement."
+      }
+    ],
+    "rationale": "Based on the analyzed A/B test, ad_213 is the most efficient performer for the New York City placement and is allocated the full budget. A follow-up test is proposed to refine the ad copy for urgency, which is budget-neutral and fits the current allocation strategy. The campaign remains focused on the confirmed eligible kit request objective."
+  }
+}

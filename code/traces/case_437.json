@@ -1,0 +1,179 @@
+{
+  "case_id": "case_437",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-08",
+  "timestamp": "2026-12-12T19:27:19.286622+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 18306,
+  "output_tokens": 2227,
+  "total_tokens": 20533,
+  "latency_ms": 10768.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8598,
+      "output_tokens": 1184,
+      "latency_ms": 7144.4,
+      "validation_errors": [
+        "Allocated ('ad_183', 'scope_237') fails secondary limit check (status=pending, meets_limit=None)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9708,
+      "output_tokens": 1043,
+      "latency_ms": 3624.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_437",
+      "ad_127",
+      "ad_128",
+      "ad_129",
+      "ad_130",
+      "ad_183",
+      "ad_208",
+      "ad_209",
+      "case_437",
+      "delivery_690",
+      "delivery_691",
+      "delivery_692",
+      "outcome-report_1436",
+      "outcome-report_1438",
+      "outcome-report_1440",
+      "scope_237",
+      "scope_238",
+      "secondary-report_787",
+      "secondary-report_788",
+      "secondary-report_790"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_237"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_237"
+        },
+        "spend_usd": 652.88,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_183",
+        "scope": {
+          "scope_id": "scope_237"
+        },
+        "spend_usd": 652.88,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_238"
+        },
+        "spend_usd": 554.96,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 9.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_437",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "media asset",
+          "total spend"
+        ],
+        "finding": "The treatment (ad_183) achieved a lower cost per outcome ($3.55) compared to the control (ad_127) at $5.83, but the secondary substitution rate for the treatment remains pending."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_437",
+        "detail": "A/B test comparing ad_127 and ad_183 in the Northeast region."
+      },
+      {
+        "source_id": "scope_237",
+        "detail": "Northeast scope eligible for $160 allocation."
+      }
+    ],
+    "rationale": "While ad_183 showed superior primary performance, it cannot be allocated budget because its secondary substitution rate is currently pending and does not meet the verified limit requirement. Therefore, we are allocating the full $160 budget to the control ad_127, which is confirmed to meet the secondary substitution rate limit of 10%."
+  }
+}

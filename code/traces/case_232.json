@@ -1,0 +1,193 @@
+{
+  "case_id": "case_232",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "timestamp": "2026-12-12T19:14:17.207976+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6242,
+  "output_tokens": 1331,
+  "total_tokens": 7573,
+  "latency_ms": 3326.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6242,
+      "output_tokens": 1331,
+      "latency_ms": 3326.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_93",
+      "ad_101",
+      "ad_102",
+      "ad_103",
+      "ad_104",
+      "ad_105",
+      "ad_106",
+      "ad_175",
+      "ad_176",
+      "case_232",
+      "delivery_983",
+      "delivery_984",
+      "delivery_985",
+      "outcome-report_2017",
+      "outcome-report_2018",
+      "outcome-report_2021",
+      "scope_440",
+      "scope_441",
+      "secondary-report_1052",
+      "secondary-report_1053",
+      "secondary-report_1054"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_440"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_440"
+        },
+        "spend_usd": 480.52,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_440"
+        },
+        "spend_usd": 404.64,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_441"
+        },
+        "spend_usd": 202.32,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 25.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "polaroid frame and product callouts",
+        "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "proposed_change": "Revise the handwritten text overlay to highlight the Da Hong Pao tea texture and cocoa dusting more prominently before launching follow-up tests.",
+        "reason": "The current cohort for ad_102 has a settled count of zero outcomes, necessitating a creative refresh.",
+        "source_id": "delivery_983"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_102 original graphic",
+          "B: ad_102 revised cocoa and text framing"
+        ],
+        "varied": [
+          "creative text overlay"
+        ],
+        "held_fixed": [
+          "media background",
+          "target audience",
+          "placement"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 68,
+        "fits_budget": true,
+        "decision_rule": "Proceed with the follow-up creative test for ad_102 since the current cohort has a settled count of zero outcomes."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_232",
+        "detail": "Client request regarding revising the next creative after a disappointing launch for fulfilled paid featured-drink orders."
+      },
+      {
+        "source_id": "ad-limit_93",
+        "detail": "Approved spending ceiling for scope_440 and ad_101."
+      },
+      {
+        "source_id": "delivery_983",
+        "detail": "Delivery line for ad_102 showing zero settled outcomes."
+      },
+      {
+        "source_id": "scope_440",
+        "detail": "Eligible scope for Los Angeles."
+      },
+      {
+        "source_id": "scope_441",
+        "detail": "Ineligible scope for Orange County."
+      }
+    ],
+    "rationale": "We commit USD 67 to ad_101 on scope_440 according to the active ad limit, leaving USD 68 unallocated. Because ad_102 has a settled qualifying outcome count of zero in its current cohort, we propose a follow-up creative test for ad_102. The test fits within the available unallocated budget and addresses the disappointing launch."
+  }
+}

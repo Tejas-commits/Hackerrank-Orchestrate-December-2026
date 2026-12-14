@@ -1,0 +1,150 @@
+{
+  "case_id": "case_417",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "timestamp": "2026-12-12T19:25:17.237945+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6239,
+  "output_tokens": 872,
+  "total_tokens": 7111,
+  "latency_ms": 3996.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6239,
+      "output_tokens": 872,
+      "latency_ms": 3996.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_149",
+      "ad_150",
+      "ad_210",
+      "ad_211",
+      "ad_24",
+      "ad_25",
+      "ad_26",
+      "ad_27",
+      "case_417",
+      "delivery_1136",
+      "delivery_1137",
+      "delivery_1138",
+      "outcome-report_2368",
+      "outcome-report_2370",
+      "outcome-report_2372",
+      "scope_540",
+      "scope_541",
+      "secondary-report_1205",
+      "secondary-report_1206",
+      "secondary-report_1207"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_540"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_540"
+        },
+        "spend_usd": 335.84,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_540"
+        },
+        "spend_usd": 335.84,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_541"
+        },
+        "spend_usd": 419.76,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_417",
+        "detail": "Campaign objective is to minimize cost per unique confirmed guide download while maintaining a failed delivery rate <= 8%."
+      },
+      {
+        "source_id": "scope_540",
+        "detail": "Eligible scope for US-based API owners."
+      }
+    ],
+    "rationale": "Ad ad_24 is the most efficient performer in scope_540 with a cost per outcome of $4.00, which meets the secondary metric constraint of <= 8% failed delivery rate. Ad ad_25 has a higher cost per outcome of $5.25. Therefore, the full $140 budget is allocated to ad_24 to maximize guide downloads."
+  }
+}

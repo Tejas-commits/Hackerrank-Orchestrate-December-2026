@@ -1,0 +1,176 @@
+{
+  "case_id": "case_217",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "timestamp": "2026-12-12T19:14:07.643874+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5525,
+  "output_tokens": 1121,
+  "total_tokens": 6646,
+  "latency_ms": 2744.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5525,
+      "output_tokens": 1121,
+      "latency_ms": 2744.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_131",
+      "ad_132",
+      "ad_133",
+      "ad_134",
+      "ad_184",
+      "case_217",
+      "delivery_2086",
+      "delivery_2087",
+      "delivery_2088",
+      "delivery_2089",
+      "outcome-report_4383",
+      "outcome-report_4385",
+      "outcome-report_4387",
+      "scope_1171",
+      "scope_1172",
+      "scope_1173",
+      "secondary-report_2137",
+      "secondary-report_2138",
+      "secondary-report_2139"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1172"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1171"
+        },
+        "spend_usd": 488.16,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1172"
+        },
+        "spend_usd": 516.88,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1172"
+        },
+        "spend_usd": 516.88,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1173"
+        },
+        "spend_usd": 608.76,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_217",
+        "detail": "Client review referencing delivery_2089 for past performance benchmark evaluation."
+      },
+      {
+        "source_id": "delivery_2089",
+        "detail": "Reference extract providing historical baseline performance data for ad_131 under scope_1171."
+      },
+      {
+        "source_id": "scope_1172",
+        "detail": "The only eligible scope for sandbox campaign deployment in Texas with confirmed performance."
+      }
+    ],
+    "rationale": "Delivery report 2089 serves as a usable benchmark indicating historical performance in past scopes, though scope_1171 is ineligible. For the current campaign, all budget is allocated to the eligible Texas scope_1172 using ad_variant_id ad_131, which meets the cost-per-outcome and failure rate limits."
+  }
+}

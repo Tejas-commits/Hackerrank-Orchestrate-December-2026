@@ -1,0 +1,202 @@
+{
+  "case_id": "case_153",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "timestamp": "2026-12-12T19:10:15.434771+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5810,
+  "output_tokens": 1490,
+  "total_tokens": 7300,
+  "latency_ms": 3838.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5810,
+      "output_tokens": 1490,
+      "latency_ms": 3838.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_43",
+      "ad_160",
+      "ad_161",
+      "ad_54",
+      "ad_55",
+      "ad_56",
+      "ad_57",
+      "case_153",
+      "delivery_783",
+      "delivery_784",
+      "delivery_785",
+      "outcome-report_1565",
+      "outcome-report_1567",
+      "outcome-report_1569",
+      "scope_309",
+      "scope_310",
+      "secondary-report_852",
+      "secondary-report_853",
+      "secondary-report_854"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "allocation_usd": 73
+      }
+    ],
+    "unallocated_budget_usd": 43,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "spend_usd": 102,
+        "qualifying_outcomes": 25,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "spend_usd": 102,
+        "qualifying_outcomes": 32,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 23.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "spend_usd": 102,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "element": "ad copy",
+        "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "proposed_change": "Incorporate a concrete cost-ownership example illustrating specific allocation of model token usage (e.g., matching Claude Opus costs directly to engineering or product team keys).",
+        "reason": "Tests whether adding a concrete cost-ownership example improves clarity and reduces no-show rates for finance teams.",
+        "source_id": "ad_54"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Standard copy focusing on general AI token spend ownership (ad_54)",
+          "Arm B: Copy featuring a concrete cost-ownership example with specific team key mapping"
+        ],
+        "varied": [
+          "Ad copy clarity and inclusion of concrete cost-ownership example"
+        ],
+        "held_fixed": [
+          "Targeting (Northeast finance teams)",
+          "Visual creative asset",
+          "Call to action"
+        ],
+        "estimated_cost_usd": 60,
+        "available_for_test_usd": 43,
+        "fits_budget": false,
+        "decision_rule": "Switch rollout preference if the concrete example arm reduces qualified demo no-show rate below 17% while keeping cost per attended demo under $4.50."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_153",
+        "detail": "Campaign plan request for ramping qualified demo attendees from finance teams with a budget of $196."
+      },
+      {
+        "source_id": "ad-limit_43",
+        "detail": "Signed placement clearance capping ad_54 spend at $80 in scope_309."
+      },
+      {
+        "source_id": "scope_309",
+        "detail": "Northeast scope eligibility and max spend cap."
+      },
+      {
+        "source_id": "scope_310",
+        "detail": "West Coast scope eligibility and max spend cap."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Baseline compliant ad variant meeting secondary no-show limit in Northeast."
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Baseline compliant ad variant meeting secondary no-show limit in West Coast (scope_310)."
+      }
+    ],
+    "rationale": "Allocated $80 to ad_54 in the Northeast (scope_309) adhering to the ad limit cap, and $73 to ad_55 in the West Coast (scope_310), utilizing mature baseline metrics where secondary no-show limits are met. The remaining unallocated budget of $43 is insufficient to fully fund the proposed A/B test in the Northeast which requires $60 ($24 per arm + $12 setup fee), so the test is marked as not fitting the current budget constraint."
+  }
+}

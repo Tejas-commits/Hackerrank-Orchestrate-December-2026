@@ -1,0 +1,167 @@
+{
+  "case_id": "case_334",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-10",
+  "timestamp": "2026-12-12T19:20:10.658065+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 9287,
+  "output_tokens": 1044,
+  "total_tokens": 10331,
+  "latency_ms": 2715.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9287,
+      "output_tokens": 1044,
+      "latency_ms": 2715.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_280",
+      "ad-limit_281",
+      "ad_147",
+      "ad_148",
+      "ad_18",
+      "ad_19",
+      "ad_20",
+      "ad_21",
+      "ad_22",
+      "ad_23",
+      "case_334",
+      "delivery_1616",
+      "delivery_1617",
+      "delivery_1618",
+      "outcome-report_3399",
+      "outcome-report_3401",
+      "outcome-report_3403",
+      "scope_850",
+      "scope_851",
+      "secondary-report_1685",
+      "secondary-report_1686",
+      "secondary-report_1687"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "allocation_usd": 67
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_851"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 33,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "spend_usd": 1119.43,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_850"
+        },
+        "spend_usd": 1119.43,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_851"
+        },
+        "spend_usd": 1189.5,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 18.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_334",
+        "detail": "Campaign context and parameters for allocating budget towards confirmed free-gift claims."
+      },
+      {
+        "source_id": "scope_850",
+        "detail": "Greater London scope where ad_23 achieves superior performance with a $6.15 cost per outcome."
+      },
+      {
+        "source_id": "scope_851",
+        "detail": "West Midlands scope funded with ad_23 adhering to the maximum spend limit."
+      },
+      {
+        "source_id": "ad-limit_281",
+        "detail": "Placement approval for ad_23 in scope_850."
+      }
+    ],
+    "rationale": "Ad variant ad_23 significantly outperforms ad_21 in Greater London (scope_850) with a lower cost per outcome ($6.15 vs $10.76) while keeping the secondary rejection rate well within limits. Therefore, we fully allocate baseline funding to ad_23 across scope_850 ($67) and scope_851 ($35), leaving the remaining $33 unallocated."
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "case_id": "case_466",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "timestamp": "2026-12-12T19:29:21.947329+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 5745,
+  "output_tokens": 855,
+  "total_tokens": 6600,
+  "latency_ms": 2528.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5745,
+      "output_tokens": 855,
+      "latency_ms": 2528.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_06",
+      "ad_07",
+      "ad_08",
+      "ad_09",
+      "ad_10",
+      "ad_11",
+      "ad_145",
+      "case_466",
+      "delivery_1169",
+      "delivery_1170",
+      "delivery_1171",
+      "outcome-report_2443",
+      "outcome-report_2445",
+      "outcome-report_2447",
+      "scope_562",
+      "scope_563",
+      "secondary-report_1238",
+      "secondary-report_1239",
+      "secondary-report_1240"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_562"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_562"
+        },
+        "spend_usd": 809.28,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 198,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_562"
+        },
+        "spend_usd": 809.28,
+        "qualifying_outcomes": 153,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 153,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_563"
+        },
+        "spend_usd": 1011.69,
+        "qualifying_outcomes": 252,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 252,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_466",
+        "detail": "Campaign optimization for net fulfilled Apple units with a 6% late gift fulfillment rate cap."
+      },
+      {
+        "source_id": "scope_562",
+        "detail": "Eligible scope for ad_11 and ad_09 in Twin Cities."
+      }
+    ],
+    "rationale": "Ad variant ad_09 is disqualified from further allocation due to exceeding the 6% late gift fulfillment rate limit (7%). Ad_11 is the only eligible candidate meeting the secondary metric constraint and is allocated the full $125 budget to maximize net fulfilled units within the defined limits."
+  }
+}

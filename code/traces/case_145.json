@@ -1,0 +1,183 @@
+{
+  "case_id": "case_145",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "timestamp": "2026-12-12T19:11:04.538616+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 13387,
+  "output_tokens": 2275,
+  "total_tokens": 15662,
+  "latency_ms": 5703.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6152,
+      "output_tokens": 1047,
+      "latency_ms": 2743.4,
+      "validation_errors": [
+        "evidence_refs_json[0] missing non-empty 'detail'.",
+        "evidence_refs_json[1] missing non-empty 'detail'.",
+        "evidence_refs_json[2] missing non-empty 'detail'.",
+        "evidence_refs_json[3] missing non-empty 'detail'.",
+        "evidence_refs_json[4] missing non-empty 'detail'.",
+        "evidence_refs_json[5] missing non-empty 'detail'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7235,
+      "output_tokens": 1228,
+      "latency_ms": 2960.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_749",
+      "ad-limit_751",
+      "ad_173",
+      "ad_218",
+      "ad_219",
+      "ad_92",
+      "ad_93",
+      "ad_94",
+      "ad_95",
+      "ad_96",
+      "case_145",
+      "delivery_906",
+      "delivery_907",
+      "delivery_908",
+      "outcome-report_1843",
+      "outcome-report_1844",
+      "outcome-report_1846",
+      "scope_389",
+      "scope_390",
+      "secondary-report_975",
+      "secondary-report_976",
+      "secondary-report_977"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 221,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 289,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_390"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 476,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_145",
+        "detail": "Request for evaluating the California Nike Air Monarch IV media block reservation with a budget of USD 125.0."
+      },
+      {
+        "source_id": "scope_389",
+        "detail": "Eligible scope in California, US on Google Display mobile iOS with max spend USD 125.0."
+      },
+      {
+        "source_id": "ad-limit_749",
+        "detail": "Signed account finance terms for ad_92 specifying a contribution of $28.00 per qualifying order before incentive."
+      },
+      {
+        "source_id": "ad-limit_751",
+        "detail": "Signed account finance terms for ad_93 specifying a contribution of $18.00 per qualifying order before incentive."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Candidate ad variant yielding 221 qualifying outcomes on historical spend of USD 1480.87 in scope_389."
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Candidate ad variant yielding 289 qualifying outcomes on historical spend of USD 1480.87 in scope_389."
+      }
+    ],
+    "rationale": "Evaluating the two available $125 reservations in California (scope_389), ad_92 yields 18 qualifying outcomes (floor of 125 * 221 / 1480.87) with $28.00 contribution per order minus $2.00 incentive, resulting in a net value of $343.00. Meanwhile, ad_93 yields 24 qualifying outcomes (floor of 125 * 289 / 1480.87) with $18.00 contribution per order minus $2.00 incentive, resulting in a net value of $259.00. Both ads meet the secondary return rate limit (<= 10%), and both offer positive net value, so the full $125 budget is allocated to ad_92 to maximize net value."
+  }
+}

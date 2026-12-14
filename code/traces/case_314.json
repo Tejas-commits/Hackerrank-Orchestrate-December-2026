@@ -1,0 +1,178 @@
+{
+  "case_id": "case_314",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "timestamp": "2026-12-12T19:19:09.469178+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10753,
+  "output_tokens": 1094,
+  "total_tokens": 11847,
+  "latency_ms": 2981.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10753,
+      "output_tokens": 1094,
+      "latency_ms": 2981.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_139",
+      "ad_140",
+      "ad_141",
+      "ad_142",
+      "ad_187",
+      "ad_202",
+      "ad_203",
+      "case_314",
+      "delivery_2173",
+      "delivery_2174",
+      "delivery_2175",
+      "delivery_2176",
+      "outcome-report_4564",
+      "outcome-report_4566",
+      "outcome-report_4568",
+      "scope_1234",
+      "scope_1235",
+      "scope_1236",
+      "secondary-report_2212",
+      "secondary-report_2213",
+      "secondary-report_2214"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1235"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1234"
+        },
+        "spend_usd": 273.92,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1235"
+        },
+        "spend_usd": 290.04,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1235"
+        },
+        "spend_usd": 290.04,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1236"
+        },
+        "spend_usd": 341.64,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_314",
+        "detail": "Reference extract delivery_2176 reviewed for historical benchmark suitability."
+      },
+      {
+        "source_id": "delivery_2176",
+        "detail": "Reference delivery extract used for baseline benchmark comparison."
+      },
+      {
+        "source_id": "scope_1235",
+        "detail": "Eligible scope in US Northeast with confirmed positive performance for ad_139."
+      }
+    ],
+    "rationale": "Following the baseline allocations and eligibility rules, the entire USD 130 budget is allocated to ad_139 under scope_1235. Historical delivery extract delivery_2176 provides a usable benchmark for assessing engagement and conversion performance. All secondary verification failure limits are satisfied."
+  }
+}

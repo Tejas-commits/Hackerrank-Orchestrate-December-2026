@@ -1,0 +1,200 @@
+{
+  "case_id": "case_541",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "timestamp": "2026-12-12T19:35:14.999396+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 10943,
+  "output_tokens": 1296,
+  "total_tokens": 12239,
+  "latency_ms": 3589.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10943,
+      "output_tokens": 1296,
+      "latency_ms": 3589.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_541",
+      "ad_139",
+      "ad_140",
+      "ad_141",
+      "ad_142",
+      "ad_187",
+      "ad_202",
+      "ad_203",
+      "case_541",
+      "delivery_711",
+      "delivery_712",
+      "delivery_713",
+      "delivery_714",
+      "outcome-report_1478",
+      "outcome-report_1480",
+      "outcome-report_1482",
+      "outcome-report_1484",
+      "scope_250",
+      "scope_251",
+      "scope_252",
+      "secondary-report_809",
+      "secondary-report_810",
+      "secondary-report_811",
+      "secondary-report_812"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_250"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_250"
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_250"
+        },
+        "spend_usd": 255.5,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 11.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_251"
+        },
+        "spend_usd": 362.05,
+        "qualifying_outcomes": 145,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 11.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_252"
+        },
+        "spend_usd": 170.35,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 1.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_187",
+        "element": "opening-line",
+        "reference": "Verify the assigned workflow result before finishing the exercise.",
+        "proposed_change": "Shift focus to the specific 'practice organization' verification step in the opening line to reduce ambiguity.",
+        "reason": "The current experiment shows inconclusive performance gains; clarifying the verification location may improve the workflow completion rate.",
+        "source_id": "ab-test_541"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_541",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening-line"
+        ],
+        "held_fixed": [
+          "media",
+          "cta",
+          "offer"
+        ],
+        "finding": "The addition of the verification instruction in the opening line did not yield a statistically significant improvement in cost per outcome compared to the incumbent."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_541",
+        "detail": "Comparison of ad_139 and ad_187 performance in scope_250."
+      }
+    ],
+    "rationale": "The experiment comparing the original opening line (ad_139) and the verification-focused line (ad_187) was inconclusive regarding cost efficiency. I have allocated the remaining budget to ad_187 to continue gathering data while refining the creative focus on the verification step. This approach maintains compliance with the secondary metric limit while testing if clearer instructions improve workflow completion."
+  }
+}

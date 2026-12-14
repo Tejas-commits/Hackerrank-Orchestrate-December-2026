@@ -1,0 +1,181 @@
+{
+  "case_id": "case_306",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-19",
+  "timestamp": "2026-12-12T19:18:17.464967+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 7357,
+  "output_tokens": 1189,
+  "total_tokens": 8546,
+  "latency_ms": 3008.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7357,
+      "output_tokens": 1189,
+      "latency_ms": 3008.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_164",
+      "ad_165",
+      "ad_63",
+      "ad_64",
+      "ad_65",
+      "ad_66",
+      "case_306",
+      "delivery_2169",
+      "delivery_2170",
+      "delivery_2171",
+      "delivery_2172",
+      "outcome-report_4556",
+      "outcome-report_4558",
+      "outcome-report_4560",
+      "scope_1231",
+      "scope_1232",
+      "scope_1233",
+      "secondary-report_2209",
+      "secondary-report_2210",
+      "secondary-report_2211"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1231"
+        },
+        "spend_usd": 1220.52,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "spend_usd": 1292.2,
+        "qualifying_outcomes": 266,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "spend_usd": 1292.2,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1233"
+        },
+        "spend_usd": 1521.94,
+        "qualifying_outcomes": 406,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_306",
+        "detail": "Campaign review referencing delivery_2172 and evaluating historical benchmarks and eligible first app open attribution."
+      },
+      {
+        "source_id": "delivery_2172",
+        "detail": "Past delivery extract used as the benchmark reference for outbound clicks and funnel metrics."
+      },
+      {
+        "source_id": "scope_1232",
+        "detail": "Eligible target scope for campaign 14 in designated area A with iOS mobile devices."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Best performing eligible ad variant in scope_1232 achieving a confirmed cost per outcome of $4.86."
+      }
+    ],
+    "rationale": "Reference extract delivery_2172 provides a usable benchmark for outbound engagement, but historical performance in scope_1232 confirms ad_63 as the superior variant with a cost per eligible first app open of $4.86 while staying well within the secondary rejection rate limit. The entire budget of $140.00 is allocated to ad_63 in scope_1232 as other scopes are ineligible."
+  }
+}

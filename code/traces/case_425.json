@@ -1,0 +1,211 @@
+{
+  "case_id": "case_425",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "timestamp": "2026-12-12T19:25:30.962521+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 12459,
+  "output_tokens": 2414,
+  "total_tokens": 14873,
+  "latency_ms": 7088.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5655,
+      "output_tokens": 1248,
+      "latency_ms": 3974.5,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6804,
+      "output_tokens": 1166,
+      "latency_ms": 3114.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_100",
+      "ad_174",
+      "ad_97",
+      "ad_98",
+      "ad_99",
+      "case_425",
+      "delivery_2245",
+      "delivery_2246",
+      "delivery_2247",
+      "delivery_2248",
+      "outcome-report_4718",
+      "outcome-report_4720",
+      "outcome-report_4722",
+      "scope_1286",
+      "scope_1287",
+      "scope_1288",
+      "secondary-report_2272",
+      "secondary-report_2273",
+      "secondary-report_2274"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1286"
+        },
+        "spend_usd": 898.44,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "spend_usd": 951.36,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1287"
+        },
+        "spend_usd": 951.36,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1288"
+        },
+        "spend_usd": 1120.32,
+        "qualifying_outcomes": 288,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "visual_style",
+        "reference": "media/puma/app-early-access-1829335934289583.jpg",
+        "proposed_change": "Test studio-style imagery (ad_99) against current retro-room imagery (ad_97) to optimize conversion.",
+        "reason": "Ad 97 is currently the most efficient performer in scope_1287, but testing visual framing against the studio-lit creative (ad_99) could further lower the cost per fulfilled first order.",
+        "source_id": "ad_97"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_97 (Retro Room)",
+          "B: ad_99 (Studio Purple)"
+        ],
+        "varied": [
+          "creative_visual_style"
+        ],
+        "held_fixed": [
+          "scope_1287",
+          "cta"
+        ],
+        "estimated_cost_usd": 130,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "If budget becomes available, test creative visual style in Colorado to determine if studio-style imagery outperforms retro-themed imagery for first-order conversion."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_2248",
+        "detail": "Reference extract for performance analysis of landing page sessions and engaged sessions."
+      },
+      {
+        "source_id": "scope_1287",
+        "detail": "Eligible scope for current budget allocation in Colorado."
+      }
+    ],
+    "rationale": "Ad 97 is the most efficient performer within the eligible Colorado scope (scope_1287) with a cost per outcome of $5.66 compared to $7.93 for ad 98. Given the budget constraint of $130, we are allocating the full amount to ad 97 to maximize fulfilled first app orders. No further testing is currently feasible due to zero unallocated budget."
+  }
+}

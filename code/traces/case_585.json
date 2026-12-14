@@ -1,0 +1,164 @@
+{
+  "case_id": "case_585",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-15",
+  "timestamp": "2026-12-12T19:39:16.046741+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 13641,
+  "output_tokens": 801,
+  "total_tokens": 14442,
+  "latency_ms": 3984.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 13641,
+      "output_tokens": 801,
+      "latency_ms": 3984.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_458",
+      "ad-limit_459",
+      "ad_117",
+      "ad_118",
+      "ad_119",
+      "ad_120",
+      "ad_121",
+      "ad_122",
+      "ad_181",
+      "ad_200",
+      "ad_201",
+      "case_585",
+      "delivery_1885",
+      "delivery_1886",
+      "delivery_1887",
+      "outcome-report_3964",
+      "outcome-report_3966",
+      "outcome-report_3968",
+      "scope_1035",
+      "scope_1036",
+      "secondary-report_1954",
+      "secondary-report_1955",
+      "secondary-report_1956"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1035"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1036"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 40,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1035"
+        },
+        "spend_usd": 838.11,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1035"
+        },
+        "spend_usd": 838.11,
+        "qualifying_outcomes": 234,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1036"
+        },
+        "spend_usd": 890.5,
+        "qualifying_outcomes": 117,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad_118",
+        "detail": "Ad 118 consistently outperforms ad 117 in cost per retained order and return rate metrics across eligible scopes."
+      },
+      {
+        "source_id": "scope_1035",
+        "detail": "Scope 1035 reached max allocation for ad 118."
+      },
+      {
+        "source_id": "scope_1036",
+        "detail": "Scope 1036 reached max allocation for ad 118."
+      }
+    ],
+    "rationale": "Ad 118 is the clear performance leader for retained Soundgear Clips orders, maintaining a lower cost per outcome and return rate than ad 117. We have allocated the maximum allowable budget to ad 118 in both California and Florida scopes as per the performance data. The remaining budget is unallocated as no other eligible variants currently meet the performance criteria for scaling."
+  }
+}

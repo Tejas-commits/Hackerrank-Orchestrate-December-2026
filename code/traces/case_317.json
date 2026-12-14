@@ -1,0 +1,182 @@
+{
+  "case_id": "case_317",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "timestamp": "2026-12-12T19:19:12.046364+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8443,
+  "output_tokens": 1184,
+  "total_tokens": 9627,
+  "latency_ms": 2918.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8443,
+      "output_tokens": 1184,
+      "latency_ms": 2918.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_317",
+      "ad_151",
+      "ad_152",
+      "ad_196",
+      "ad_197",
+      "ad_28",
+      "ad_29",
+      "ad_30",
+      "ad_31",
+      "case_317",
+      "delivery_555",
+      "delivery_556",
+      "delivery_557",
+      "outcome-report_1166",
+      "outcome-report_1168",
+      "outcome-report_1170",
+      "scope_148",
+      "scope_149",
+      "secondary-report_645",
+      "secondary-report_646",
+      "secondary-report_647"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "spend_usd": 475.56,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "spend_usd": 475.56,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_149"
+        },
+        "spend_usd": 404.24,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_317",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy (\"Check all four devices before you start switching your household.\")"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Adding the pre-check opening line in ad_151 significantly improved the primary metric cost per qualifying household from $9.15 (control ad_28) down to $4.40 while keeping the transfer failure rate well within the 10% limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_317",
+        "detail": "Case context and rules for crediting eligible households when four distinct lines are active within seven days."
+      },
+      {
+        "source_id": "ab-test_317",
+        "detail": "A/B test confirming the performance improvement from the creative copy edit in ad_151."
+      },
+      {
+        "source_id": "scope_148",
+        "detail": "Eligible Dallas-Fort Worth scope allocated to winning variant ad_151."
+      },
+      {
+        "source_id": "ad_151",
+        "detail": "Winning ad variant featuring the successful copy edit."
+      }
+    ],
+    "rationale": "The account team can claim that adding the upfront device check copy successfully improved performance, cutting the cost per outcome from $9.15 to $4.40 while maintaining transfer failure rates below the 10% threshold. The remaining USD 145 budget is fully allocated to the winning variant ad_151 in scope_148."
+  }
+}

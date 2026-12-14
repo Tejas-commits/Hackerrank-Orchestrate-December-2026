@@ -1,0 +1,159 @@
+{
+  "case_id": "case_242",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-16",
+  "timestamp": "2026-12-12T19:15:12.677334+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 4958,
+  "output_tokens": 988,
+  "total_tokens": 5946,
+  "latency_ms": 2655.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 4958,
+      "output_tokens": 988,
+      "latency_ms": 2655.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_100",
+      "ad_174",
+      "ad_97",
+      "ad_98",
+      "ad_99",
+      "case_242",
+      "delivery_2110",
+      "delivery_2111",
+      "delivery_2112",
+      "outcome-report_4433",
+      "outcome-report_4435",
+      "outcome-report_4437",
+      "scope_1188",
+      "scope_1189",
+      "secondary-report_2158",
+      "secondary-report_2159",
+      "secondary-report_2160"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1188"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1188"
+        },
+        "spend_usd": 567.63,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1188"
+        },
+        "spend_usd": 567.63,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_1189"
+        },
+        "spend_usd": 691.32,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_242",
+        "detail": "Campaign request targeting mobile shoppers in Colorado for early-access drop app orders."
+      },
+      {
+        "source_id": "scope_1188",
+        "detail": "Eligible scope in Colorado, Instagram Feed, iOS, matching the active baseline allocation."
+      },
+      {
+        "source_id": "scope_1189",
+        "detail": "Ineligible scope in Texas for ad variant targeting."
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Eligible ad variant meeting placement review requirements with early-access drop wording."
+      },
+      {
+        "source_id": "delivery_2110",
+        "detail": "Delivery tracking attributed new app installs for ad_97."
+      }
+    ],
+    "rationale": "Funded the eligible baseline ad ad_97 within scope_1188 at USD 130 to meet the cost per fulfilled first app order objective under the Colorado placement review. Scope_1189 remains ineligible and excluded from allocation. All constraints and secondary metrics meet the required limits."
+  }
+}

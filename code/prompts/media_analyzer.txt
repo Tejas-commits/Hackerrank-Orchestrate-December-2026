@@ -1,0 +1,28 @@
+Analyze the provided marketing creative asset ({media_type}) for campaign "{campaign_id}" (ad_id: "{ad_id}", brand: "{brand}").
+Return ONLY valid JSON matching this exact schema, with no markdown fences or extra commentary:
+{{
+  "media_path": "{media_path}",
+  "media_type": "{media_type}",
+  "language": "<ISO or human language name of copy/audio/text, e.g. English, Korean, Spanish, Hindi>",
+  "summary": "<1-2 concise sentences describing what viewers see/hear>",
+  "subjects_and_setting": ["<person, product, packaging, storefront, background details>"],
+  "on_screen_text": ["<exact visible text, headlines, labels, store/parlour/city names, prices, offers>"],
+  "cta_visible_or_spoken": "<exact CTA text/button/spoken call to action or null>",
+  "brand_and_location_mentions": ["<any explicit brand, city, neighborhood, parlour, SKU, or flavor shown>"],
+  "offers_or_incentives": ["<any discounts, free delivery, promo codes, bundle terms shown or spoken>"],
+  "video_timeline": [
+    {{
+      "timestamp": "MM:SS–MM:SS",
+      "visual": "<what happens visually in this segment>",
+      "audio_or_vo": "<spoken voiceover, dialogue, sound cues, or 'none'>",
+      "on_screen_text": "<text/UI/CTA shown in this segment or null>",
+      "is_product_demo": true,
+      "is_cta": false
+    }}
+  ]
+}}
+
+Rules:
+- For images, set "video_timeline" to [].
+- For videos, start from "00:00" and cover every distinct scene/cut, product demo moment, UI selector, packaging close-up, and CTA end-card with accurate MM:SS–MM:SS timestamps (use tenths like 00:07.8 when a transition occurs mid-second).
+- Transcribe exact visible text, store/parlour names, SKUs, and offers verbatim so downstream checks can verify creative-to-placement eligibility.

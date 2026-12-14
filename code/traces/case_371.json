@@ -1,0 +1,188 @@
+{
+  "case_id": "case_371",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "timestamp": "2026-12-12T19:22:09.817233+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6207,
+  "output_tokens": 1350,
+  "total_tokens": 7557,
+  "latency_ms": 3509.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6207,
+      "output_tokens": 1350,
+      "latency_ms": 3509.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80",
+      "case_371",
+      "delivery_2208",
+      "delivery_2209",
+      "delivery_2210",
+      "outcome-report_4640",
+      "outcome-report_4642",
+      "outcome-report_4644",
+      "scope_1261",
+      "scope_1262",
+      "secondary-report_2239",
+      "secondary-report_2240",
+      "secondary-report_2241"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1261"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1261"
+        },
+        "spend_usd": 600.88,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1261"
+        },
+        "spend_usd": 600.88,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1262"
+        },
+        "spend_usd": 707.68,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad copy",
+        "reference": "ad_77",
+        "proposed_change": "Introduce a duration or length-of-test incentive message (such as a 72-hour test drive framework or grant reminder) inspired by peer competitor Ford Pro UK.",
+        "reason": "Ford Pro UK successfully utilizes extended test drive offerings (e.g. 72-hour test drive in the Ranger Plug-In Hybrid) and grant information to drive commercial engagement.",
+        "source_id": "ad_77"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard Kangoo test drive booking CTA",
+          "B: Extended duration or grant-backed test drive engagement copy inspired by Ford Pro UK"
+        ],
+        "varied": [
+          "ad copy and incentive framing"
+        ],
+        "held_fixed": [
+          "scope_1261",
+          "budget",
+          "target audience"
+        ],
+        "estimated_cost_usd": 150,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Test new creative variant if unallocated testing allowance permits; otherwise maintain baseline allocation on the most cost-effective eligible variant."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_371",
+        "detail": "Review requested using delivery_2211 as reference, setting engagement targets based on Ford Pro UK, and determining spend for eligible Kangoo E-Tech test drives."
+      },
+      {
+        "source_id": "scope_1261",
+        "detail": "Greater London scope is eligible with a maximum spend limit of USD 155.0."
+      },
+      {
+        "source_id": "scope_1262",
+        "detail": "West Midlands scope is marked as ineligible (eligible: false) and receives zero spend."
+      },
+      {
+        "source_id": "ad_77",
+        "detail": "Peer ad from Ford Pro UK promoting a 72-hour test drive used as inspiration for creative engagement structure."
+      }
+    ],
+    "rationale": "All available budget (USD 155.0) is allocated to the eligible Greater London scope (scope_1261) using ad variant ad_75, which demonstrates a superior confirmed cost per outcome of USD 5.01 compared to ad_76. West Midlands scope_1262 remains ineligible and receives no funding. A creative test referencing Ford Pro UK's extended test drive framing is proposed for future testing cycles subject to allowance availability."
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "case_id": "case_643",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-24",
+  "timestamp": "2026-12-12T19:43:31.118031+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 16019,
+  "output_tokens": 1138,
+  "total_tokens": 17157,
+  "latency_ms": 5646.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 16019,
+      "output_tokens": 1138,
+      "latency_ms": 5646.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_643",
+      "ad_107",
+      "ad_108",
+      "ad_109",
+      "ad_110",
+      "ad_111",
+      "ad_112",
+      "ad_177",
+      "ad_178",
+      "ad_191",
+      "ad_204",
+      "ad_205",
+      "case_643",
+      "delivery_2485",
+      "delivery_2486",
+      "delivery_2487",
+      "outcome-report_5206",
+      "outcome-report_5208",
+      "outcome-report_5210",
+      "scope_1464",
+      "scope_1465",
+      "secondary-report_2496",
+      "secondary-report_2497",
+      "secondary-report_2498"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1464"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1464"
+        },
+        "spend_usd": 112.7,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.99,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_191",
+        "scope": {
+          "scope_id": "scope_1464"
+        },
+        "spend_usd": 112.7,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1465"
+        },
+        "spend_usd": 95.79,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 1.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_643",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy_language"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "media_asset",
+          "total_spend"
+        ],
+        "finding": "The Spanish variant (ad_191) shows a lower cost per outcome (4.03 USD) compared to the English control (8.05 USD), but its misrouting rate remains pending."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_643",
+        "detail": "The Spanish variant (ad_191) has 1 misroute out of 98 adjudicated checkouts. With 2 unresolved checkouts, the best-case rate is 1% (1/100) and the worst-case rate is 3% (3/100). Since the worst-case rate exceeds the 2% limit, we cannot authorize spend for ad_191 today."
+      },
+      {
+        "source_id": "scope_1464",
+        "detail": "Scope 1464 is the only eligible scope for today's budget allocation."
+      }
+    ],
+    "rationale": "The Spanish variant (ad_191) fails the worst-case misrouting rate check (3% > 2% limit) due to the two unresolved checkouts. Consequently, we are allocating the full budget to the English control (ad_107), which is confirmed to be within the 2% misrouting limit. The Spanish variant can tolerate at most one additional misroute to remain at or below the 2% threshold."
+  }
+}

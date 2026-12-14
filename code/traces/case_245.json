@@ -1,0 +1,158 @@
+{
+  "case_id": "case_245",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "timestamp": "2026-12-12T19:15:16.101765+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6766,
+  "output_tokens": 1162,
+  "total_tokens": 7928,
+  "latency_ms": 3009.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6766,
+      "output_tokens": 1162,
+      "latency_ms": 3009.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_743",
+      "ad-limit_745",
+      "ad_153",
+      "ad_32",
+      "ad_33",
+      "ad_34",
+      "ad_35",
+      "ad_36",
+      "case_245",
+      "delivery_997",
+      "delivery_998",
+      "delivery_999",
+      "outcome-report_2051",
+      "outcome-report_2052",
+      "outcome-report_2054",
+      "scope_449",
+      "scope_450",
+      "secondary-report_1066",
+      "secondary-report_1067",
+      "secondary-report_1068"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_449"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_449"
+        },
+        "spend_usd": 661.25,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_449"
+        },
+        "spend_usd": 661.25,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_450"
+        },
+        "spend_usd": 661.25,
+        "qualifying_outcomes": 165,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_245",
+        "detail": "Evaluated Mumbai budget allocation between ad_33 and ad_34 based on signed contribution terms, historical outcomes per dollar, incentive cost, and secondary return rate limits."
+      },
+      {
+        "source_id": "ad-limit_743",
+        "detail": "Provides signed finance terms for ad_33 on scope_449 ($150 booking, $10.50 gross contribution per qualifying order)."
+      },
+      {
+        "source_id": "ad-limit_745",
+        "detail": "Provides signed finance terms for ad_34 on scope_449 ($150 booking, $7.40 gross contribution per qualifying order)."
+      },
+      {
+        "source_id": "scope_449",
+        "detail": "Eligible Mumbai mobile iOS scope with a max spend of $150."
+      }
+    ],
+    "rationale": "For ad_33, historical outcomes per dollar are 90 / 661.25 = 0.136105. Projected qualifying outcomes for a $150 reservation = floor(150 * 0.136105) = 20 outcomes. Net contribution = 20 * ($10.50 - $0.75) - $150 = $45.00. For ad_34, historical outcomes per dollar are 110 / 661.25 = 0.166350. Projected qualifying outcomes = floor(150 * 0.166350) = 24 outcomes. Net contribution = 24 * ($7.40 - $0.75) - $150 = $9.60. Both placements meet the secondary return rate limit of <= 10%, but ad_33 yields higher net value ($45.00 vs $9.60) and is fully funded with $150."
+  }
+}

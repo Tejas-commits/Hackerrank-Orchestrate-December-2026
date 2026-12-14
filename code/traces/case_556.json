@@ -1,0 +1,169 @@
+{
+  "case_id": "case_556",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-12",
+  "timestamp": "2026-12-12T19:37:12.070387+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 17701,
+  "output_tokens": 1738,
+  "total_tokens": 19439,
+  "latency_ms": 6934.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8375,
+      "output_tokens": 990,
+      "latency_ms": 4411.8,
+      "validation_errors": [
+        "evidence_refs_json[2] invalid or future source_id='outcome-report_3917'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9326,
+      "output_tokens": 748,
+      "latency_ms": 2522.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_426",
+      "ad-limit_427",
+      "ad_151",
+      "ad_152",
+      "ad_196",
+      "ad_197",
+      "ad_28",
+      "ad_29",
+      "ad_30",
+      "ad_31",
+      "case_556",
+      "delivery_1861",
+      "delivery_1862",
+      "delivery_1863",
+      "outcome-report_3912",
+      "outcome-report_3914",
+      "outcome-report_3916",
+      "scope_1015",
+      "scope_1016",
+      "secondary-report_1930",
+      "secondary-report_1931",
+      "secondary-report_1932"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1015"
+        },
+        "allocation_usd": 72
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1016"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 38,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1015"
+        },
+        "spend_usd": 369.32,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1015"
+        },
+        "spend_usd": 369.32,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1016"
+        },
+        "spend_usd": 392.44,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_426",
+        "detail": "Placement approval for ad_28 in scope_1015."
+      },
+      {
+        "source_id": "ad-limit_427",
+        "detail": "Placement approval for ad_29 in scope_1015."
+      }
+    ],
+    "rationale": "Ad_28 is the top performer in Dallas–Fort Worth (scope_1015) with a cost per outcome of $4.20, outperforming ad_29. We are maintaining the baseline allocations for both scopes as they are within approved limits and meet the secondary metric requirements for transfer failure rates. The remaining budget is held to allow for future testing or scaling based on upcoming performance data."
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "case_id": "case_500",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "timestamp": "2026-12-12T19:33:08.013157+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 21250,
+  "output_tokens": 1971,
+  "total_tokens": 23221,
+  "latency_ms": 6565.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10109,
+      "output_tokens": 1086,
+      "latency_ms": 3612.1,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 11141,
+      "output_tokens": 885,
+      "latency_ms": 2953.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_594",
+      "ad-limit_595",
+      "ad_139",
+      "ad_140",
+      "ad_141",
+      "ad_142",
+      "ad_187",
+      "ad_202",
+      "ad_203",
+      "case_500",
+      "delivery_2443",
+      "delivery_2444",
+      "outcome-report_5122",
+      "outcome-report_5124",
+      "scope_1435",
+      "scope_1436",
+      "secondary-report_2454",
+      "secondary-report_2455"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1435"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1436"
+        },
+        "allocation_usd": 55
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1435"
+        },
+        "spend_usd": 875.84,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1436"
+        },
+        "spend_usd": 875.84,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_140",
+        "element": "video opening",
+        "reference": "00:00–00:01",
+        "proposed_change": "Add an explicit on-screen verification cue: 'Verify your result to complete the workflow.'",
+        "reason": "Testing if a direct verification cue improves the completion rate of practice runs as requested.",
+        "source_id": "ad_140"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_140 (no verification cue)",
+          "B: Modified ad_140 (with verification cue)"
+        ],
+        "varied": [
+          "on-screen verification cue"
+        ],
+        "held_fixed": [
+          "CTA",
+          "target audience",
+          "platform"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Compare completion rates of verified workflows between arms; if B outperforms A, roll out to all placements."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_500",
+        "detail": "Client request to test verification cues to improve practice run completion."
+      },
+      {
+        "source_id": "ad-limit_594",
+        "detail": "Current spend limit for scope_1435."
+      },
+      {
+        "source_id": "ad-limit_595",
+        "detail": "Current spend limit for scope_1436."
+      }
+    ],
+    "rationale": "The remaining $130 budget is fully allocated to existing high-performing placements (ad_139 and ad_140) based on current spend limits. To address the client's request regarding verification cues, I have proposed a creative test for ad_140 that introduces an explicit on-screen verification prompt. This test is feasible within the current budget constraints as it requires no additional spend."
+  }
+}

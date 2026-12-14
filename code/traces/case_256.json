@@ -1,0 +1,176 @@
+{
+  "case_id": "case_256",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-18",
+  "timestamp": "2026-12-12T19:16:09.193819+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8166,
+  "output_tokens": 1073,
+  "total_tokens": 9239,
+  "latency_ms": 2811.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8166,
+      "output_tokens": 1073,
+      "latency_ms": 2811.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_230",
+      "ad-limit_231",
+      "ad_171",
+      "ad_172",
+      "ad_189",
+      "ad_190",
+      "ad_216",
+      "ad_217",
+      "ad_85",
+      "ad_86",
+      "ad_87",
+      "ad_88",
+      "ad_89",
+      "ad_90",
+      "ad_91",
+      "case_256",
+      "delivery_1545",
+      "delivery_1546",
+      "delivery_1547",
+      "outcome-report_3248",
+      "outcome-report_3250",
+      "outcome-report_3252",
+      "scope_800",
+      "scope_801",
+      "secondary-report_1614",
+      "secondary-report_1615",
+      "secondary-report_1616"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_801"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "spend_usd": 1027.56,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_800"
+        },
+        "spend_usd": 1027.56,
+        "qualifying_outcomes": 252,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_801"
+        },
+        "spend_usd": 1091.88,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_256",
+        "detail": "Campaign request and account instructions for Flipkart campaign 19."
+      },
+      {
+        "source_id": "scope_800",
+        "detail": "Hyderabad scope approved for spend up to USD 60."
+      },
+      {
+        "source_id": "scope_801",
+        "detail": "Pune scope approved for spend up to USD 35."
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Top-performing creative variant delivering lower cost per outcome across eligible markets."
+      },
+      {
+        "source_id": "ad-limit_230",
+        "detail": "Placement approval for ad_86 in scope_800."
+      }
+    ],
+    "rationale": "Funding is allocated to ad_86 across Hyderabad (scope_800) and Pune (scope_801) up to the respective maximum spend limits of USD 60 and USD 35, matching baseline allocations. Ad_86 significantly outperforms ad_85 in cost per completed first app order while successfully meeting the secondary failure rate threshold of <= 10%. The remaining USD 25 is kept unallocated as per baseline availability."
+  }
+}

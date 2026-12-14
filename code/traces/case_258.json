@@ -1,0 +1,170 @@
+{
+  "case_id": "case_258",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-22",
+  "timestamp": "2026-12-12T19:16:11.304559+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 15780,
+  "output_tokens": 1004,
+  "total_tokens": 16784,
+  "latency_ms": 2696.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 15780,
+      "output_tokens": 1004,
+      "latency_ms": 2696.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_232",
+      "ad-limit_233",
+      "ad_107",
+      "ad_108",
+      "ad_109",
+      "ad_110",
+      "ad_111",
+      "ad_112",
+      "ad_177",
+      "ad_178",
+      "ad_191",
+      "ad_204",
+      "ad_205",
+      "case_258",
+      "delivery_1548",
+      "delivery_1549",
+      "delivery_1550",
+      "outcome-report_3255",
+      "outcome-report_3257",
+      "outcome-report_3259",
+      "scope_802",
+      "scope_803",
+      "secondary-report_1617",
+      "secondary-report_1618",
+      "secondary-report_1619"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_802"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_803"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 35,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_802"
+        },
+        "spend_usd": 483.2,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_802"
+        },
+        "spend_usd": 483.2,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_803"
+        },
+        "spend_usd": 513.4,
+        "qualifying_outcomes": 35,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_258",
+        "detail": "Campaign request to allocate budget toward the winning creative for first completed assigned test-mode checkouts."
+      },
+      {
+        "source_id": "scope_802",
+        "detail": "US Eastern scope eligible with max spend of USD 70.0."
+      },
+      {
+        "source_id": "scope_803",
+        "detail": "US Pacific scope eligible with max spend of USD 35.0."
+      },
+      {
+        "source_id": "ad_108",
+        "detail": "Winning ad variant demonstrating superior cost per outcome ($6.04 in scope_802)."
+      }
+    ],
+    "rationale": "Funding is allocated entirely to ad_108 across scope_802 ($70) and scope_803 ($35) based on its superior performance in delivering completed test-mode checkouts efficiently. The remaining $35 is kept unallocated to respect scope caps while maximizing performance within approved limits."
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "case_id": "case_211",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "timestamp": "2026-12-12T19:13:19.456852+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10383,
+  "output_tokens": 1492,
+  "total_tokens": 11875,
+  "latency_ms": 3229.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10383,
+      "output_tokens": 1492,
+      "latency_ms": 3229.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 6,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_159",
+      "ad_50",
+      "ad_51",
+      "ad_52",
+      "ad_53",
+      "case_211",
+      "delivery_1490",
+      "delivery_1491",
+      "delivery_1492",
+      "delivery_1493",
+      "delivery_1494",
+      "delivery_1495",
+      "outcome-report_3135",
+      "outcome-report_3137",
+      "outcome-report_3139",
+      "outcome-report_3141",
+      "outcome-report_3143",
+      "outcome-report_3145",
+      "scope_769",
+      "scope_770",
+      "scope_771",
+      "secondary-report_1559",
+      "secondary-report_1560",
+      "secondary-report_1561",
+      "secondary-report_1562",
+      "secondary-report_1563",
+      "secondary-report_1564"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_770"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_769"
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 308,
+        "primary": {
+          "name": "net_value",
+          "value": 6437.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 3.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_769"
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "net_value",
+          "value": 3525.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_770"
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "net_value",
+          "value": 3161.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_770"
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 364,
+        "primary": {
+          "name": "net_value",
+          "value": 7893.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_771"
+        },
+        "spend_usd": 4187.54,
+        "qualifying_outcomes": 350,
+        "primary": {
+          "name": "net_value",
+          "value": 4912.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_771"
+        },
+        "spend_usd": 2966.18,
+        "qualifying_outcomes": 476,
+        "primary": {
+          "name": "net_value",
+          "value": 9409.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_211",
+        "detail": "Campaign case context focusing on net contribution from retained eligible playset orders through Barnes & Noble."
+      },
+      {
+        "source_id": "scope_770",
+        "detail": "Eligible scope in the Northeast (desktop, Facebook feed) with a max spend of USD 125.0."
+      }
+    ],
+    "rationale": "The remaining budget of USD 125.0 is allocated entirely to ad_51 within scope_770, which is the only eligible scope and ad variant combination with available spend capacity. In scope_770, ad_51 significantly outperforms ad_50, delivering a confirmed net value of USD 7,893.62 while comfortably meeting the late gift delivery rate limit."
+  }
+}

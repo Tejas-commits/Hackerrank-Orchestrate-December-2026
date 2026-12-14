@@ -1,0 +1,179 @@
+{
+  "case_id": "case_399",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "timestamp": "2026-12-12T19:25:04.504825+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 13552,
+  "output_tokens": 2091,
+  "total_tokens": 15643,
+  "latency_ms": 15889.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6276,
+      "output_tokens": 1057,
+      "latency_ms": 13181.5,
+      "validation_errors": [
+        "Allocated ('ad_182', 'scope_233') fails secondary limit check (status=pending, meets_limit=None)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7276,
+      "output_tokens": 1034,
+      "latency_ms": 2708.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_399",
+      "ad_123",
+      "ad_124",
+      "ad_125",
+      "ad_126",
+      "ad_182",
+      "case_399",
+      "delivery_684",
+      "delivery_685",
+      "delivery_686",
+      "outcome-report_1424",
+      "outcome-report_1426",
+      "outcome-report_1428",
+      "scope_233",
+      "scope_234",
+      "secondary-report_780",
+      "secondary-report_781",
+      "secondary-report_783"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "spend_usd": 373.4,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "net_value",
+          "value": 2356.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "spend_usd": 373.4,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "net_value",
+          "value": 4246.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_234"
+        },
+        "spend_usd": 317.45,
+        "qualifying_outcomes": 135,
+        "primary": {
+          "name": "net_value",
+          "value": 5352.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_399",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "media asset",
+          "offer",
+          "CTA"
+        ],
+        "finding": "The treatment (ad_182) outperformed the control (ad_123) in qualifying outcomes, but the secondary return rate metric for ad_182 remains pending."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_399",
+        "detail": "A/B test comparing ad copy opening lines for Coastal Collection earbuds in New York."
+      },
+      {
+        "source_id": "scope_233",
+        "detail": "Eligible scope for New York Instagram feed."
+      }
+    ],
+    "rationale": "Due to the pending status of the secondary return rate metric for ad_182, we are maintaining the allocation on the verified control ad_123 to ensure compliance with the 8% return rate limit. We will continue to monitor the secondary metric for ad_182 and re-evaluate the allocation once the return rate data is confirmed."
+  }
+}

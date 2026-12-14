@@ -1,0 +1,205 @@
+{
+  "case_id": "case_55",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "timestamp": "2026-12-12T19:05:14.469750+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 11801,
+  "output_tokens": 2555,
+  "total_tokens": 14356,
+  "latency_ms": 6287.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5312,
+      "output_tokens": 1223,
+      "latency_ms": 3115.0,
+      "validation_errors": [
+        "evidence_refs_json[0] missing non-empty 'detail'.",
+        "evidence_refs_json[1] missing non-empty 'detail'.",
+        "evidence_refs_json[2] missing non-empty 'detail'.",
+        "evidence_refs_json[3] missing non-empty 'detail'.",
+        "evidence_refs_json[4] missing non-empty 'detail'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6489,
+      "output_tokens": 1332,
+      "latency_ms": 3172.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_72",
+      "ad_157",
+      "ad_158",
+      "ad_46",
+      "ad_47",
+      "ad_48",
+      "ad_49",
+      "case_55",
+      "delivery_828",
+      "delivery_829",
+      "delivery_830",
+      "outcome-report_1659",
+      "outcome-report_1661",
+      "outcome-report_1663",
+      "scope_338",
+      "scope_339",
+      "secondary-report_897",
+      "secondary-report_898",
+      "secondary-report_899"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "spend_usd": 266.9,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "spend_usd": 316.95,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_339"
+        },
+        "spend_usd": 133.45,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "ad_copy",
+        "reference": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "proposed_change": "Revise copy to emphasize cost and ROI factors matching top-performing variant ad_47.",
+        "reason": "Ad_46 has a settled count of zero qualifying outcomes on scope_338, satisfying the account note condition to recommend a follow-up creative test.",
+        "source_id": "delivery_828"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_46 original copy",
+          "B: ad_46 revised ROI and cost-focused copy"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta",
+          "scope_id"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 60.0,
+        "fits_budget": true,
+        "decision_rule": "Test the revised creative for ad_46 given the current cohort has a settled count of zero qualifying outcomes."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_55",
+        "detail": "Client request and account notes regarding creative revision and zero qualifying outcomes for ad_46."
+      },
+      {
+        "source_id": "scope_338",
+        "detail": "Target campaign scope in the US Northeast for infrastructure teams."
+      },
+      {
+        "source_id": "ad-limit_72",
+        "detail": "Current approved spending ceiling of USD 60.0 for ad_47 on scope_338."
+      },
+      {
+        "source_id": "delivery_828",
+        "detail": "Delivery tracking record associated with ad_46 showing zero qualifying outcomes."
+      },
+      {
+        "source_id": "delivery_829",
+        "detail": "Delivery tracking record associated with ad_47 showing successful confirmed outcomes."
+      }
+    ],
+    "rationale": "Ad_46 on scope_338 recorded zero qualifying outcomes, satisfying the account note rule to propose a follow-up creative test. We allocate USD 60.0 to the proven performer ad_47 in accordance with active delivery limit ad-limit_72, leaving USD 60.0 unallocated which fully covers the proposed creative test estimated at USD 50."
+  }
+}

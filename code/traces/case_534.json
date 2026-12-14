@@ -1,0 +1,212 @@
+{
+  "case_id": "case_534",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-29",
+  "timestamp": "2026-12-12T19:35:11.296568+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 12431,
+  "output_tokens": 2358,
+  "total_tokens": 14789,
+  "latency_ms": 6018.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5635,
+      "output_tokens": 1234,
+      "latency_ms": 2914.4,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference.",
+        "evidence_refs_json[1] invalid or future source_id='outcome-report_4847'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6796,
+      "output_tokens": 1124,
+      "latency_ms": 3104.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_131",
+      "ad_132",
+      "ad_133",
+      "ad_134",
+      "ad_184",
+      "case_534",
+      "delivery_2305",
+      "delivery_2306",
+      "delivery_2307",
+      "delivery_2308",
+      "outcome-report_4842",
+      "outcome-report_4844",
+      "outcome-report_4846",
+      "scope_1330",
+      "scope_1331",
+      "scope_1332",
+      "secondary-report_2323",
+      "secondary-report_2324",
+      "secondary-report_2325"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1331"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1330"
+        },
+        "spend_usd": 641.2,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1331"
+        },
+        "spend_usd": 678.9,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1331"
+        },
+        "spend_usd": 678.9,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1332"
+        },
+        "spend_usd": 799.6,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "element": "ad_copy",
+        "reference": "Some things are designed to look good. Others are designed to work.",
+        "proposed_change": "Test a variation focusing on the 'sandbox' utility rather than the 'bullspend' skepticism to improve conversion rates.",
+        "reason": "Ad_131 currently outperforms ad_132 in cost_per_outcome in the Texas scope; refining the copy to emphasize the sandbox exercise may further lower the cost per verified publish.",
+        "source_id": "ad_131"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_131 (Designed to work)",
+          "B: ad_132 (Bullspend skepticism)"
+        ],
+        "varied": [
+          "creative_angle"
+        ],
+        "held_fixed": [
+          "scope_1331",
+          "audience"
+        ],
+        "estimated_cost_usd": 120,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Compare cost_per_outcome between creative angles to optimize sandbox conversion efficiency."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_2308",
+        "detail": "Reference extract used for benchmarking performance across scopes."
+      },
+      {
+        "source_id": "scope_1331",
+        "detail": "Confirmed eligible scope for Texas-based sandbox campaign activity."
+      }
+    ],
+    "rationale": "Ad_131 in scope_1331 is the only eligible and confirmed performer within the current budget constraints. While ad_132 shows potential in other regions, it is not eligible for the current Texas scope. No additional budget is available for testing, so we maintain the baseline allocation for ad_131 while proposing a copy refinement for future testing."
+  }
+}

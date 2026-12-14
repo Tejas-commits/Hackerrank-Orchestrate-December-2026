@@ -1,0 +1,191 @@
+{
+  "case_id": "case_41",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "timestamp": "2026-12-12T19:05:03.081336+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 9337,
+  "output_tokens": 1291,
+  "total_tokens": 10628,
+  "latency_ms": 3778.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9337,
+      "output_tokens": 1291,
+      "latency_ms": 3778.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_41",
+      "ad_147",
+      "ad_148",
+      "ad_18",
+      "ad_19",
+      "ad_20",
+      "ad_21",
+      "ad_22",
+      "ad_23",
+      "case_41",
+      "delivery_543",
+      "delivery_544",
+      "delivery_545",
+      "outcome-report_1142",
+      "outcome-report_1144",
+      "outcome-report_1146",
+      "scope_140",
+      "scope_141",
+      "secondary-report_633",
+      "secondary-report_634",
+      "secondary-report_635"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_147",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_147",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "spend_usd": 665.35,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.86,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "spend_usd": 665.35,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_141"
+        },
+        "spend_usd": 565.53,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_147",
+        "element": "ad copy opening line",
+        "reference": "Find a participating Secret Santa poster to start your gift claim.",
+        "proposed_change": "Prepend the specific poster-action instruction line to the caption.",
+        "reason": "Successfully lowered cost per confirmed free-gift claim to $3.80 compared to the control ($8.64).",
+        "source_id": "ab-test_41"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_41",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy opening line ('Find a participating Secret Santa poster to start your gift claim.')"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Adding the specific action-oriented opening line to the ad copy improved confirmed free-gift claims from 77 to 175 and reduced cost per outcome from $8.64 to $3.80 in Greater London."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_41",
+        "detail": "Campaign context regarding claimed creative edit improvements."
+      },
+      {
+        "source_id": "ab-test_41",
+        "detail": "A/B test comparing control (ad_21) and treatment (ad_147) in Greater London."
+      },
+      {
+        "source_id": "ad_147",
+        "detail": "Winning ad variant featuring the revised copy opening line."
+      },
+      {
+        "source_id": "scope_140",
+        "detail": "Greater London eligible scope fully funded with baseline allocation."
+      }
+    ],
+    "rationale": "We can claim that adding the specific poster-action opening line to the ad copy significantly improved confirmed free-gift claims and reduced cost per outcome to $3.80 based on the results of ab-test_41. This successful creative edit can be repeated across eligible active placements like scope_140 using ad_147. All $135 of the available budget is allocated accordingly."
+  }
+}

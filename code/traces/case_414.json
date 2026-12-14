@@ -1,0 +1,191 @@
+{
+  "case_id": "case_414",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "timestamp": "2026-12-12T19:25:12.979643+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6033,
+  "output_tokens": 987,
+  "total_tokens": 7020,
+  "latency_ms": 3230.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6033,
+      "output_tokens": 987,
+      "latency_ms": 3230.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_61",
+      "ad_173",
+      "ad_218",
+      "ad_219",
+      "ad_92",
+      "ad_93",
+      "ad_94",
+      "ad_95",
+      "ad_96",
+      "case_414",
+      "delivery_801",
+      "delivery_802",
+      "delivery_803",
+      "outcome-report_1601",
+      "outcome-report_1603",
+      "outcome-report_1605",
+      "scope_321",
+      "scope_322",
+      "secondary-report_870",
+      "secondary-report_871",
+      "secondary-report_872"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "allocation_usd": 73
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_322"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 41,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "spend_usd": 92,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "spend_usd": 92,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_322"
+        },
+        "spend_usd": 92,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "reference": "See available sizes for the Nike Air Monarch IV before ordering.",
+        "proposed_change": "Add a dynamic size-availability indicator or 'Check your fit' callout to the primary copy.",
+        "reason": "To reduce return rates by providing size cues earlier in the funnel, addressing the secondary metric limit.",
+        "source_id": "case_414"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard size copy",
+          "B: Size-cue enhanced copy"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta"
+        ],
+        "estimated_cost_usd": 60,
+        "available_for_test_usd": 41,
+        "fits_budget": false,
+        "decision_rule": "Switch to B if return rate drops below 10% while maintaining primary cost per outcome."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_61",
+        "detail": "Rollout cap for scope_321 enforced."
+      },
+      {
+        "source_id": "scope_321",
+        "detail": "California rollout allocation."
+      },
+      {
+        "source_id": "scope_322",
+        "detail": "New York rollout allocation."
+      }
+    ],
+    "rationale": "Allocations are set to the maximum allowable caps for the California and New York rollout placements. The proposed size-cue test is currently unfunded as the required $60 exceeds the $41 unallocated balance. Future testing should prioritize the size-cue copy to address the return rate issues observed in high-performing variants."
+  }
+}

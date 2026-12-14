@@ -1,0 +1,178 @@
+{
+  "case_id": "case_519",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "timestamp": "2026-12-12T19:33:20.161946+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6896,
+  "output_tokens": 1054,
+  "total_tokens": 7950,
+  "latency_ms": 2958.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6896,
+      "output_tokens": 1054,
+      "latency_ms": 2958.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 4,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_149",
+      "ad_150",
+      "ad_210",
+      "ad_211",
+      "ad_24",
+      "ad_25",
+      "ad_26",
+      "ad_27",
+      "case_519",
+      "delivery_1814",
+      "delivery_1815",
+      "delivery_1816",
+      "delivery_1817",
+      "outcome-report_3811",
+      "outcome-report_3813",
+      "outcome-report_3815",
+      "outcome-report_3817",
+      "scope_984",
+      "scope_985",
+      "scope_986",
+      "scope_987",
+      "secondary-report_1883",
+      "secondary-report_1884",
+      "secondary-report_1885",
+      "secondary-report_1886"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_984"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_984"
+        },
+        "spend_usd": 376.56,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_985"
+        },
+        "spend_usd": 376.56,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_986"
+        },
+        "spend_usd": 376.56,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_987"
+        },
+        "spend_usd": 376.56,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_519",
+        "detail": "Campaign objective is cost_per_outcome for unique confirmed guide downloads."
+      },
+      {
+        "source_id": "scope_984",
+        "detail": "Scope 984 (US Mobile) shows the most efficient cost per outcome at 2.73 USD."
+      }
+    ],
+    "rationale": "Scope 984 remains the most efficient channel for unique guide downloads at 2.73 USD per outcome, well within the secondary metric limit for failed delivery. Given the budget constraints and eligibility, the allocation is maintained in the US mobile segment to maximize qualified delivery volume."
+  }
+}

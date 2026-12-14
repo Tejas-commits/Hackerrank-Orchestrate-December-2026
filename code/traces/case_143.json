@@ -1,0 +1,167 @@
+{
+  "case_id": "case_143",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "timestamp": "2026-12-12T19:10:07.068517+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 11081,
+  "output_tokens": 1098,
+  "total_tokens": 12179,
+  "latency_ms": 3053.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 11081,
+      "output_tokens": 1098,
+      "latency_ms": 3053.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_498",
+      "ad-limit_499",
+      "ad_113",
+      "ad_114",
+      "ad_115",
+      "ad_116",
+      "ad_179",
+      "ad_180",
+      "ad_198",
+      "ad_199",
+      "case_143",
+      "delivery_2381",
+      "delivery_2382",
+      "outcome-report_4998",
+      "outcome-report_5000",
+      "scope_1385",
+      "scope_1386",
+      "secondary-report_2392",
+      "secondary-report_2393"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1385"
+        },
+        "allocation_usd": 82
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1386"
+        },
+        "allocation_usd": 63
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1385"
+        },
+        "spend_usd": 516.95,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1386"
+        },
+        "spend_usd": 516.95,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "element": "video opening",
+        "reference": "00:00–00:01",
+        "proposed_change": "Introduce an early visual or text prompt indicating when the workflow check should be performed in the ad timeline.",
+        "reason": "Tests when the workflow check prompt should appear to optimize post-publish verification and outcome rates.",
+        "source_id": "ad_113"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Workflow check prompt appears early (00:01-00:05)",
+          "B: Workflow check prompt appears later in the ad video sequence"
+        ],
+        "varied": [
+          "Timing of the workflow check prompt"
+        ],
+        "held_fixed": [
+          "Media asset",
+          "Targeting scope",
+          "Brand identity"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Evaluate cost per verified first published project once the test gains approval and budget capacity permits."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_143",
+        "detail": "Client has $145 remaining to support verified first published working projects under the updated shared cap."
+      },
+      {
+        "source_id": "ad-limit_498",
+        "detail": "Signed spend clearance of $82 for ad_113 in scope_1385."
+      },
+      {
+        "source_id": "ad-limit_499",
+        "detail": "Signed spend clearance of $63 for ad_114 in scope_1386."
+      }
+    ],
+    "rationale": "The remaining budget of $145 is fully allocated across verified working projects matching the current shared cap ($82 to ad_113 and $63 to ad_114). A proposed creative test examining the timing of the workflow check is outlined for future execution once additional testing budget is approved."
+  }
+}

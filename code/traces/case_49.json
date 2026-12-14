@@ -1,0 +1,180 @@
+{
+  "case_id": "case_49",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "timestamp": "2026-12-12T19:05:07.124546+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6652,
+  "output_tokens": 1175,
+  "total_tokens": 7827,
+  "latency_ms": 2693.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6652,
+      "output_tokens": 1175,
+      "latency_ms": 2693.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 4,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_167",
+      "ad_188",
+      "ad_71",
+      "ad_72",
+      "ad_73",
+      "ad_74",
+      "case_49",
+      "delivery_1335",
+      "delivery_1336",
+      "delivery_1337",
+      "delivery_1338",
+      "outcome-report_2811",
+      "outcome-report_2813",
+      "outcome-report_2815",
+      "outcome-report_2817",
+      "scope_666",
+      "scope_667",
+      "scope_668",
+      "scope_669",
+      "secondary-report_1404",
+      "secondary-report_1405",
+      "secondary-report_1406",
+      "secondary-report_1407"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_666"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_666"
+        },
+        "spend_usd": 382.88,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_667"
+        },
+        "spend_usd": 382.88,
+        "qualifying_outcomes": 32,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_668"
+        },
+        "spend_usd": 382.88,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 6.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_669"
+        },
+        "spend_usd": 382.88,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_49",
+        "detail": "Campaign context and parameters for allocating budget toward receipt-verified in-store parlour purchases."
+      },
+      {
+        "source_id": "scope_666",
+        "detail": "Eligible mobile/iOS scope in Parbhani demonstrating the most efficient qualified delivery at USD 5.98 per confirmed outcome."
+      },
+      {
+        "source_id": "scope_668",
+        "detail": "Eligible mobile/Android scope in Nashik with a cost per outcome of USD 8.70."
+      }
+    ],
+    "rationale": "The next spend is backed by the most efficient qualified delivery in scope_666 (Parbhani, mobile iOS), achieving a confirmed cost per receipt-verified in-store purchase of USD 5.98 while maintaining a secondary invalid campaign code rate of 7.59% (well below the 10% limit). The breakdown that matters compares regional and device/OS segments among eligible scopes, highlighting Parbhani mobile traffic as the top-performing placement. Consequently, the full USD 150 budget is allocated to scope_666."
+  }
+}

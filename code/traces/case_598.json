@@ -1,0 +1,189 @@
+{
+  "case_id": "case_598",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "timestamp": "2026-12-12T19:39:27.619877+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6651,
+  "output_tokens": 1208,
+  "total_tokens": 7859,
+  "latency_ms": 2977.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6651,
+      "output_tokens": 1208,
+      "latency_ms": 2977.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_34",
+      "ad_153",
+      "ad_32",
+      "ad_33",
+      "ad_34",
+      "ad_35",
+      "ad_36",
+      "case_598",
+      "delivery_774",
+      "delivery_775",
+      "delivery_776",
+      "outcome-report_1547",
+      "outcome-report_1549",
+      "outcome-report_1551",
+      "scope_303",
+      "scope_304",
+      "secondary-report_843",
+      "secondary-report_844",
+      "secondary-report_845"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_303"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_304"
+        },
+        "allocation_usd": 82
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_303"
+        },
+        "spend_usd": 100,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_303"
+        },
+        "spend_usd": 100,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 12.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_304"
+        },
+        "spend_usd": 100,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "reference": "Check your iPhone model before choosing a Stack Leatherette color.",
+        "proposed_change": "Lead with compatibility check: 'Ensure the perfect fit: Check your iPhone model first, then pick your Stack Leatherette color.'",
+        "reason": "Testing if explicit compatibility-first messaging reduces return rates by ensuring users select the correct model.",
+        "source_id": "ad_153"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard copy (ad_33)",
+          "B: Compatibility-first copy (new variant)"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "scope_id"
+        ],
+        "estimated_cost_usd": 56,
+        "available_for_test_usd": 65,
+        "fits_budget": true,
+        "decision_rule": "Switch to compatibility-first copy if return rate drops below 10% while maintaining cost per outcome."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_34",
+        "detail": "Rollout cap for ad_33 in Mumbai."
+      },
+      {
+        "source_id": "scope_303",
+        "detail": "Mumbai scope constraints."
+      },
+      {
+        "source_id": "scope_304",
+        "detail": "Delhi NCR scope constraints."
+      }
+    ],
+    "rationale": "Allocations are set to the maximum eligible caps for Mumbai and Delhi NCR using proven ad variants that meet return rate limits. The remaining $65 budget is sufficient to fund a $56 A/B test in Mumbai comparing standard copy against a compatibility-first messaging approach to address return rate concerns."
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "case_id": "case_268",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "timestamp": "2026-12-12T19:16:20.536910+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 11515,
+  "output_tokens": 1600,
+  "total_tokens": 13115,
+  "latency_ms": 3946.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 11515,
+      "output_tokens": 1600,
+      "latency_ms": 3946.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 6,
+    "valid_source_ids": [
+      "ab-test_268",
+      "ad-limit_831",
+      "ad-limit_832",
+      "ad_139",
+      "ad_140",
+      "ad_141",
+      "ad_142",
+      "ad_187",
+      "ad_202",
+      "ad_203",
+      "case_268",
+      "delivery_2122",
+      "delivery_2123",
+      "delivery_2124",
+      "outcome-report_4461",
+      "outcome-report_5238",
+      "outcome-report_5239",
+      "scope_1196",
+      "scope_1197",
+      "secondary-report_2170",
+      "secondary-report_2171",
+      "secondary-report_2172",
+      "video-segment_567",
+      "video-segment_568",
+      "video-segment_569",
+      "video-segment_570",
+      "video-segment_571",
+      "video-segment_572"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1196"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_202",
+        "scope": {
+          "scope_id": "scope_1196"
+        },
+        "spend_usd": 419.46,
+        "qualifying_outcomes": 47,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1196"
+        },
+        "spend_usd": 419.46,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_141",
+        "scope": {
+          "scope_id": "scope_1197"
+        },
+        "spend_usd": 485.94,
+        "qualifying_outcomes": 102,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_203",
+        "element": "video opening",
+        "reference": "00:01–00:03",
+        "proposed_change": "Highlight the 'New automation' button interaction immediately in the opening cut to reinforce setup clarity.",
+        "reason": "Improves engagement on the automation setup dialog and trigger fields required for the onboarding slot.",
+        "source_id": "video-segment_567"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_268",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad creative variant presentation (ad_203 vs ad_202)"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer and destination"
+        ],
+        "finding": "Arm 01 (ad_203) achieved a lower cost per outcome of $6.55 with 64 qualifying outcomes compared to Arm 02 (ad_202) at $8.92 with 47 qualifying outcomes, while both met the secondary failure rate limit."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Rollout-ready ad_203 baseline",
+          "B: ad_203 with optimized opening video cut emphasizing the setup dialog"
+        ],
+        "varied": [
+          "Opening video cut (00:01-00:03 setup interaction)"
+        ],
+        "held_fixed": [
+          "Audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Select the variant yielding lower cost per first verified completed workflow while maintaining secondary failure rate <= 12%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_268",
+        "detail": "Campaign context and objective for the Northeast GitHub Copilot exercise."
+      },
+      {
+        "source_id": "scope_1196",
+        "detail": "Eligible scope for US Northeast YouTube in-feed placement."
+      },
+      {
+        "source_id": "ad_203",
+        "detail": "Winning ad variant utilized for baseline allocation."
+      },
+      {
+        "source_id": "ad_202",
+        "detail": "Alternative test variant in comparison."
+      },
+      {
+        "source_id": "ab-test_268",
+        "detail": "Completed A/B test summary comparing ad_203 and ad_202."
+      },
+      {
+        "source_id": "ad-limit_831",
+        "detail": "Trafficking and creative limit requirements for scope_1196."
+      },
+      {
+        "source_id": "video-segment_567",
+        "detail": "Video playback segment reference for creative optimization."
+      }
+    ],
+    "rationale": "Allocated the full $130 budget to winning variant ad_203 in scope_1196, maintaining adherence to placement limits and performance benchmarks. Summarized the completed A/B test (ab-test_268) where ad_203 outperformed ad_202. Proposed a clean follow-up creative edit focusing on the setup dialog to further optimize engagement."
+  }
+}

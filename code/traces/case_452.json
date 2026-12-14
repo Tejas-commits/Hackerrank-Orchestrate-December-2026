@@ -1,0 +1,200 @@
+{
+  "case_id": "case_452",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "timestamp": "2026-12-12T19:27:30.521125+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 13392,
+  "output_tokens": 2241,
+  "total_tokens": 15633,
+  "latency_ms": 7275.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6127,
+      "output_tokens": 1246,
+      "latency_ms": 3382.1,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7265,
+      "output_tokens": 995,
+      "latency_ms": 3893.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_167",
+      "ad_188",
+      "ad_71",
+      "ad_72",
+      "ad_73",
+      "ad_74",
+      "case_452",
+      "delivery_2259",
+      "delivery_2260",
+      "delivery_2261",
+      "outcome-report_4747",
+      "outcome-report_4749",
+      "outcome-report_4751",
+      "scope_1296",
+      "scope_1297",
+      "scope_1298",
+      "secondary-report_2284",
+      "secondary-report_2285",
+      "secondary-report_2286"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1296"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1297"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1296"
+        },
+        "spend_usd": 488.52,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1297"
+        },
+        "spend_usd": 488.52,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_73",
+        "scope": {
+          "scope_id": "scope_1298"
+        },
+        "spend_usd": 565.98,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "element": "on_screen_text",
+        "reference": "AMUL PARLOUR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401",
+        "proposed_change": "Move the Parbhani parlour name and address to the top-most headline position.",
+        "reason": "Testing if prioritizing the specific parlour location reduces user confusion and location-based errors.",
+        "source_id": "ad_72"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current creative layout",
+          "B: Parlour name and address moved to top headline"
+        ],
+        "varied": [
+          "visual hierarchy of location text"
+        ],
+        "held_fixed": [
+          "ad copy",
+          "cta",
+          "target audience"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Compare invalid_campaign_code_rate between A and B to determine if location clarity reduces errors."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_452",
+        "detail": "Requirement to use Parbhani participating parlour wording and storefront creative."
+      },
+      {
+        "source_id": "scope_1296",
+        "detail": "Eligible scope for Nashik."
+      },
+      {
+        "source_id": "scope_1297",
+        "detail": "Eligible scope for Parbhani."
+      }
+    ],
+    "rationale": "Budget is split equally between the two eligible scopes in Nashik and Parbhani to maintain coverage. A creative recommendation is proposed to test if moving the parlour name to the top of the visual hierarchy reduces location errors, which is feasible within the current budget constraints."
+  }
+}

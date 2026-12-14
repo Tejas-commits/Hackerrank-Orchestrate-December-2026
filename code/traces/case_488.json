@@ -1,0 +1,136 @@
+{
+  "case_id": "case_488",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-23",
+  "timestamp": "2026-12-12T19:31:18.743649+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 12629,
+  "output_tokens": 1247,
+  "total_tokens": 13876,
+  "latency_ms": 5179.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5946,
+      "output_tokens": 706,
+      "latency_ms": 2286.9,
+      "validation_errors": [
+        "Budget mismatch: sum(allocations)=232.0 + unallocated=0.0 != budget_usd=155.0."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6683,
+      "output_tokens": 541,
+      "latency_ms": 2892.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_383",
+      "ad-limit_385",
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80",
+      "case_488",
+      "delivery_1779",
+      "delivery_1780",
+      "outcome-report_3738",
+      "outcome-report_3740",
+      "scope_961",
+      "scope_962",
+      "secondary-report_1848",
+      "secondary-report_1849"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_961"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_961"
+        },
+        "spend_usd": 283.92,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_962"
+        },
+        "spend_usd": 283.92,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_383",
+        "detail": "Max spend for scope_961 is 155 USD."
+      },
+      {
+        "source_id": "ad-limit_385",
+        "detail": "Approved local backup capacity for scope_962 is 77 USD, but total budget constraints limit total allocation to 155 USD."
+      }
+    ],
+    "rationale": "The total budget of 155 USD is fully allocated to scope_961, which is the most efficient performer. No additional budget is available for scope_962 or further testing within the current campaign constraints."
+  }
+}

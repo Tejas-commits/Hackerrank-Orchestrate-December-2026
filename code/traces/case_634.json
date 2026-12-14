@@ -1,0 +1,168 @@
+{
+  "case_id": "case_634",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-04",
+  "timestamp": "2026-12-12T19:43:23.376162+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 11666,
+  "output_tokens": 1952,
+  "total_tokens": 13618,
+  "latency_ms": 9823.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5363,
+      "output_tokens": 914,
+      "latency_ms": 3192.7,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0).",
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6303,
+      "output_tokens": 1038,
+      "latency_ms": 6630.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_129",
+      "ad_154",
+      "ad_155",
+      "ad_214",
+      "ad_215",
+      "ad_37",
+      "ad_38",
+      "ad_39",
+      "ad_40",
+      "case_634",
+      "delivery_1310",
+      "delivery_1311",
+      "outcome-report_2759",
+      "outcome-report_2761",
+      "scope_653",
+      "secondary-report_1379",
+      "secondary-report_1380"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_653"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_653"
+        },
+        "spend_usd": 94.36,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_653"
+        },
+        "spend_usd": 94.36,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_40",
+        "element": "ad_copy",
+        "reference": "Save on a new iPhone 18 Pro by trading in your current iPhone.",
+        "proposed_change": "Test iPhone-specific messaging against Android-focused copy to determine if conversion rates improve for the broader audience.",
+        "reason": "Ad_37 (Android-focused) is currently outperforming Ad_38 (iPhone-focused), but testing refined copy for the iPhone segment is necessary to optimize the remaining audience.",
+        "source_id": "ad_40"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_37 (Android-focused)",
+          "B: ad_40 (iPhone-focused)"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "scope_653",
+          "media_path"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "If budget becomes available, test ad_40 against ad_37 to determine if iPhone-specific messaging improves conversion rates."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_634",
+        "detail": "Client requested commitment of remaining $155 budget based on performance metrics."
+      },
+      {
+        "source_id": "scope_653",
+        "detail": "Primary scope for California iPhone shoppers."
+      },
+      {
+        "source_id": "ad-limit_129",
+        "detail": "Ad_38 has a restrictive spend ceiling of $77, limiting its ability to scale."
+      }
+    ],
+    "rationale": "Ad_37 is the clear performance leader with a significantly lower cost per outcome and meets all secondary quality limits. Given the $155 budget and the restrictive spend limit on ad_38, the entire remaining budget is allocated to ad_37 to maximize trade-in estimates before the deadline. A creative test is proposed for future budget cycles to evaluate if iPhone-specific messaging can improve performance."
+  }
+}

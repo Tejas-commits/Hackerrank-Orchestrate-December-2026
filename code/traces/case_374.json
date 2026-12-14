@@ -1,0 +1,194 @@
+{
+  "case_id": "case_374",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "timestamp": "2026-12-12T19:22:10.954087+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6651,
+  "output_tokens": 1436,
+  "total_tokens": 8087,
+  "latency_ms": 3661.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6651,
+      "output_tokens": 1436,
+      "latency_ms": 3661.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_37",
+      "ad_153",
+      "ad_32",
+      "ad_33",
+      "ad_34",
+      "ad_35",
+      "ad_36",
+      "case_374",
+      "delivery_777",
+      "delivery_778",
+      "delivery_779",
+      "outcome-report_1553",
+      "outcome-report_1555",
+      "outcome-report_1557",
+      "scope_305",
+      "scope_306",
+      "secondary-report_846",
+      "secondary-report_847",
+      "secondary-report_848"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "allocation_usd": 88
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_306"
+        },
+        "allocation_usd": 82
+      }
+    ],
+    "unallocated_budget_usd": 37,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "spend_usd": 100,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "spend_usd": 100,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 12.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_306"
+        },
+        "spend_usd": 100,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "element": "ad copy",
+        "reference": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+        "proposed_change": "Rewrite ad copy to lead with compatibility verification before color choice, matching ad_33 messaging style while keeping visual asset ad_34.",
+        "reason": "Ad_34 has a lower initial cost per outcome but fails return rate limits (12.73%) in Mumbai due to color-first focus, whereas ad_33 successfully meets the <=10% return limit by leading with compatibility.",
+        "source_id": "ad_34"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Lead with color and design appeal first (ad_34 visual with color-first copy)",
+          "Arm B: Lead with compatibility and model verification first (ad_33 copy style with ad_34 visual)"
+        ],
+        "varied": [
+          "ad copy messaging hierarchy (compatibility-first vs color-first)"
+        ],
+        "held_fixed": [
+          "creative visual asset (ad_34)",
+          "geographic scope (Mumbai)",
+          "target audience"
+        ],
+        "estimated_cost_usd": 56,
+        "available_for_test_usd": 37,
+        "fits_budget": false,
+        "decision_rule": "Switch rollout preference if compatibility-first messaging successfully reduces the eligible return rate below the 10% ceiling while preserving cost-per-outcome efficiency."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_374",
+        "detail": "Campaign context and objective for testing compatibility-first messaging and allocating rollout budget."
+      },
+      {
+        "source_id": "scope_305",
+        "detail": "Mumbai scope capped at $88 for ad_33 based on signed placement clearance ad-limit_37."
+      },
+      {
+        "source_id": "scope_306",
+        "detail": "Delhi NCR scope allocated $82 for ad_34 meeting return rate limits."
+      },
+      {
+        "source_id": "ad-limit_37",
+        "detail": "Signed placement clearance restricting scope_305 to $88 spend on ad_33."
+      }
+    ],
+    "rationale": "Allocated the verified baseline budget of $88 to ad_33 in Mumbai and $82 to ad_34 in Delhi NCR, leaving $37 unallocated. Because the available unallocated budget is below the $56 minimum requirement for the proposed test slot in Mumbai ($20 per arm plus $16 setup fee), the budget does not currently support running the compatibility A/B test. A creative recommendation has been provided to adapt ad_34's copy to lead with compatibility for future testing."
+  }
+}

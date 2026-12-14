@@ -1,0 +1,177 @@
+{
+  "case_id": "case_424",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "timestamp": "2026-12-12T19:25:23.204304+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 5577,
+  "output_tokens": 1135,
+  "total_tokens": 6712,
+  "latency_ms": 4294.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5577,
+      "output_tokens": 1135,
+      "latency_ms": 4294.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_424",
+      "ad_157",
+      "ad_158",
+      "ad_46",
+      "ad_47",
+      "ad_48",
+      "ad_49",
+      "case_424",
+      "delivery_581",
+      "delivery_582",
+      "delivery_583",
+      "outcome-report_1218",
+      "outcome-report_1220",
+      "outcome-report_1222",
+      "scope_165",
+      "scope_166",
+      "secondary-report_672",
+      "secondary-report_673",
+      "secondary-report_674"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "spend_usd": 544.24,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "spend_usd": 544.24,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_166"
+        },
+        "spend_usd": 462.6,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_157",
+        "element": "ad copy",
+        "reference": "Start here if you are planning AI factory infrastructure.",
+        "proposed_change": "Apply this opening line to all future creative assets targeting infrastructure leads.",
+        "reason": "The addition of this specific intent-based opening line reduced the cost per download by over 50% compared to the control (ad_46) in the Northeast region.",
+        "source_id": "ab-test_424"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_424",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "media asset",
+          "CTA label"
+        ],
+        "finding": "Adding the opening line 'Start here if you are planning AI factory infrastructure.' significantly improved performance, reducing cost per outcome from 10.47 USD to 5.04 USD."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_424",
+        "detail": "Confirmed performance lift from adding intent-based opening copy."
+      },
+      {
+        "source_id": "scope_165",
+        "detail": "Eligible scope for current budget allocation."
+      }
+    ],
+    "rationale": "The campaign successfully validated that adding an intent-based opening line to ad copy significantly improves download efficiency. We are allocating the remaining budget to ad_157 in the Northeast to maximize confirmed outcomes. Future creative should adopt this 'Start here' framing to replicate these results across other regions."
+  }
+}

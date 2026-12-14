@@ -1,0 +1,179 @@
+{
+  "case_id": "case_632",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-25",
+  "timestamp": "2026-12-12T19:43:16.123594+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6529,
+  "output_tokens": 1187,
+  "total_tokens": 7716,
+  "latency_ms": 3408.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6529,
+      "output_tokens": 1187,
+      "latency_ms": 3408.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_632",
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80",
+      "case_632",
+      "delivery_625",
+      "delivery_626",
+      "delivery_627",
+      "outcome-report_1306",
+      "outcome-report_1308",
+      "outcome-report_1310",
+      "scope_194",
+      "scope_195",
+      "secondary-report_718",
+      "secondary-report_719",
+      "secondary-report_720"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_168",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_168",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "spend_usd": 461.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "spend_usd": 461.32,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_195"
+        },
+        "spend_usd": 392.16,
+        "qualifying_outcomes": 124,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_169",
+        "element": "copy",
+        "reference": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.",
+        "proposed_change": "Update CTA from 'See Details' to 'Learn More' to match the high-performing ad_168 variant.",
+        "reason": "The treatment in ab-test_632 (ad_168) significantly outperformed the control by adding a direct call-to-action opening line, and aligning CTA buttons across variants will standardize the user journey.",
+        "source_id": "ab-test_632"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_632",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "media asset",
+          "CTA label"
+        ],
+        "finding": "Adding the opening line 'Ask a participating dealer to book a Kangoo E-Tech electric test drive' reduced cost per outcome from 9.61 USD to 4.44 USD."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_632",
+        "detail": "Confirmed that the specific copy edit in ad_168 improved test drive conversion efficiency."
+      },
+      {
+        "source_id": "scope_194",
+        "detail": "Verified eligibility for Greater London campaign spend."
+      }
+    ],
+    "rationale": "The campaign successfully identified that adding a direct booking instruction to the ad copy significantly improves conversion rates. We are allocating the full budget to the winning variant (ad_168) in the eligible Greater London scope. We also recommend updating the CTA on ad_169 to 'Learn More' to maintain consistency with the high-performing treatment."
+  }
+}

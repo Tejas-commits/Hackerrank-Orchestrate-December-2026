@@ -1,0 +1,217 @@
+{
+  "case_id": "case_582",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "timestamp": "2026-12-12T19:39:13.550574+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 14616,
+  "output_tokens": 2322,
+  "total_tokens": 16938,
+  "latency_ms": 8089.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6746,
+      "output_tokens": 1223,
+      "latency_ms": 4165.6,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7870,
+      "output_tokens": 1099,
+      "latency_ms": 3923.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 4,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_167",
+      "ad_188",
+      "ad_71",
+      "ad_72",
+      "ad_73",
+      "ad_74",
+      "case_582",
+      "delivery_2328",
+      "delivery_2329",
+      "delivery_2330",
+      "delivery_2331",
+      "outcome-report_4889",
+      "outcome-report_4891",
+      "outcome-report_4893",
+      "scope_1346",
+      "scope_1347",
+      "scope_1348",
+      "scope_1349",
+      "secondary-report_2344",
+      "secondary-report_2345",
+      "secondary-report_2346"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1347"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1346"
+        },
+        "spend_usd": 319,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1347"
+        },
+        "spend_usd": 337.76,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1348"
+        },
+        "spend_usd": 337.76,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1349"
+        },
+        "spend_usd": 397.84,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_188",
+        "element": "ad_copy",
+        "reference": "पंचवटी, नाशिकमध्ये आहात? अमूल स्कूपिंग पार्लरला भेट द्या आणि काउंटरवर तुमच्या आवडीचा फ्लेवर निवडा.",
+        "proposed_change": "Test Marathi localized copy against English baseline in Nashik to improve engagement.",
+        "reason": "Local language copy may increase relevance and conversion rates in Nashik.",
+        "source_id": "ad_188"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: English copy (ad_71)",
+          "B: Marathi copy (ad_188)"
+        ],
+        "varied": [
+          "language"
+        ],
+        "held_fixed": [
+          "media_path",
+          "scope_1348"
+        ],
+        "estimated_cost_usd": 150,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "If additional budget is allocated, test Marathi copy in Nashik to determine if it lowers cost_per_outcome."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_2331",
+        "detail": "Reference extract used to benchmark performance and validate in-store purchase tracking."
+      },
+      {
+        "source_id": "scope_1347",
+        "detail": "Eligible scope for Parbhani with confirmed performance metrics."
+      },
+      {
+        "source_id": "ad_188",
+        "detail": "Localized Marathi creative asset available for testing."
+      }
+    ],
+    "rationale": "The current allocation is maintained for scope_1347 as it is the only eligible scope with confirmed performance metrics within the budget. While delivery_2331 provides a benchmark, the current cost per outcome in Parbhani is stable and meets the secondary metric limit. A language test is proposed for Nashik using ad_188, but it cannot be funded under the current budget constraints."
+  }
+}

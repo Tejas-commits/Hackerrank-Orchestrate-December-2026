@@ -1,0 +1,150 @@
+{
+  "case_id": "case_497",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-08",
+  "timestamp": "2026-12-12T19:31:23.175126+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 10965,
+  "output_tokens": 902,
+  "total_tokens": 11867,
+  "latency_ms": 2749.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10965,
+      "output_tokens": 902,
+      "latency_ms": 2749.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_113",
+      "ad_114",
+      "ad_115",
+      "ad_116",
+      "ad_179",
+      "ad_180",
+      "ad_198",
+      "ad_199",
+      "case_497",
+      "delivery_1198",
+      "delivery_1199",
+      "delivery_1200",
+      "outcome-report_2506",
+      "outcome-report_2508",
+      "outcome-report_2510",
+      "scope_581",
+      "scope_582",
+      "secondary-report_1267",
+      "secondary-report_1268",
+      "secondary-report_1269"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_581"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_581"
+        },
+        "spend_usd": 680.48,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_581"
+        },
+        "spend_usd": 680.48,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_582"
+        },
+        "spend_usd": 850.56,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_497",
+        "detail": "Campaign 24 optimization for verified first published working projects with a 10% failure rate cap."
+      },
+      {
+        "source_id": "scope_581",
+        "detail": "Eligible scope for US Northeast LinkedIn mobile iOS audience."
+      }
+    ],
+    "rationale": "Ad 113 remains the most efficient performer in the eligible scope (scope_581) with a cost per outcome of $4.48, meeting the 10% verification failure rate cap. Ad 114, while having a lower failure rate, is significantly less cost-effective at $6.08 per outcome. Therefore, the full $145 budget is allocated to ad_113 to maximize verified project volume."
+  }
+}

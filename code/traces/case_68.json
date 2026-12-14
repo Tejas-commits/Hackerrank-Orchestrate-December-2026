@@ -1,0 +1,187 @@
+{
+  "case_id": "case_68",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-27",
+  "timestamp": "2026-12-12T19:06:08.511044+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5979,
+  "output_tokens": 1366,
+  "total_tokens": 7345,
+  "latency_ms": 3702.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5979,
+      "output_tokens": 1366,
+      "latency_ms": 3702.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_173",
+      "ad_218",
+      "ad_219",
+      "ad_92",
+      "ad_93",
+      "ad_94",
+      "ad_95",
+      "ad_96",
+      "case_68",
+      "delivery_1974",
+      "delivery_1975",
+      "delivery_1976",
+      "outcome-report_4148",
+      "outcome-report_4150",
+      "outcome-report_4152",
+      "scope_1092",
+      "scope_1093",
+      "secondary-report_2041",
+      "secondary-report_2042",
+      "secondary-report_2043"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "spend_usd": 885.82,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "spend_usd": 885.82,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1093"
+        },
+        "spend_usd": 1043.38,
+        "qualifying_outcomes": 325,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "promotional framing and discount callout",
+        "reference": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+        "proposed_change": "Incorporate a seasonal promotional hook inspired by peer style framing (e.g., offering a clear limited-time perk or holiday discount threshold like New Balance's up to 40% off select styles) to drive higher initial engagement.",
+        "reason": "Peer ad ad_95 successfully utilizes prominent discount and holiday availability framing, which can be adapted to set an aggressive engagement target for future Nike creative tests.",
+        "source_id": "ad_95"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard product copy ad_92",
+          "B: Promotional framing ad inspired by peer ad_95"
+        ],
+        "varied": [
+          "Ad copy and promotional messaging"
+        ],
+        "held_fixed": [
+          "Audience scope scope_1092",
+          "Platform and placement"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Test whether adding seasonal promotional incentive phrasing lowers cost per retained order below USD 4.54 while keeping return rate under 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_68",
+        "detail": "Case review referencing delivery_1977 and New Balance peer ad inspiration."
+      },
+      {
+        "source_id": "delivery_1974",
+        "detail": "Delivery reference for scope_1092 performance metrics."
+      },
+      {
+        "source_id": "ad_95",
+        "detail": "New Balance peer ad featuring promotional discount phrasing."
+      },
+      {
+        "source_id": "scope_1092",
+        "detail": "Eligible California scope for Air Monarch IV campaign allocation."
+      }
+    ],
+    "rationale": "All USD 125 of the remaining budget is allocated entirely to ad_92 within the eligible California scope (scope_1092), as it delivers a superior confirmed cost per outcome of USD 4.54 compared to ad_93's USD 6.19 while meeting secondary return rate limits. New York (scope_1093) remains ineligible. A creative test is proposed using inspiration from peer ad_95 to test promotional framing, though current unallocated budget prevents immediate execution."
+  }
+}

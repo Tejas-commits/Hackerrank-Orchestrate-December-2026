@@ -1,0 +1,147 @@
+{
+  "case_id": "case_151",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "timestamp": "2026-12-12T19:10:11.591638+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5802,
+  "output_tokens": 894,
+  "total_tokens": 6696,
+  "latency_ms": 2327.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5802,
+      "output_tokens": 894,
+      "latency_ms": 2327.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_123",
+      "ad_124",
+      "ad_125",
+      "ad_126",
+      "ad_182",
+      "case_151",
+      "delivery_914",
+      "delivery_915",
+      "delivery_916",
+      "outcome-report_1859",
+      "outcome-report_1861",
+      "outcome-report_1863",
+      "scope_394",
+      "scope_395",
+      "secondary-report_983",
+      "secondary-report_984",
+      "secondary-report_985"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_394"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_394"
+        },
+        "spend_usd": 541.24,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 4162.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_394"
+        },
+        "spend_usd": 541.24,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "net_value",
+          "value": 2692.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_395"
+        },
+        "spend_usd": 676.55,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "net_value",
+          "value": 5791.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_151",
+        "detail": "Client is optimizing for net contribution while capping the Coastal Collection return rate at 8% in New York (scope_394)."
+      },
+      {
+        "source_id": "scope_394",
+        "detail": "Target scope in New York where ad_123 breaches the return rate cap (9%) and ad_124 complies (6%)."
+      }
+    ],
+    "rationale": "Ad variant ad_124 earns the next $155 in New York (scope_394) because ad_123 exceeds the maximum allowed 8% return rate cap at 9%, making ad_124 the only eligible and compliant choice. Scope_395 is ineligible for funding."
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "case_id": "case_296",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "timestamp": "2026-12-12T19:18:08.955291+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5333,
+  "output_tokens": 772,
+  "total_tokens": 6105,
+  "latency_ms": 1942.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5333,
+      "output_tokens": 772,
+      "latency_ms": 1942.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_123",
+      "ad_124",
+      "ad_125",
+      "ad_126",
+      "ad_182",
+      "case_296",
+      "delivery_2402",
+      "delivery_2403",
+      "outcome-report_5040",
+      "outcome-report_5042",
+      "scope_1402",
+      "secondary-report_2413",
+      "secondary-report_2414"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1402"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1402"
+        },
+        "spend_usd": 1090.08,
+        "qualifying_outcomes": 240,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1402"
+        },
+        "spend_usd": 1090.08,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_296",
+        "detail": "Campaign request to allocate $155 block to maximize contribution from retained eligible units for Bose Coastal Collection."
+      },
+      {
+        "source_id": "scope_1402",
+        "detail": "New York Instagram Stories scope with $155 spend limit."
+      },
+      {
+        "source_id": "delivery_2402",
+        "detail": "Delivery metrics for ad_123 indicating strong qualifying outcome generation."
+      },
+      {
+        "source_id": "delivery_2403",
+        "detail": "Delivery metrics for ad_124 indicating qualifying outcome generation."
+      }
+    ],
+    "rationale": "To maximize net value contribution from the $155 budget block, we evaluate the signed contribution per qualifying unit. Variant ad_123 delivers a higher volume of qualifying outcomes with a signed contribution of $18 per unit, yielding superior total net value compared to ad_124 ($25 per unit on lower volume). Both variants meet the secondary return rate limit of <= 8%."
+  }
+}

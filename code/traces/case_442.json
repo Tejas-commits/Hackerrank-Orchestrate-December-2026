@@ -1,0 +1,205 @@
+{
+  "case_id": "case_442",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "timestamp": "2026-12-12T19:27:19.361848+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 22631,
+  "output_tokens": 2276,
+  "total_tokens": 24907,
+  "latency_ms": 6151.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10734,
+      "output_tokens": 1271,
+      "latency_ms": 3361.8,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 11897,
+      "output_tokens": 1005,
+      "latency_ms": 2789.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 2,
+    "valid_source_ids": [
+      "ad-limit_19",
+      "ad_12",
+      "ad_13",
+      "ad_14",
+      "ad_146",
+      "ad_15",
+      "ad_16",
+      "ad_17",
+      "ad_192",
+      "ad_193",
+      "case_442",
+      "delivery_759",
+      "delivery_760",
+      "delivery_761",
+      "outcome-report_1517",
+      "outcome-report_1519",
+      "outcome-report_1521",
+      "scope_293",
+      "scope_294",
+      "secondary-report_828",
+      "secondary-report_829",
+      "secondary-report_830",
+      "video-segment_447",
+      "video-segment_448"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_294"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "spend_usd": 105,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 30,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 12.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "spend_usd": 105,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 23,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_294"
+        },
+        "spend_usd": 105,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 18,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "video opening",
+        "reference": "00:00–00:03",
+        "proposed_change": "Increase visual focus on the 'Order ahead' UI earlier in the sequence.",
+        "reason": "The current opening (00:00-00:03) has a lower CTA click rate (1.54 per 100) compared to the 00:03-00:04 segment (5.31 per 100), suggesting the initial hook is not driving sufficient engagement.",
+        "source_id": "video-segment_447"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_13 opening",
+          "B: Optimized ad_13 opening with earlier UI focus"
+        ],
+        "varied": [
+          "video opening sequence"
+        ],
+        "held_fixed": [
+          "CTA",
+          "ad copy",
+          "targeting"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test if earlier UI exposure improves conversion rate to first fulfilled order."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_293",
+        "detail": "Seattle scope limit for ad_13 is $62."
+      },
+      {
+        "source_id": "scope_294",
+        "detail": "Boston scope limit for ad_12 is $64."
+      },
+      {
+        "source_id": "video-segment_447",
+        "detail": "Baseline performance for ad_13 opening segment."
+      }
+    ],
+    "rationale": "I have selected the standalone booking options for Seattle (ad_13) and Boston (ad_12) as they maximize qualifying outcomes while adhering to the 10% secondary uninstall limit. The two-market bundle was rejected because it would exceed the secondary limit when combined. The budget is fully allocated to these two high-performing, compliant placements."
+  }
+}

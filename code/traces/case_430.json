@@ -1,0 +1,201 @@
+{
+  "case_id": "case_430",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "timestamp": "2026-12-12T19:27:05.017376+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 13426,
+  "output_tokens": 2159,
+  "total_tokens": 15585,
+  "latency_ms": 7256.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6177,
+      "output_tokens": 1111,
+      "latency_ms": 3829.3,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference.",
+        "evidence_refs_json[0] invalid or future source_id='outcome-report_3605'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7249,
+      "output_tokens": 1048,
+      "latency_ms": 3427.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_338",
+      "ad-limit_339",
+      "ad_166",
+      "ad_67",
+      "ad_68",
+      "ad_69",
+      "ad_70",
+      "case_430",
+      "delivery_1713",
+      "delivery_1714",
+      "delivery_1715",
+      "outcome-report_3600",
+      "outcome-report_3602",
+      "outcome-report_3604",
+      "scope_913",
+      "scope_914",
+      "secondary-report_1782",
+      "secondary-report_1783",
+      "secondary-report_1784"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_913"
+        },
+        "allocation_usd": 72
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_914"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 38,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_913"
+        },
+        "spend_usd": 1076.18,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_913"
+        },
+        "spend_usd": 1076.18,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_914"
+        },
+        "spend_usd": 1143.38,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_166",
+        "element": "video opening",
+        "reference": "00:00–00:04",
+        "proposed_change": "Incorporate explicit CTA 'Red Bull gives you wiings' into the opening visual sequence.",
+        "reason": "Ad_67 outperforms ad_68; testing ad_166 (which shares the same media path but includes explicit CTA) against ad_67 helps determine if CTA clarity drives the conversion gap.",
+        "source_id": "ad_166"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_67 (current creative)",
+          "B: ad_166 (variant with explicit CTA)"
+        ],
+        "varied": [
+          "CTA clarity"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Region",
+          "Platform"
+        ],
+        "estimated_cost_usd": 72,
+        "available_for_test_usd": 38,
+        "fits_budget": false,
+        "decision_rule": "Test ad_166 against ad_67 in scope_913 to determine if explicit CTA improves conversion rate given the current performance gap."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_913",
+        "detail": "Primary scope for Greater London performance."
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "High-performing creative variant in Greater London."
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Creative variant used in West Midlands."
+      }
+    ],
+    "rationale": "Ad_67 significantly outperforms ad_68 in cost_per_outcome within Greater London, justifying the full allocation of the scope's budget. Ad_68 remains the only eligible creative for the West Midlands scope, so it is maintained there despite higher costs. The remaining budget is insufficient for a full-scale A/B test, so no new allocations are made."
+  }
+}

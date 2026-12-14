@@ -1,0 +1,181 @@
+{
+  "case_id": "case_449",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-26",
+  "timestamp": "2026-12-12T19:27:22.504262+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6345,
+  "output_tokens": 1154,
+  "total_tokens": 7499,
+  "latency_ms": 3040.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6345,
+      "output_tokens": 1154,
+      "latency_ms": 3040.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_449",
+      "ad_173",
+      "ad_218",
+      "ad_219",
+      "ad_92",
+      "ad_93",
+      "ad_94",
+      "ad_95",
+      "ad_96",
+      "case_449",
+      "delivery_643",
+      "delivery_644",
+      "delivery_645",
+      "delivery_646",
+      "outcome-report_1342",
+      "outcome-report_1344",
+      "outcome-report_1346",
+      "outcome-report_1348",
+      "scope_206",
+      "scope_207",
+      "secondary-report_737",
+      "secondary-report_738",
+      "secondary-report_739",
+      "secondary-report_740"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_206"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_206"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_206"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_207"
+        },
+        "spend_usd": 663.42,
+        "qualifying_outcomes": 174,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_173",
+        "element": "ad_copy",
+        "reference": "Check available Air Monarch IV sizes before ordering.",
+        "proposed_change": "Add a specific size-guide link or 'Fit Guide' CTA button to the landing page.",
+        "reason": "To further reduce return risk by ensuring users verify fit before purchase, building on the successful size-message caption.",
+        "source_id": "case_449"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_449",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption copy"
+        ],
+        "held_fixed": [
+          "media",
+          "CTA",
+          "market"
+        ],
+        "finding": "The addition of the size-check message in arm_02 significantly improved cost per outcome (5.32 USD vs 9.83 USD) while maintaining a return rate below the 10% threshold."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_449",
+        "detail": "Comparison confirms that explicit size-check messaging improves conversion efficiency."
+      },
+      {
+        "source_id": "scope_206",
+        "detail": "Eligible scope for California deployment."
+      }
+    ],
+    "rationale": "The A/B test confirms that adding size-check messaging to the ad copy significantly lowers the cost per retained order while keeping return rates within the 10% limit. We are allocating the full budget to ad_173 to capitalize on this performance. To further mitigate return risk, we recommend implementing a direct size-guide link on the landing page."
+  }
+}

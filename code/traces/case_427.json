@@ -1,0 +1,172 @@
+{
+  "case_id": "case_427",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "timestamp": "2026-12-12T19:25:27.459451+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 9102,
+  "output_tokens": 1050,
+  "total_tokens": 10152,
+  "latency_ms": 4139.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9102,
+      "output_tokens": 1050,
+      "latency_ms": 4139.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_427",
+      "ad_135",
+      "ad_136",
+      "ad_137",
+      "ad_138",
+      "ad_185",
+      "ad_186",
+      "ad_206",
+      "ad_207",
+      "case_427",
+      "delivery_701",
+      "delivery_702",
+      "delivery_703",
+      "outcome-report_1458",
+      "outcome-report_1460",
+      "outcome-report_1462",
+      "scope_244",
+      "scope_245",
+      "secondary-report_799",
+      "secondary-report_800",
+      "secondary-report_801"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_185",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "spend_usd": 212.49,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_185",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "spend_usd": 212.49,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_245"
+        },
+        "spend_usd": 180.63,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 1.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 11.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_427",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "media asset",
+          "CTA",
+          "total spend"
+        ],
+        "finding": "Adding the instruction 'Run the starter tests before submitting your first agent-change review' to the ad copy significantly improved performance, reducing cost per outcome from 5.90 USD to 2.72 USD."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_427",
+        "detail": "Confirmed performance lift from adding instructional copy regarding test submission."
+      },
+      {
+        "source_id": "scope_244",
+        "detail": "Eligible scope for current campaign allocation."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_427) confirms that adding an instructional opening line to the ad copy significantly improves conversion efficiency. We are allocating the full budget to ad_185, which incorporates this successful copy change, to maximize outcomes within the eligible Northeast scope. No further testing is proposed as the current treatment is highly effective and meets all secondary metric constraints."
+  }
+}

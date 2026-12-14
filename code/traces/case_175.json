@@ -1,0 +1,232 @@
+{
+  "case_id": "case_175",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "timestamp": "2026-12-12T19:11:23.104164+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 11424,
+  "output_tokens": 1538,
+  "total_tokens": 12962,
+  "latency_ms": 3559.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 11424,
+      "output_tokens": 1538,
+      "latency_ms": 3559.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 6,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_139",
+      "ad_140",
+      "ad_141",
+      "ad_142",
+      "ad_187",
+      "ad_202",
+      "ad_203",
+      "case_175",
+      "delivery_1446",
+      "delivery_1447",
+      "delivery_1448",
+      "delivery_1449",
+      "delivery_1450",
+      "delivery_1451",
+      "outcome-report_3043",
+      "outcome-report_3045",
+      "outcome-report_3047",
+      "outcome-report_3049",
+      "outcome-report_3051",
+      "outcome-report_3053",
+      "scope_741",
+      "scope_742",
+      "scope_743",
+      "secondary-report_1515",
+      "secondary-report_1516",
+      "secondary-report_1517",
+      "secondary-report_1518",
+      "secondary-report_1519",
+      "secondary-report_1520"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_742"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_741"
+        },
+        "spend_usd": 604.1,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_741"
+        },
+        "spend_usd": 604.1,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_742"
+        },
+        "spend_usd": 604.1,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_742"
+        },
+        "spend_usd": 604.1,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_743"
+        },
+        "spend_usd": 1610.91,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_743"
+        },
+        "spend_usd": 1141.07,
+        "qualifying_outcomes": 238,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_175",
+        "detail": "Campaign request to allocate $130 budget toward the most efficient qualified delivery for first verified assigned workflows after install."
+      },
+      {
+        "source_id": "scope_742",
+        "detail": "Eligible scope for Android users in the US Northeast, maintaining adherence to workflow verification failure rate limits."
+      },
+      {
+        "source_id": "delivery_1449",
+        "detail": "Delivery metrics confirming ad_140 in scope_742 achieved the lowest cost per verified outcome ($3.32) while meeting secondary limits."
+      }
+    ],
+    "rationale": "All $130.00 is allocated to ad_140 within the eligible scope_742 (US Northeast Android), which delivers the most efficient qualified cost per outcome at $3.32 while maintaining a workflow verification failure rate well below the 12% limit. Other scopes are ineligible or exhibit higher primary acquisition costs."
+  }
+}

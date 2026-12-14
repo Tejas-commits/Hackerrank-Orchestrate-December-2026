@@ -1,0 +1,175 @@
+{
+  "case_id": "case_639",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "timestamp": "2026-12-12T19:43:24.600502+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6818,
+  "output_tokens": 1043,
+  "total_tokens": 7861,
+  "latency_ms": 4892.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6818,
+      "output_tokens": 1043,
+      "latency_ms": 4892.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_639",
+      "ad_167",
+      "ad_188",
+      "ad_71",
+      "ad_72",
+      "ad_73",
+      "ad_74",
+      "case_639",
+      "delivery_2472",
+      "delivery_2473",
+      "delivery_2474",
+      "delivery_2475",
+      "outcome-report_5180",
+      "outcome-report_5182",
+      "outcome-report_5184",
+      "outcome-report_5186",
+      "scope_1455",
+      "scope_1456",
+      "scope_1457",
+      "secondary-report_2483",
+      "secondary-report_2484",
+      "secondary-report_2485",
+      "secondary-report_2486"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1456"
+        },
+        "spend_usd": 98.27,
+        "qualifying_outcomes": 32,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_639",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Primary ad copy language (English vs Marathi)"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Media asset",
+          "Offer",
+          "Destination",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "The Marathi copy (ad_188) significantly outperformed the English control (ad_71) with a cost per outcome of 4.28 USD vs 7.23 USD."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_639",
+        "detail": "Historical test confirming Marathi copy superiority in Nashik."
+      },
+      {
+        "source_id": "scope_1455",
+        "detail": "Eligible scope for Nashik rollout."
+      }
+    ],
+    "rationale": "The Marathi language ad (ad_188) is the clear winner from the historical test, delivering a significantly lower cost per outcome while meeting all secondary metric limits. We are allocating the full budget to this variant to maximize performance in the Panchvati, Nashik scope. The storefront image remains locked as per production requirements."
+  }
+}

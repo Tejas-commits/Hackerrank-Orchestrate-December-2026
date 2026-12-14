@@ -1,0 +1,206 @@
+{
+  "case_id": "case_172",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "timestamp": "2026-12-12T19:12:08.264295+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 13662,
+  "output_tokens": 2557,
+  "total_tokens": 16219,
+  "latency_ms": 6400.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6245,
+      "output_tokens": 1215,
+      "latency_ms": 3248.7,
+      "validation_errors": [
+        "evidence_refs_json[0] missing non-empty 'detail'.",
+        "evidence_refs_json[1] missing non-empty 'detail'.",
+        "evidence_refs_json[2] missing non-empty 'detail'.",
+        "evidence_refs_json[3] missing non-empty 'detail'.",
+        "evidence_refs_json[4] missing non-empty 'detail'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7417,
+      "output_tokens": 1342,
+      "latency_ms": 3151.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_88",
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80",
+      "case_172",
+      "delivery_932",
+      "delivery_933",
+      "delivery_934",
+      "outcome-report_1901",
+      "outcome-report_1903",
+      "outcome-report_1905",
+      "scope_406",
+      "scope_407",
+      "secondary-report_1001",
+      "secondary-report_1002",
+      "secondary-report_1003"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_406"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_406"
+        },
+        "spend_usd": 448.88,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_406"
+        },
+        "spend_usd": 533.04,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_407"
+        },
+        "spend_usd": 224.44,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 28.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "element": "ad_copy",
+        "reference": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "proposed_change": "Revise copy to explicitly highlight dealer test drive booking incentives and clearer van utility messaging.",
+        "reason": "The current cohort for ad_75 has a settled count of zero qualifying outcomes, confirming the launch was disappointing.",
+        "source_id": "case_172"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_75 with original studio background and copy",
+          "B: ad_75 with revised copy focusing on booking incentives and dealer availability"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "scope_id"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 78,
+        "fits_budget": true,
+        "decision_rule": "Proceed with follow-up creative test for ad_75 since the current cohort has a settled count of zero qualifying outcomes."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_172",
+        "detail": "Client asks whether to revise the next creative after a disappointing launch for ad_75 with zero outcomes."
+      },
+      {
+        "source_id": "scope_406",
+        "detail": "Greater London scope where ad_75 recorded zero outcomes and ad_76 is active."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Underperforming ad variant in scope_406 with zero qualifying outcomes."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "High-performing baseline ad variant in scope_406 allocated at USD 77."
+      },
+      {
+        "source_id": "ad-limit_88",
+        "detail": "Active spending ceiling limit of USD 77 for ad_76 in scope_406."
+      }
+    ],
+    "rationale": "Ad_75 has a settled count of zero qualifying outcomes in scope_406, confirming a disappointing launch and fulfilling the account note condition to recommend a follow-up creative test. We commit USD 77 to ad_76 in scope_406 based on active limits, leaving USD 78 unallocated. A creative test for ad_75 is proposed within the available unallocated budget."
+  }
+}

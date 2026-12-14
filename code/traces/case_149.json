@@ -1,0 +1,125 @@
+{
+  "case_id": "case_149",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "timestamp": "2026-12-12T19:10:10.623027+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 4484,
+  "output_tokens": 750,
+  "total_tokens": 5234,
+  "latency_ms": 2209.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 4484,
+      "output_tokens": 750,
+      "latency_ms": 2209.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_86",
+      "ad_131",
+      "ad_132",
+      "ad_133",
+      "ad_134",
+      "ad_184",
+      "case_149",
+      "delivery_912",
+      "delivery_913",
+      "outcome-report_1855",
+      "outcome-report_1857",
+      "scope_393",
+      "secondary-report_981",
+      "secondary-report_982"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_393"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_393"
+        },
+        "spend_usd": 110.51,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_393"
+        },
+        "spend_usd": 110.51,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_149",
+        "detail": "Request to commit the final $120 to publish sandbox campaigns meeting the outcome threshold."
+      },
+      {
+        "source_id": "scope_393",
+        "detail": "Texas scope for LinkedIn agency buyers with verified eligibility and robust outcome performance."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Proven ad variant delivering a cost per outcome of $5.82 with 19 confirmed outcomes."
+      }
+    ],
+    "rationale": "All $120 of the remaining budget is allocated to ad_131 under scope_393 because it successfully exceeds the confirmed 8 outcomes threshold with an efficient cost per outcome of $5.82 and a compliant secondary failure rate of 7.28%. Ad_132 is restricted by its lower cap and inferior efficiency, making ad_131 the optimal choice to finalize campaign objectives."
+  }
+}

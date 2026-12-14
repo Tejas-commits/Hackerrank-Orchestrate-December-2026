@@ -1,0 +1,151 @@
+{
+  "case_id": "case_209",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "timestamp": "2026-12-12T19:13:17.534288+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5664,
+  "output_tokens": 935,
+  "total_tokens": 6599,
+  "latency_ms": 2433.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5664,
+      "output_tokens": 935,
+      "latency_ms": 2433.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_160",
+      "ad_161",
+      "ad_54",
+      "ad_55",
+      "ad_56",
+      "ad_57",
+      "case_209",
+      "delivery_961",
+      "delivery_962",
+      "delivery_963",
+      "outcome-report_1966",
+      "outcome-report_1968",
+      "outcome-report_1971",
+      "scope_425",
+      "scope_426",
+      "secondary-report_2506",
+      "secondary-report_2508"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_425"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_425"
+        },
+        "spend_usd": 425.46,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 77.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_425"
+        },
+        "spend_usd": 425.46,
+        "qualifying_outcomes": 114,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_tokenId",
+          "value": 82.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 80,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_426"
+        },
+        "spend_usd": 425.46,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 80,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_209",
+        "detail": "Case context requesting allocation for Ramp's Northeast team to buy attended Token Spend Management demos efficiently while meeting the target company share limit of at least 80%."
+      },
+      {
+        "source_id": "scope_425",
+        "detail": "Eligible US Northeast scope for controllers looking to assign AI spend by team on LinkedIn."
+      },
+      {
+        "source_id": "scope_426",
+        "detail": "Ineligible Singapore scope."
+      }
+    ],
+    "rationale": "Ad variant ad_54 fails the secondary audit limit (77.5% < 80% threshold), whereas ad_55 successfully meets the secondary audit threshold with 82.5% target company share of booked demos. Therefore, the entire available budget of USD 130 is allocated to ad_55 under scope_425."
+  }
+}

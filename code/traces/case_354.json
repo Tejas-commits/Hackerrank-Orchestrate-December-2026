@@ -1,0 +1,177 @@
+{
+  "case_id": "case_354",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-17",
+  "timestamp": "2026-12-12T19:21:12.446618+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6265,
+  "output_tokens": 1132,
+  "total_tokens": 7397,
+  "latency_ms": 2957.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6265,
+      "output_tokens": 1132,
+      "latency_ms": 2957.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_160",
+      "ad_161",
+      "ad_54",
+      "ad_55",
+      "ad_56",
+      "ad_57",
+      "case_354",
+      "delivery_2196",
+      "delivery_2197",
+      "delivery_2198",
+      "delivery_2199",
+      "outcome-report_4614",
+      "outcome-report_4616",
+      "outcome-report_4618",
+      "scope_1251",
+      "scope_1252",
+      "scope_1253",
+      "secondary-report_2230",
+      "secondary-report_2231",
+      "secondary-report_2232"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1252"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1251"
+        },
+        "spend_usd": 372.48,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1252"
+        },
+        "spend_usd": 394.4,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1252"
+        },
+        "spend_usd": 394.4,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 15.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1253"
+        },
+        "spend_usd": 464.52,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": "20",
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_354",
+        "detail": "Client evaluation referencing delivery_2199 and past campaign performance benchmarks."
+      },
+      {
+        "source_id": "delivery_2199",
+        "detail": "Reference extract providing benchmark data for scope_1251 and ad variant ad_54."
+      },
+      {
+        "source_id": "scope_1252",
+        "detail": "Eligible scope in the US Northeast for ad variant ad_54 meeting the primary and secondary criteria."
+      }
+    ],
+    "rationale": "Following the baseline allocation and performance metrics, all available budget (USD 130) is allocated to ad variant ad_54 within scope_1252 (US Northeast), where it achieves a confirmed cost per outcome of USD 4.93 and meets the no-show limit. Other scopes and ad variants are either ineligible or less cost-effective based on historical metrics."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "case_id": "case_308",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "timestamp": "2026-12-12T19:19:04.032939+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5282,
+  "output_tokens": 1001,
+  "total_tokens": 6283,
+  "latency_ms": 2447.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5282,
+      "output_tokens": 1001,
+      "latency_ms": 2447.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_734",
+      "ad-limit_736",
+      "ad_131",
+      "ad_132",
+      "ad_133",
+      "ad_134",
+      "ad_184",
+      "case_308",
+      "delivery_1048",
+      "delivery_1049",
+      "delivery_1050",
+      "outcome-report_2170",
+      "outcome-report_2171",
+      "outcome-report_2173",
+      "scope_482",
+      "scope_483",
+      "secondary-report_1117",
+      "secondary-report_1118",
+      "secondary-report_1119"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "allocation_usd": 55
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "spend_usd": 617.33,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 70,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "spend_usd": 617.33,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 98,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_483"
+        },
+        "spend_usd": 617.33,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 175,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_308",
+        "detail": "Client case context requesting highest total verified first publications for Texas sandbox enrollment."
+      },
+      {
+        "source_id": "scope_482",
+        "detail": "Eligible scope for Texas region with a max spend of $120.0."
+      },
+      {
+        "source_id": "ad-limit_736",
+        "detail": "Signed indivisible booking for ad_132 in scope_482 for $55 total."
+      },
+      {
+        "source_id": "ad-limit_734",
+        "detail": "Signed indivisible booking for ad_131 in scope_482 for $112 total, exceeding remaining budget."
+      }
+    ],
+    "rationale": "For the Texas sandbox enrollment (scope_482), ad_132 meets the secondary failure rate limit and its signed indivisible block price of $55 fits within the $120 total budget. Ad_131's signed block price of $112 exceeds the remaining budget capacity once ad_132 is allocated, leaving $65 unallocated. Both candidates satisfy the secondary limit requirement."
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "case_id": "case_548",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "timestamp": "2026-12-12T19:35:24.005621+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 23094,
+  "output_tokens": 2153,
+  "total_tokens": 25247,
+  "latency_ms": 5755.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 11008,
+      "output_tokens": 1106,
+      "latency_ms": 3122.3,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0).",
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 12086,
+      "output_tokens": 1047,
+      "latency_ms": 2632.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_113",
+      "ad_114",
+      "ad_115",
+      "ad_116",
+      "ad_179",
+      "ad_180",
+      "ad_198",
+      "ad_199",
+      "case_548",
+      "delivery_1242",
+      "delivery_1243",
+      "delivery_1244",
+      "outcome-report_2604",
+      "outcome-report_2606",
+      "outcome-report_2609",
+      "scope_609",
+      "scope_610",
+      "secondary-report_1311",
+      "secondary-report_1312",
+      "secondary-report_1313"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_609"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_609"
+        },
+        "spend_usd": 638.8,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_609"
+        },
+        "spend_usd": 638.8,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_610"
+        },
+        "spend_usd": 638.8,
+        "qualifying_outcomes": 230,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.58,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "element": "ad_copy",
+        "reference": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+        "proposed_change": "Add explicit step: '1. Build starter workflow. 2. Verify workflow works. 3. Publish and check URL.'",
+        "reason": "High funnel drop-off between starter project creation and final verification suggests users need clearer instructions on the verification step.",
+        "source_id": "delivery_1242"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_113 copy",
+          "B: Revised copy with explicit 3-step verification instructions"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "scope"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "If budget becomes available, test copy clarity to reduce the gap between project creation and final verification."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_548",
+        "detail": "Client inquiry regarding discrepancy between starter project creation and final verified publication."
+      },
+      {
+        "source_id": "scope_609",
+        "detail": "Eligible scope for US Northeast/West Coast audience."
+      },
+      {
+        "source_id": "delivery_1242",
+        "detail": "Performance data for ad_113 showing superior cost-per-outcome compared to ad_114."
+      }
+    ],
+    "rationale": "Ad_113 is the most efficient performer in the eligible scope (scope_609) with a cost-per-outcome of $3.55, significantly outperforming ad_114. The full $145 budget is allocated to ad_113 to maximize verified project outcomes while maintaining a verification failure rate well within the 10% limit. A copy test is proposed to address the discrepancy between project creation and final verification, focusing on clearer instructions."
+  }
+}

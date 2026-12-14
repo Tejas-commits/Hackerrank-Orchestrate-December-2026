@@ -1,0 +1,151 @@
+{
+  "case_id": "case_389",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "timestamp": "2026-12-12T19:23:07.681448+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5666,
+  "output_tokens": 933,
+  "total_tokens": 6599,
+  "latency_ms": 2530.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5666,
+      "output_tokens": 933,
+      "latency_ms": 2530.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_160",
+      "ad_161",
+      "ad_54",
+      "ad_55",
+      "ad_56",
+      "ad_57",
+      "case_389",
+      "delivery_1116",
+      "delivery_1117",
+      "delivery_1118",
+      "outcome-report_2326",
+      "outcome-report_2327",
+      "outcome-report_2329",
+      "scope_527",
+      "scope_528",
+      "secondary-report_2509",
+      "secondary-report_2510"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "spend_usd": 187.77,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 75,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_527"
+        },
+        "spend_usd": 187.77,
+        "qualifying_outcomes": 57,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": 72,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 75,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_528"
+        },
+        "spend_usd": 187.77,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "target_company_share_of_booked_demos",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 75,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_389",
+        "detail": "Campaign request specifying USD 130 budget for Northeast Ramp ad with audited rate at least 75%."
+      },
+      {
+        "source_id": "scope_527",
+        "detail": "US Northeast LinkedIn scope eligible for allocation up to USD 130."
+      },
+      {
+        "source_id": "secondary-report_2509",
+        "detail": "Audited target company share for ad_54 meets the 75% secondary limit threshold."
+      }
+    ],
+    "rationale": "Allocated the full USD 130 budget to ad_54 in scope_527 because it is the only eligible variant meeting the 75% secondary limit threshold for target company share of booked demos. Ad_55 failed the secondary limit requirement (72% < 75%), and scope_528 is ineligible."
+  }
+}

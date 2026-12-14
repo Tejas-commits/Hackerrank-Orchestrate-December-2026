@@ -1,0 +1,193 @@
+{
+  "case_id": "case_48",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-16",
+  "timestamp": "2026-12-12T19:05:08.178778+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6090,
+  "output_tokens": 1452,
+  "total_tokens": 7542,
+  "latency_ms": 3859.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6090,
+      "output_tokens": 1452,
+      "latency_ms": 3859.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_48",
+      "ad_160",
+      "ad_161",
+      "ad_54",
+      "ad_55",
+      "ad_56",
+      "ad_57",
+      "case_48",
+      "delivery_593",
+      "delivery_594",
+      "delivery_595",
+      "outcome-report_1242",
+      "outcome-report_1244",
+      "outcome-report_1246",
+      "scope_173",
+      "scope_174",
+      "secondary-report_685",
+      "secondary-report_686",
+      "secondary-report_687"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_160",
+        "scope": {
+          "scope_id": "scope_173"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_160",
+        "scope": {
+          "scope_id": "scope_173"
+        },
+        "spend_usd": 342.36,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_173"
+        },
+        "spend_usd": 342.36,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_174"
+        },
+        "spend_usd": 291.0,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_160",
+        "element": "ad copy opening line",
+        "reference": "See which team owns a charge before your next AI-spend review.",
+        "proposed_change": "Retain the winning opening hook (\"See which team owns a charge before your next AI-spend review.\") across all eligible US Northeast placements, and test applying this exact framing variant to the West Coast scope (scope_174) once eligible.",
+        "reason": "A/B test ab-test_48 demonstrates that adding this specific opening line to the caption lowered the cost per attended qualified demo from $7.78 to $3.42 while maintaining a no-show rate below the 20% limit.",
+        "source_id": "ab-test_48"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_48",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Caption opening line (\"See which team owns a charge before your next AI-spend review.\") added in Arm 2."
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Adding the opening hook improved qualifying outcomes from 44 to 100 and reduced cost per attended qualified demo from $7.78 to $3.42, while keeping the no-show rate within the 20% limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_48",
+        "detail": "Context for evaluating the single creative edit improvement in attended qualified demos."
+      },
+      {
+        "source_id": "ab-test_48",
+        "detail": "A/B test showing the impact of the winning caption edit in scope_173."
+      },
+      {
+        "source_id": "scope_173",
+        "detail": "Eligible US Northeast scope receiving the allocated campaign budget."
+      },
+      {
+        "source_id": "ad_160",
+        "detail": "Winning ad variant featuring the successful creative edit."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Control ad variant used in ab-test_48."
+      }
+    ],
+    "rationale": "The account team can validly claim that the single creative edit in ad_160 (adding the opening line 'See which team owns a charge before your next AI-spend review.') significantly improved performance, more than doubling qualifying outcomes and lowering the cost per attended demo from $7.78 to $3.42 while meeting secondary no-show thresholds. We allocate the full $130 budget to ad_160 on scope_173, as scope_174 is currently ineligible. This winning creative framing can be repeated across similar finance and operations audiences once broader eligibility is established."
+  }
+}

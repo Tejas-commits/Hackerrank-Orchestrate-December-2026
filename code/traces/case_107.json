@@ -1,0 +1,189 @@
+{
+  "case_id": "case_107",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-27",
+  "timestamp": "2026-12-12T19:08:07.648146+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 11008,
+  "output_tokens": 1320,
+  "total_tokens": 12328,
+  "latency_ms": 3375.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 11008,
+      "output_tokens": 1320,
+      "latency_ms": 3375.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_107",
+      "ad_156",
+      "ad_194",
+      "ad_195",
+      "ad_41",
+      "ad_42",
+      "ad_43",
+      "ad_44",
+      "ad_45",
+      "case_107",
+      "delivery_573",
+      "delivery_574",
+      "delivery_575",
+      "delivery_576",
+      "outcome-report_1202",
+      "outcome-report_1204",
+      "outcome-report_1206",
+      "outcome-report_1208",
+      "scope_160",
+      "scope_161",
+      "secondary-report_664",
+      "secondary-report_665",
+      "secondary-report_666",
+      "secondary-report_667"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_161"
+        },
+        "spend_usd": 312.72,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_156",
+        "element": "caption",
+        "reference": "See what happens to your group chats when you switch to the Fold8.",
+        "proposed_change": "Maintain the winning caption prefix emphasizing group chat retention on ad_156 for all California bookings.",
+        "reason": "Arm 02 (ad_156) significantly outperformed Arm 01 (ad_41) in cost per retained outcome ($3.47 vs $7.28) while meeting return rate limits.",
+        "source_id": "ab-test_107"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_107",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Caption prefix added: “See what happens to your group chats when you switch to the Fold8.”"
+        ],
+        "held_fixed": [
+          "Offer and CTA",
+          "Same media and original body copy",
+          "Same market, channel, and delivery dates"
+        ],
+        "finding": "Arm 02 (ad_156) achieved a superior cost per retained outcome ($3.47 vs $7.28) with a lower return rate (8.55% vs 8.7%)."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_107",
+        "detail": "Case context specifying California budget allocation and switcher order criteria."
+      },
+      {
+        "source_id": "ab-test_107",
+        "detail": "A/B test results showing ad_156 outperforming ad_41 in scope_160."
+      },
+      {
+        "source_id": "scope_160",
+        "detail": "Eligible California scope for the campaign."
+      },
+      {
+        "source_id": "ad_156",
+        "detail": "Winning ad variant carrying forward for California bookings."
+      }
+    ],
+    "rationale": "Ad variant ad_156 demonstrated superior performance in California (scope_160) with a cost per outcome of $3.47 and an eligible return rate of 8.55%, easily meeting secondary limits. The entire $160 budget is allocated to ad_156 in scope_160, carrying forward the winning group-chat caption hook from ab-test_107. Scope_161 remains ineligible and receives zero funding."
+  }
+}

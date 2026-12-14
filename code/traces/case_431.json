@@ -1,0 +1,188 @@
+{
+  "case_id": "case_431",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "timestamp": "2026-12-12T19:27:12.820932+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 13694,
+  "output_tokens": 2271,
+  "total_tokens": 15965,
+  "latency_ms": 11486.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6340,
+      "output_tokens": 1060,
+      "latency_ms": 8158.6,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7354,
+      "output_tokens": 1211,
+      "latency_ms": 3327.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_149",
+      "ad_150",
+      "ad_210",
+      "ad_211",
+      "ad_24",
+      "ad_25",
+      "ad_26",
+      "ad_27",
+      "case_431",
+      "delivery_1151",
+      "delivery_1152",
+      "delivery_1153",
+      "outcome-report_2404",
+      "outcome-report_2405",
+      "outcome-report_2407",
+      "scope_550",
+      "scope_551",
+      "secondary-report_2503",
+      "secondary-report_2504"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_550"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_550"
+        },
+        "spend_usd": 518.95,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": 85.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 84,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_550"
+        },
+        "spend_usd": 518.95,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": 78.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 84,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_551"
+        },
+        "spend_usd": 518.95,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 84,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_27",
+        "element": "ad_copy",
+        "reference": "Platform engineering leaders! This playbook demonstrates how short-term efficiency creates long-term debt...",
+        "proposed_change": "Test leadership-focused copy against standard ad_24 copy to determine if audience audit threshold can be maintained at higher conversion rates.",
+        "reason": "Ad 24 is the only ad meeting the 84% audit threshold, but ad 25 shows better cost efficiency; testing ad 27's copy may bridge this gap.",
+        "source_id": "ad_27"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_24 (General Guide)",
+          "B: ad_27 (General Guide - Leadership Focus)"
+        ],
+        "varied": [
+          "copy_focus"
+        ],
+        "held_fixed": [
+          "creative_asset",
+          "scope"
+        ],
+        "estimated_cost_usd": 140,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Test if leadership-focused copy improves conversion rate while maintaining the 84% audience audit threshold."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_431",
+        "detail": "Campaign objective is to maximize guide downloads within US/Canada while meeting an 84% audience audit threshold."
+      },
+      {
+        "source_id": "scope_550",
+        "detail": "Only scope eligible for US audience audit; ad_24 is the only ad meeting the 84% secondary metric requirement."
+      }
+    ],
+    "rationale": "Ad 24 is the only candidate that meets the mandatory 84% audience audit threshold in the US scope. Ad 25, while lower in cost per outcome, fails the secondary metric requirement. Therefore, the full budget is allocated to ad 24 to ensure compliance with the audit standards."
+  }
+}

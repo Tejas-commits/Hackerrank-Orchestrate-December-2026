@@ -1,0 +1,187 @@
+{
+  "case_id": "case_106",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-18",
+  "timestamp": "2026-12-12T19:08:06.737266+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 13371,
+  "output_tokens": 1329,
+  "total_tokens": 14700,
+  "latency_ms": 3194.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 13371,
+      "output_tokens": 1329,
+      "latency_ms": 3194.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_117",
+      "ad_118",
+      "ad_119",
+      "ad_120",
+      "ad_121",
+      "ad_122",
+      "ad_181",
+      "ad_200",
+      "ad_201",
+      "case_106",
+      "delivery_2011",
+      "delivery_2012",
+      "delivery_2013",
+      "outcome-report_4225",
+      "outcome-report_4227",
+      "outcome-report_4229",
+      "scope_1118",
+      "scope_1119",
+      "secondary-report_2074",
+      "secondary-report_2075",
+      "secondary-report_2076"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1118"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1118"
+        },
+        "spend_usd": 1003.99,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1118"
+        },
+        "spend_usd": 1003.99,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1119"
+        },
+        "spend_usd": 1182.48,
+        "qualifying_outcomes": 325,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "element": "visual opening",
+        "reference": "ad_119",
+        "proposed_change": "Incorporate vibrant, jeweled clip-on aesthetic styling and prominent on-brand open-ear close-ups inspired by Anker soundcore AeroClip 2 lifestyle positioning.",
+        "reason": "Peer ad ad_119 successfully highlights trend-forward jewelry aesthetics and clear open-ear framing which can inspire higher engagement targets for future creative tests.",
+        "source_id": "ad_119"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_117 standard video setup",
+          "B: ad_117 revised with Anker-inspired jewelry aesthetic close-up"
+        ],
+        "varied": [
+          "opening visual framing and styling"
+        ],
+        "held_fixed": [
+          "audio voiceover and CTA"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Test the new opening aesthetic against baseline ad_117 to determine if engagement rates improve while keeping return rates under 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_106",
+        "detail": "Client request and parameters for evaluating Anker soundcore inspiration and retained Soundgear Clips orders."
+      },
+      {
+        "source_id": "delivery_2011",
+        "detail": "Reference extract confirming performance metrics for ad_117 in scope_1118."
+      },
+      {
+        "source_id": "ad_119",
+        "detail": "Peer ad from Anker soundcore showcasing crystal-adorned open-ear clip-on earbud lifestyle positioning."
+      },
+      {
+        "source_id": "scope_1118",
+        "detail": "Eligible California mobile Facebook feed scope for budget allocation."
+      }
+    ],
+    "rationale": "Allocated the full USD 150 budget to ad_117 in scope_1118 as it delivers superior cost efficiency ($5.15 CPO) compared to ad_118 while maintaining return rates well within the 10% limit. Scope_1119 remains ineligible per campaign restrictions. A creative recommendation and proposed test are drafted using inspiration from peer ad ad_119."
+  }
+}

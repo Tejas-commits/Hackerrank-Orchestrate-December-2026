@@ -1,0 +1,190 @@
+{
+  "case_id": "case_408",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-08",
+  "timestamp": "2026-12-12T19:25:13.143233+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 22974,
+  "output_tokens": 2087,
+  "total_tokens": 25061,
+  "latency_ms": 8380.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10954,
+      "output_tokens": 1147,
+      "latency_ms": 4404.2,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 12020,
+      "output_tokens": 940,
+      "latency_ms": 3976.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_113",
+      "ad_114",
+      "ad_115",
+      "ad_116",
+      "ad_179",
+      "ad_180",
+      "ad_198",
+      "ad_199",
+      "case_408",
+      "delivery_1130",
+      "delivery_1131",
+      "delivery_1132",
+      "outcome-report_2356",
+      "outcome-report_2358",
+      "outcome-report_2360",
+      "scope_536",
+      "scope_537",
+      "secondary-report_1199",
+      "secondary-report_1200",
+      "secondary-report_1201"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_536"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_536"
+        },
+        "spend_usd": 518.4,
+        "qualifying_outcomes": 114,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_536"
+        },
+        "spend_usd": 518.4,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_537"
+        },
+        "spend_usd": 648,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_114",
+        "element": "video opening",
+        "reference": "00:00–00:01",
+        "proposed_change": "Add explicit text overlay: 'Verify your workflow before publishing'.",
+        "reason": "To further reduce the post-publish verification failure rate by priming users on the required workflow steps earlier in the video.",
+        "source_id": "ad_114"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_114 copy",
+          "B: Ad_114 with explicit workflow verification call-to-action in opening"
+        ],
+        "varied": [
+          "opening text overlay"
+        ],
+        "held_fixed": [
+          "video content",
+          "target audience",
+          "scope"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test if explicit workflow priming in the opening reduces verification failure rate below 8%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_408",
+        "detail": "Client requires verification failure rate <= 10%."
+      },
+      {
+        "source_id": "scope_536",
+        "detail": "Only eligible scope for current budget allocation."
+      }
+    ],
+    "rationale": "Ad_114 is the only variant in scope_536 that meets the 10% verification failure rate limit, despite a higher cost per outcome. Ad_113 is excluded due to failing the secondary metric limit. The full budget is allocated to ad_114 to ensure compliance with the quality constraint."
+  }
+}

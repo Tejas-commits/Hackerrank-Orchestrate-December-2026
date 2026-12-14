@@ -1,0 +1,175 @@
+{
+  "case_id": "case_613",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-07",
+  "timestamp": "2026-12-12T19:41:26.709900+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 11487,
+  "output_tokens": 1107,
+  "total_tokens": 12594,
+  "latency_ms": 4069.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 11487,
+      "output_tokens": 1107,
+      "latency_ms": 4069.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_613",
+      "ad_113",
+      "ad_114",
+      "ad_115",
+      "ad_116",
+      "ad_179",
+      "ad_180",
+      "ad_198",
+      "ad_199",
+      "case_613",
+      "delivery_672",
+      "delivery_673",
+      "delivery_674",
+      "outcome-report_1400",
+      "outcome-report_1402",
+      "outcome-report_1404",
+      "scope_225",
+      "scope_226",
+      "secondary-report_767",
+      "secondary-report_768",
+      "secondary-report_769"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_180",
+        "scope": {
+          "scope_id": "scope_225"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_225"
+        },
+        "spend_usd": 783.37,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_180",
+        "scope": {
+          "scope_id": "scope_225"
+        },
+        "spend_usd": 783.37,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_226"
+        },
+        "spend_usd": 665.84,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_180",
+        "element": "ad copy",
+        "reference": "Run the required workflow before publishing your first project.",
+        "proposed_change": "Apply this instructional opening to all new creative assets targeting first-time builders.",
+        "reason": "The addition of this specific instructional line significantly improved conversion efficiency by setting clear expectations for the workflow verification step.",
+        "source_id": "ab-test_613"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_613",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening",
+          "CTA label"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "media asset"
+        ],
+        "finding": "The treatment (ad_180) with the instructional opening and 'Learn More' CTA reduced cost per outcome from 10.17 USD to 4.48 USD while maintaining verification failure rates within limits."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_613",
+        "detail": "Verified that adding an instructional opening line to ad copy significantly improves conversion for first-time builders."
+      }
+    ],
+    "rationale": "The campaign performance confirms that the instructional copy edit in ad_180 is highly effective for driving verified first published projects. We are allocating the full budget to this variant in the Northeast scope to maximize outcomes. Future creative should adopt this instructional framing to maintain efficiency."
+  }
+}

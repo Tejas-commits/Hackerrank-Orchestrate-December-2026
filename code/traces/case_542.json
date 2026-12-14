@@ -1,0 +1,193 @@
+{
+  "case_id": "case_542",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-25",
+  "timestamp": "2026-12-12T19:35:17.889970+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 31888,
+  "output_tokens": 2080,
+  "total_tokens": 33968,
+  "latency_ms": 5386.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 15404,
+      "output_tokens": 1161,
+      "latency_ms": 3004.8,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 16484,
+      "output_tokens": 919,
+      "latency_ms": 2381.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_107",
+      "ad_108",
+      "ad_109",
+      "ad_110",
+      "ad_111",
+      "ad_112",
+      "ad_177",
+      "ad_178",
+      "ad_191",
+      "ad_204",
+      "ad_205",
+      "case_542",
+      "delivery_1237",
+      "delivery_1238",
+      "delivery_1239",
+      "outcome-report_2593",
+      "outcome-report_2595",
+      "outcome-report_2597",
+      "scope_606",
+      "scope_607",
+      "secondary-report_1306",
+      "secondary-report_1307",
+      "secondary-report_1308"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_606"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_606"
+        },
+        "spend_usd": 432.54,
+        "qualifying_outcomes": 114,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_606"
+        },
+        "spend_usd": 432.54,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_607"
+        },
+        "spend_usd": 540.66,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 1,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_108",
+        "element": "video opening",
+        "reference": "00:00–00:03",
+        "proposed_change": "Add explicit text overlay: 'Test Mode Only: Complete your first checkout.'",
+        "reason": "To further reduce misrouting risk by reinforcing the test-mode requirement immediately upon ad impression.",
+        "source_id": "ad_108"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_108 (Control)",
+          "B: ad_108 with added 'Test Mode Only' text overlay"
+        ],
+        "varied": [
+          "visual overlay"
+        ],
+        "held_fixed": [
+          "copy",
+          "cta",
+          "audience"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Compare misrouting rates and conversion volume to see if explicit test-mode labeling improves performance without hurting engagement."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_542",
+        "detail": "Client requires optimization for first completed test-mode checkout while capping live-mode misrouting at 2%."
+      },
+      {
+        "source_id": "scope_606",
+        "detail": "Only eligible scope for the remaining budget."
+      }
+    ],
+    "rationale": "Ad 108 is the only eligible creative in scope 606 that meets the strict 2% live-mode misrouting limit, as ad 107 exceeds this threshold. I have allocated the full $140 to ad 108 and proposed a creative edit to further reinforce the test-mode requirement, which is feasible within the current budget constraints."
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "case_id": "case_498",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "timestamp": "2026-12-12T19:31:26.775290+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 5332,
+  "output_tokens": 877,
+  "total_tokens": 6209,
+  "latency_ms": 3483.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5332,
+      "output_tokens": 877,
+      "latency_ms": 3483.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_115",
+      "ad_166",
+      "ad_67",
+      "ad_68",
+      "ad_69",
+      "ad_70",
+      "case_498",
+      "delivery_1201",
+      "delivery_1202",
+      "outcome-report_2513",
+      "outcome-report_2514",
+      "scope_583",
+      "secondary-report_1270",
+      "secondary-report_1271"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_583"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 73,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_583"
+        },
+        "spend_usd": 111.76,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_583"
+        },
+        "spend_usd": 111.76,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_68 (Current performer)",
+          "B: ad_67 (Pending outcomes)"
+        ],
+        "varied": [
+          "ad_variant"
+        ],
+        "held_fixed": [
+          "scope_583",
+          "budget"
+        ],
+        "estimated_cost_usd": 73,
+        "available_for_test_usd": 73,
+        "fits_budget": true,
+        "decision_rule": "If ad_67 achieves 11+ outcomes with a cancellation rate <= 8%, it will be considered a viable alternative to ad_68."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_115",
+        "detail": "Ad 68 is capped at 72 USD per the current approved ceiling."
+      },
+      {
+        "source_id": "delivery_1202",
+        "detail": "Ad 68 has confirmed 13 outcomes, meeting the 11-outcome threshold for proven performance."
+      }
+    ],
+    "rationale": "Ad 68 is the only proven performer with 13 confirmed outcomes and a stable cancellation rate, so it is allocated its maximum capacity of 72 USD. The remaining 73 USD is held unallocated to allow for a test of ad 67, which currently has pending outcomes. We will monitor ad 67 to see if it meets the 11-outcome threshold before committing further funds."
+  }
+}

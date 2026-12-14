@@ -1,0 +1,180 @@
+{
+  "case_id": "case_364",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "timestamp": "2026-12-12T19:22:04.314755+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6591,
+  "output_tokens": 1161,
+  "total_tokens": 7752,
+  "latency_ms": 2929.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6591,
+      "output_tokens": 1161,
+      "latency_ms": 2929.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_123",
+      "ad_124",
+      "ad_125",
+      "ad_126",
+      "ad_182",
+      "case_364",
+      "delivery_2204",
+      "delivery_2205",
+      "delivery_2206",
+      "delivery_2207",
+      "outcome-report_4631",
+      "outcome-report_4633",
+      "outcome-report_4635",
+      "scope_1257",
+      "scope_1258",
+      "scope_1259",
+      "secondary-report_2236",
+      "secondary-report_2237",
+      "secondary-report_2238"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1258"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1257"
+        },
+        "spend_usd": 1084.44,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1258"
+        },
+        "spend_usd": 1148.28,
+        "qualifying_outcomes": 266,
+        "primary": {
+          "name": "net_value",
+          "value": 10023.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1258"
+        },
+        "spend_usd": 1148.28,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "net_value",
+          "value": 7671.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1259"
+        },
+        "spend_usd": 1352.4,
+        "qualifying_outcomes": 406,
+        "primary": {
+          "name": "net_value",
+          "value": 15699.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_364",
+        "detail": "Campaign context and review request for delivery_2207."
+      },
+      {
+        "source_id": "delivery_2207",
+        "detail": "Reference extract used for performance and benchmark review."
+      },
+      {
+        "source_id": "scope_1258",
+        "detail": "Eligible scope for New York targeting the Coastal Collection audio shoppers."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Ad variant demonstrating confirmed positive net value and meeting return rate limits within scope_1258."
+      }
+    ],
+    "rationale": "Following the baseline allocation and past delivery performance from delivery_2207, ad_123 within scope_1258 (New York) provides confirmed positive net contribution while maintaining a return rate well below the 8% limit. The entire USD 155 budget is allocated to ad_123 in scope_1258, perfectly matching the baseline configuration."
+  }
+}

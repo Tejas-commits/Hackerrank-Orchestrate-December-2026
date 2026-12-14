@@ -1,0 +1,176 @@
+{
+  "case_id": "case_502",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-31",
+  "timestamp": "2026-12-12T19:33:05.018918+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 7067,
+  "output_tokens": 1069,
+  "total_tokens": 8136,
+  "latency_ms": 3881.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7067,
+      "output_tokens": 1069,
+      "latency_ms": 3881.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_01",
+      "ad_02",
+      "ad_03",
+      "ad_04",
+      "ad_05",
+      "ad_143",
+      "ad_144",
+      "ad_212",
+      "ad_213",
+      "case_502",
+      "delivery_2291",
+      "delivery_2292",
+      "delivery_2293",
+      "delivery_2294",
+      "outcome-report_4812",
+      "outcome-report_4814",
+      "outcome-report_4816",
+      "scope_1320",
+      "scope_1321",
+      "scope_1322",
+      "secondary-report_2311",
+      "secondary-report_2312",
+      "secondary-report_2313"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1321"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1320"
+        },
+        "spend_usd": 322.76,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_1321"
+        },
+        "spend_usd": 341.72,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_1321"
+        },
+        "spend_usd": 341.72,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_1322"
+        },
+        "spend_usd": 402.48,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_2294",
+        "detail": "Reference extract used for benchmarking performance and funnel diagnostics."
+      },
+      {
+        "source_id": "scope_1321",
+        "detail": "Only eligible scope for current budget allocation."
+      }
+    ],
+    "rationale": "Ad 01 in scope 1321 is the most efficient performer among eligible options with a confirmed cost per outcome of 5.34 USD and a rejection rate well within the 12% limit. Delivery 2294 confirms that previous engagement metrics provide a stable benchmark for this audience. The full budget is allocated to this high-performing variant to maximize confirmed kit requests."
+  }
+}

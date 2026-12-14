@@ -1,0 +1,202 @@
+{
+  "case_id": "case_546",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-12",
+  "timestamp": "2026-12-12T19:35:24.346318+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 17803,
+  "output_tokens": 2152,
+  "total_tokens": 19955,
+  "latency_ms": 6237.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8371,
+      "output_tokens": 1134,
+      "latency_ms": 3007.8,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9432,
+      "output_tokens": 1018,
+      "latency_ms": 3229.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_422",
+      "ad-limit_423",
+      "ad_151",
+      "ad_152",
+      "ad_196",
+      "ad_197",
+      "ad_28",
+      "ad_29",
+      "ad_30",
+      "ad_31",
+      "case_546",
+      "delivery_1849",
+      "delivery_1850",
+      "delivery_1851",
+      "outcome-report_3886",
+      "outcome-report_3888",
+      "outcome-report_3890",
+      "scope_1008",
+      "scope_1009",
+      "secondary-report_1918",
+      "secondary-report_1919",
+      "secondary-report_1920"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1008"
+        },
+        "allocation_usd": 72
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1009"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 38,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1008"
+        },
+        "spend_usd": 362.88,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1008"
+        },
+        "spend_usd": 362.88,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_1009"
+        },
+        "spend_usd": 385.6,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_196",
+        "element": "CTA",
+        "reference": "00:06–00:11",
+        "proposed_change": "Update CTA from 'Learn More' to 'Shop Now' to align with high-performing conversion paths.",
+        "reason": "Testing if a direct transactional CTA improves the conversion rate for households with four lines compared to the current 'Learn More' variant.",
+        "source_id": "ad_196"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_29 (Learn More)",
+          "B: ad_196 (Shop Now)"
+        ],
+        "varied": [
+          "CTA"
+        ],
+        "held_fixed": [
+          "Video content",
+          "Targeting"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 38,
+        "fits_budget": true,
+        "decision_rule": "Compare conversion rates for households with four lines to determine if transactional CTA increases outcomes."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_546",
+        "detail": "Performance data confirms ad_29 outperforms ad_28 in cost_per_outcome."
+      },
+      {
+        "source_id": "scope_1008",
+        "detail": "Max spend limit of 72 USD applied."
+      },
+      {
+        "source_id": "scope_1009",
+        "detail": "Max spend limit of 35 USD applied."
+      }
+    ],
+    "rationale": "Ad variant ad_29 is the top performer in both Dallas-Fort Worth and Houston, maintaining a lower cost per outcome while staying within the transfer failure limit. We have allocated the maximum allowable budget to ad_29 in both scopes. The remaining budget is reserved for testing CTA variations to further optimize the conversion funnel."
+  }
+}

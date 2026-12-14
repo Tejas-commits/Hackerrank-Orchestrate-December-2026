@@ -1,0 +1,174 @@
+{
+  "case_id": "case_353",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-22",
+  "timestamp": "2026-12-12T19:21:11.295294+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 15789,
+  "output_tokens": 1065,
+  "total_tokens": 16854,
+  "latency_ms": 2901.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 15789,
+      "output_tokens": 1065,
+      "latency_ms": 2901.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_290",
+      "ad-limit_291",
+      "ad_107",
+      "ad_108",
+      "ad_109",
+      "ad_110",
+      "ad_111",
+      "ad_112",
+      "ad_177",
+      "ad_178",
+      "ad_191",
+      "ad_204",
+      "ad_205",
+      "case_353",
+      "delivery_1645",
+      "delivery_1646",
+      "delivery_1647",
+      "outcome-report_3460",
+      "outcome-report_3462",
+      "outcome-report_3464",
+      "scope_867",
+      "scope_868",
+      "secondary-report_1714",
+      "secondary-report_1715",
+      "secondary-report_1716"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_867"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_868"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 35,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_867"
+        },
+        "spend_usd": 305.07,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_867"
+        },
+        "spend_usd": 305.07,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_868"
+        },
+        "spend_usd": 324.12,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_353",
+        "detail": "Campaign request to allocate available room in approved markets where delivery-level results support it."
+      },
+      {
+        "source_id": "ad-limit_290",
+        "detail": "Placement approval for ad_107 in scope_867 with max spend USD 70.0."
+      },
+      {
+        "source_id": "ad-limit_291",
+        "detail": "Placement approval for ad_108 in scope_867 with max spend USD 70.0."
+      },
+      {
+        "source_id": "scope_867",
+        "detail": "US Eastern scope eligible for campaign allocation."
+      },
+      {
+        "source_id": "scope_868",
+        "detail": "US Pacific scope eligible for campaign allocation."
+      }
+    ],
+    "rationale": "We fund ad_107 in scope_867 up to its maximum allocatable limit of USD 70, as it delivers the lowest cost per qualifying test checkout ($6.36). We also fund ad_108 in scope_868 up to its maximum allocatable limit of USD 35. The remaining USD 35 is kept unallocated."
+  }
+}

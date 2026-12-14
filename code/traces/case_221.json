@@ -1,0 +1,167 @@
+{
+  "case_id": "case_221",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "timestamp": "2026-12-12T19:14:10.812921+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10086,
+  "output_tokens": 1144,
+  "total_tokens": 11230,
+  "latency_ms": 3164.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10086,
+      "output_tokens": 1144,
+      "latency_ms": 3164.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_518",
+      "ad-limit_519",
+      "ad_139",
+      "ad_140",
+      "ad_141",
+      "ad_142",
+      "ad_187",
+      "ad_202",
+      "ad_203",
+      "case_221",
+      "delivery_2395",
+      "delivery_2396",
+      "outcome-report_5026",
+      "outcome-report_5028",
+      "scope_1396",
+      "scope_1397",
+      "secondary-report_2406",
+      "secondary-report_2407"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1396"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1397"
+        },
+        "allocation_usd": 55
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1396"
+        },
+        "spend_usd": 717,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1397"
+        },
+        "spend_usd": 717,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_140",
+        "element": "on_screen_text",
+        "reference": "00:00–00:01",
+        "proposed_change": "Add an explicit result verification cue in the opening text overlay to test whether it improves completed practice runs.",
+        "reason": "Addresses the draft creative question regarding whether a result verification cue improves completed practice runs for second variant testing.",
+        "source_id": "case_221"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_140 standard single change video",
+          "B: ad_140 variant with result verification cue"
+        ],
+        "varied": [
+          "result verification cue in opening frame and callout"
+        ],
+        "held_fixed": [
+          "target audience",
+          "platform",
+          "channel",
+          "spend allocation"
+        ],
+        "estimated_cost_usd": 55,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Evaluate if variant B achieves a lower cost per first verified workflow without exceeding the 12 percent verification failure limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_221",
+        "detail": "Client has $130 remaining, shared cap covers ad_139 and ad_140, testing draft creative question about verification cues."
+      },
+      {
+        "source_id": "ad-limit_518",
+        "detail": "Signed spend clearance for scope_1396 and ad_139 up to $75."
+      },
+      {
+        "source_id": "ad-limit_519",
+        "detail": "Signed spend clearance for scope_1397 and ad_140 up to $55."
+      }
+    ],
+    "rationale": "The remaining $130 budget is fully allocated to baseline placements ad_139 ($75) and ad_140 ($55) based on active ad limits and baseline allocations, leaving $0 unallocated. A proposed comparison is drafted to test the second variant (ad_140 with a result verification cue) once additional budget or clearance is available, adhering to the decision deadline of 2026-11-14."
+  }
+}

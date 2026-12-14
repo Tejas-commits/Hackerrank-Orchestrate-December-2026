@@ -1,0 +1,151 @@
+{
+  "case_id": "case_243",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "timestamp": "2026-12-12T19:15:13.276696+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5820,
+  "output_tokens": 930,
+  "total_tokens": 6750,
+  "latency_ms": 2524.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5820,
+      "output_tokens": 930,
+      "latency_ms": 2524.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_123",
+      "ad_124",
+      "ad_125",
+      "ad_126",
+      "ad_182",
+      "case_243",
+      "delivery_994",
+      "delivery_995",
+      "delivery_996",
+      "outcome-report_2043",
+      "outcome-report_2045",
+      "outcome-report_2047",
+      "scope_447",
+      "scope_448",
+      "secondary-report_1063",
+      "secondary-report_1064",
+      "secondary-report_1065"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_447"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_447"
+        },
+        "spend_usd": 969.72,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "net_value",
+          "value": 7094.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_447"
+        },
+        "spend_usd": 969.72,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "net_value",
+          "value": 4574.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_448"
+        },
+        "spend_usd": 1212.12,
+        "qualifying_outcomes": 264,
+        "primary": {
+          "name": "net_value",
+          "value": 9875.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_243",
+        "detail": "Campaign optimization case context for allocating the next $155 budget under return rate limits."
+      },
+      {
+        "source_id": "scope_447",
+        "detail": "Eligible target scope in New York meeting all return rate constraints."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Ad variant demonstrating higher net contribution value ($7,094.28) in scope_447 while meeting the <=8% return rate threshold."
+      }
+    ],
+    "rationale": "Ad variant ad_123 in New York (scope_447) outperformed ad_124 by generating $7,094.28 in confirmed net value while successfully respecting the 8% coastal collection return rate ceiling. The entire $155 budget is therefore allocated to ad_123."
+  }
+}

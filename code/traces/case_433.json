@@ -1,0 +1,206 @@
+{
+  "case_id": "case_433",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "timestamp": "2026-12-12T19:27:04.934016+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 7234,
+  "output_tokens": 1325,
+  "total_tokens": 8559,
+  "latency_ms": 3579.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7234,
+      "output_tokens": 1325,
+      "latency_ms": 3579.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 4,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_698",
+      "ad_149",
+      "ad_150",
+      "ad_210",
+      "ad_211",
+      "ad_24",
+      "ad_25",
+      "ad_26",
+      "ad_27",
+      "case_433",
+      "delivery_715",
+      "delivery_716",
+      "delivery_717",
+      "delivery_718",
+      "outcome-report_1486",
+      "outcome-report_1488",
+      "outcome-report_1490",
+      "scope_253",
+      "scope_254",
+      "scope_255",
+      "scope_256",
+      "secondary-report_813",
+      "secondary-report_814",
+      "secondary-report_815"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_253"
+        },
+        "allocation_usd": 110
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_253"
+        },
+        "spend_usd": 90,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_254"
+        },
+        "spend_usd": 90,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_27",
+        "scope": {
+          "scope_id": "scope_255"
+        },
+        "spend_usd": 214,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_256"
+        },
+        "spend_usd": 75,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 3.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "element": "ad_copy",
+        "reference": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+        "proposed_change": "Shift focus to 'Platform engineering leads: Stop building the same API twice. Download Postman's guide to improve ownership and governance.'",
+        "reason": "Directly address the target persona (platform engineering leads) to improve relevance and CTR.",
+        "source_id": "ad_24"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard copy (ad_24)",
+          "B: Persona-focused copy (proposed)"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta"
+        ],
+        "estimated_cost_usd": 22,
+        "available_for_test_usd": 30,
+        "fits_budget": true,
+        "decision_rule": "Select the arm with the lower cost per unique confirmed guide download by Feb 25."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_698",
+        "detail": "Defines the accelerated test slot parameters for scope_253."
+      },
+      {
+        "source_id": "scope_253",
+        "detail": "Eligible US scope for platform engineering leads."
+      }
+    ],
+    "rationale": "Allocated the full $110 to scope_253 to maximize performance within the eligible US slot. Proposed an A/B test using the accelerated inventory ($22 cost) to refine ad copy for platform engineering leads, which fits within the $30 unallocated budget and meets the February 25 deadline."
+  }
+}

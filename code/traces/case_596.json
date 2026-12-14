@@ -1,0 +1,198 @@
+{
+  "case_id": "case_596",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-27",
+  "timestamp": "2026-12-12T19:39:24.515268+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 11370,
+  "output_tokens": 1215,
+  "total_tokens": 12585,
+  "latency_ms": 4438.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 11370,
+      "output_tokens": 1215,
+      "latency_ms": 4438.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_596",
+      "ad_156",
+      "ad_194",
+      "ad_195",
+      "ad_41",
+      "ad_42",
+      "ad_43",
+      "ad_44",
+      "ad_45",
+      "case_596",
+      "delivery_577",
+      "delivery_578",
+      "delivery_579",
+      "delivery_580",
+      "outcome-report_1210",
+      "outcome-report_1212",
+      "outcome-report_1214",
+      "outcome-report_1216",
+      "scope_162",
+      "scope_163",
+      "scope_164",
+      "secondary-report_668",
+      "secondary-report_669",
+      "secondary-report_670",
+      "secondary-report_671"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "spend_usd": 349.44,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_162"
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_163"
+        },
+        "spend_usd": 495.12,
+        "qualifying_outcomes": 208,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_164"
+        },
+        "spend_usd": 233.04,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 1.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 9.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_596",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption copy"
+        ],
+        "held_fixed": [
+          "media",
+          "offer",
+          "CTA",
+          "market",
+          "channel"
+        ],
+        "finding": "The variant with the added caption (ad_156) significantly outperformed the incumbent (ad_41) in cost efficiency while maintaining a return rate well within the 10% limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_596",
+        "detail": "A/B test confirms ad_156 caption addition improves cost per outcome compared to ad_41."
+      },
+      {
+        "source_id": "scope_162",
+        "detail": "Targeted California scope for Fold8 switchers."
+      }
+    ],
+    "rationale": "Based on the A/B test results, ad_156 demonstrates superior cost efficiency for the California switcher cohort while remaining compliant with the return rate limit. We are reallocating the full budget to ad_156 to maximize retained orders within the eligible scope."
+  }
+}

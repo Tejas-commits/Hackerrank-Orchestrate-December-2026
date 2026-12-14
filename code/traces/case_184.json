@@ -1,0 +1,195 @@
+{
+  "case_id": "case_184",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-25",
+  "timestamp": "2026-12-12T19:12:19.747238+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6552,
+  "output_tokens": 1477,
+  "total_tokens": 8029,
+  "latency_ms": 3937.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6552,
+      "output_tokens": 1477,
+      "latency_ms": 3937.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_184",
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80",
+      "case_184",
+      "delivery_628",
+      "delivery_629",
+      "delivery_630",
+      "outcome-report_1312",
+      "outcome-report_1314",
+      "outcome-report_1316",
+      "scope_196",
+      "scope_197",
+      "secondary-report_721",
+      "secondary-report_722",
+      "secondary-report_723"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_169",
+        "scope": {
+          "scope_id": "scope_196"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_169",
+        "scope": {
+          "scope_id": "scope_196"
+        },
+        "spend_usd": 734.34,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_196"
+        },
+        "spend_usd": 734.34,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_197"
+        },
+        "spend_usd": 624.24,
+        "qualifying_outcomes": 186,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_169",
+        "element": "ad copy opening and CTA button",
+        "reference": "Caption opening line and CTA button",
+        "proposed_change": "Prepend the opening line 'Ask a participating dealer to book a Kangoo E-Tech electric test drive.' and change the CTA button from 'Learn More' to 'See Details'.",
+        "reason": "A/B test ab-test_184 demonstrated that adding this specific opening line and updating the CTA to 'See Details' more than halved the cost per attended eligible test drive from USD 10.20 to USD 4.71 while keeping the dealer no-show rate within the required limit.",
+        "source_id": "ab-test_184"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_184",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added opening caption line ('Ask a participating dealer to book a Kangoo E-Tech electric test drive.')",
+          "Changed CTA button from 'Learn More' to 'See Details'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "Total arm spend"
+        ],
+        "finding": "Adding the dealer booking instruction opening line and updating the CTA to 'See Details' (Arm B / ad_169) significantly improved test drive conversion, lowering cost per outcome from USD 10.20 to USD 4.71 while maintaining the dealer no-show rate below 18%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_184",
+        "detail": "Campaign case context and question regarding the creative edit improvement for Kangoo E-Tech test drives."
+      },
+      {
+        "source_id": "ab-test_184",
+        "detail": "A/B test comparing control ad_75 and treatment ad_169 in Greater London showing superior performance for the creative edit."
+      },
+      {
+        "source_id": "scope_196",
+        "detail": "Eligible scope for Greater London on Instagram feed."
+      },
+      {
+        "source_id": "scope_197",
+        "detail": "Ineligible scope for West Midlands."
+      },
+      {
+        "source_id": "ad_169",
+        "detail": "Winning ad variant featuring the optimized caption opening and See Details CTA."
+      }
+    ],
+    "rationale": "Allocate the entire USD 155 budget to the proven winning creative variant ad_169 in the eligible Greater London scope (scope_196), as established by A/B test ab-test_184. The account team can claim a successful cost-per-outcome improvement driven by the creative edit (adding the direct dealer booking callout and updating the CTA to 'See Details'), which reduced cost per attended test drive to USD 4.71 while keeping no-shows below the 18% limit. This format can be repeated across similar small fleet regional campaigns."
+  }
+}

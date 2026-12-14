@@ -1,0 +1,180 @@
+{
+  "case_id": "case_550",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "timestamp": "2026-12-12T19:35:25.257803+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6238,
+  "output_tokens": 1198,
+  "total_tokens": 7436,
+  "latency_ms": 3403.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6238,
+      "output_tokens": 1198,
+      "latency_ms": 3403.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_550",
+      "ad_06",
+      "ad_07",
+      "ad_08",
+      "ad_09",
+      "ad_10",
+      "ad_11",
+      "ad_145",
+      "case_550",
+      "delivery_529",
+      "delivery_530",
+      "delivery_531",
+      "outcome-report_1114",
+      "outcome-report_1116",
+      "outcome-report_1118",
+      "scope_131",
+      "scope_132",
+      "secondary-report_618",
+      "secondary-report_619",
+      "secondary-report_620"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 91,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 154,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_132"
+        },
+        "spend_usd": 735,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 189,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_145",
+        "element": "ad copy",
+        "reference": "Check holiday pickup availability for this Apple Watch before you order.",
+        "proposed_change": "Maintain the current opening line as it has proven effective in driving higher conversion rates compared to the control.",
+        "reason": "The A/B test (ab-test_550) demonstrated that ad_145 significantly outperformed ad_09 in net fulfilled units (154 vs 91) while maintaining a lower late fulfillment rate.",
+        "source_id": "ab-test_550"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_550",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "media asset",
+          "offer",
+          "CTA"
+        ],
+        "finding": "The treatment (ad_145) with the 'Check holiday pickup availability' opening line outperformed the control (ad_09) with 154 vs 91 outcomes and a lower cost per outcome."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_550",
+        "detail": "A/B test comparing ad_09 and ad_145 in Twin Cities showed superior performance for ad_145."
+      },
+      {
+        "source_id": "scope_131",
+        "detail": "Scope for Twin Cities mobile iOS audience."
+      }
+    ],
+    "rationale": "The A/B test results confirm that ad_145 is the superior creative for the Twin Cities market, yielding 154 outcomes compared to 91 for the control. Given the performance and adherence to the secondary fulfillment metric, we are allocating the full budget to ad_145. No further testing is proposed as the current treatment is highly effective."
+  }
+}

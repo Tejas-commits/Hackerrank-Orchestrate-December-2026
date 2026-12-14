@@ -1,0 +1,184 @@
+{
+  "case_id": "case_383",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "timestamp": "2026-12-12T19:22:22.764849+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 16685,
+  "output_tokens": 2060,
+  "total_tokens": 18745,
+  "latency_ms": 5609.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7811,
+      "output_tokens": 940,
+      "latency_ms": 2770.7,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8874,
+      "output_tokens": 1120,
+      "latency_ms": 2838.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_558",
+      "ad-limit_559",
+      "ad_171",
+      "ad_172",
+      "ad_189",
+      "ad_190",
+      "ad_216",
+      "ad_217",
+      "ad_85",
+      "ad_86",
+      "ad_87",
+      "ad_88",
+      "ad_89",
+      "ad_90",
+      "ad_91",
+      "case_383",
+      "delivery_2422",
+      "delivery_2423",
+      "outcome-report_5080",
+      "outcome-report_5082",
+      "scope_1417",
+      "scope_1418",
+      "secondary-report_2433",
+      "secondary-report_2434"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1417"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1418"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1417"
+        },
+        "spend_usd": 456.88,
+        "qualifying_outcomes": 216,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1418"
+        },
+        "spend_usd": 456.88,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "proposed_change": "New to Flipkart? Check the first-order offer in the app. Enter your PIN code to confirm delivery eligibility before you shop.",
+        "reason": "Explicitly stating PIN-code eligibility requirements in the copy may reduce mismatched clicks by setting clearer expectations before the user clicks.",
+        "source_id": "case_383"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current copy (ad_85)",
+          "B: PIN-code eligibility focused copy"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta",
+          "audience",
+          "platform"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Compare click-to-conversion rate and bounce rate on the landing page to determine if clearer PIN-code messaging improves lead quality."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_558",
+        "detail": "Current spend limit for ad_85 in scope_1417 is $70."
+      },
+      {
+        "source_id": "ad-limit_559",
+        "detail": "Current spend limit for ad_86 in scope_1418 is $50."
+      },
+      {
+        "source_id": "case_383",
+        "detail": "Client requested testing PIN-code eligibility messaging to reduce mismatched clicks."
+      }
+    ],
+    "rationale": "The current budget of $120 is fully allocated to existing high-performing ads (ad_85 and ad_86) based on their respective spend limits. No unallocated budget remains, so the proposed copy experiment is currently budgeted at zero incremental spend. We recommend prioritizing the PIN-code eligibility copy update in the next budget cycle to address the client's concern regarding mismatched clicks."
+  }
+}

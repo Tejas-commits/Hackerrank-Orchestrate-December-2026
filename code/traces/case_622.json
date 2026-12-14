@@ -1,0 +1,140 @@
+{
+  "case_id": "case_622",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-15",
+  "timestamp": "2026-12-12T19:43:05.998195+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 10504,
+  "output_tokens": 1493,
+  "total_tokens": 11997,
+  "latency_ms": 6612.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4866,
+      "output_tokens": 740,
+      "latency_ms": 2618.9,
+      "validation_errors": [
+        "allocations_json[1] (ad_98, scope_1071) allocation_usd must be > 0, got 0."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5638,
+      "output_tokens": 753,
+      "latency_ms": 3993.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_476",
+      "ad-limit_478",
+      "ad_100",
+      "ad_174",
+      "ad_97",
+      "ad_98",
+      "ad_99",
+      "case_622",
+      "delivery_1945",
+      "delivery_1946",
+      "outcome-report_4089",
+      "outcome-report_4091",
+      "scope_1070",
+      "scope_1071",
+      "secondary-report_2014",
+      "secondary-report_2015"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1070"
+        },
+        "allocation_usd": 65
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1071"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1070"
+        },
+        "spend_usd": 1642.35,
+        "qualifying_outcomes": 315,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1071"
+        },
+        "spend_usd": 1642.35,
+        "qualifying_outcomes": 225,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_476",
+        "detail": "Confirmed max spend for ad_97 in scope_1070."
+      },
+      {
+        "source_id": "ad-limit_478",
+        "detail": "Confirmed max spend for ad_98 in scope_1071."
+      }
+    ],
+    "rationale": "The budget of USD 130 is allocated to maximize reach across both eligible scopes while respecting the local operational limits of USD 130 for scope_1070 and USD 65 for scope_1071. By allocating USD 65 to each, we maintain performance within the secondary metric limits while ensuring both active ad variants contribute to the first-order fulfillment objective."
+  }
+}

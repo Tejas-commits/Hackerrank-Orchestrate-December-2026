@@ -1,0 +1,226 @@
+{
+  "case_id": "case_547",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "timestamp": "2026-12-12T19:35:21.733803+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 7232,
+  "output_tokens": 1479,
+  "total_tokens": 8711,
+  "latency_ms": 3743.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7232,
+      "output_tokens": 1479,
+      "latency_ms": 3743.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 6,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_123",
+      "ad_124",
+      "ad_125",
+      "ad_126",
+      "ad_182",
+      "case_547",
+      "delivery_1852",
+      "delivery_1853",
+      "delivery_1854",
+      "delivery_1855",
+      "delivery_1856",
+      "delivery_1857",
+      "outcome-report_3893",
+      "outcome-report_3895",
+      "outcome-report_3897",
+      "outcome-report_3899",
+      "outcome-report_3901",
+      "outcome-report_3903",
+      "scope_1010",
+      "scope_1011",
+      "scope_1012",
+      "secondary-report_1921",
+      "secondary-report_1922",
+      "secondary-report_1923",
+      "secondary-report_1924",
+      "secondary-report_1925",
+      "secondary-report_1926"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1011"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1010"
+        },
+        "spend_usd": 673.28,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 6718.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1010"
+        },
+        "spend_usd": 673.28,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 4030.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1011"
+        },
+        "spend_usd": 673.28,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "net_value",
+          "value": 3694.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1011"
+        },
+        "spend_usd": 673.28,
+        "qualifying_outcomes": 208,
+        "primary": {
+          "name": "net_value",
+          "value": 8062.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1012"
+        },
+        "spend_usd": 1795.52,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "net_value",
+          "value": 6604.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1012"
+        },
+        "spend_usd": 1271.76,
+        "qualifying_outcomes": 272,
+        "primary": {
+          "name": "net_value",
+          "value": 10152.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_547",
+        "detail": "Campaign objective is net contribution from retained Coastal Collection orders."
+      },
+      {
+        "source_id": "scope_1011",
+        "detail": "Only eligible scope with remaining budget capacity for the campaign."
+      }
+    ],
+    "rationale": "Ad variant ad_124 significantly outperforms ad_123 in net value within scope_1011, delivering 208 qualifying outcomes compared to 104. Given the budget constraints and eligibility, the full allocation is directed to ad_124 in scope_1011 to maximize net contribution while maintaining a return rate well within the 8% limit."
+  }
+}

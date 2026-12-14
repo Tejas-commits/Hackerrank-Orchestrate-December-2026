@@ -1,0 +1,189 @@
+{
+  "case_id": "case_533",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "timestamp": "2026-12-12T19:35:07.927990+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 10909,
+  "output_tokens": 1245,
+  "total_tokens": 12154,
+  "latency_ms": 3290.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10909,
+      "output_tokens": 1245,
+      "latency_ms": 3290.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_606",
+      "ad-limit_607",
+      "ad_156",
+      "ad_194",
+      "ad_195",
+      "ad_41",
+      "ad_42",
+      "ad_43",
+      "ad_44",
+      "ad_45",
+      "case_533",
+      "delivery_2451",
+      "delivery_2452",
+      "delivery_2453",
+      "outcome-report_5138",
+      "outcome-report_5140",
+      "outcome-report_5142",
+      "scope_1442",
+      "scope_1443",
+      "secondary-report_2462",
+      "secondary-report_2463",
+      "secondary-report_2464"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1442"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1443"
+        },
+        "allocation_usd": 90
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1442"
+        },
+        "spend_usd": 1121.01,
+        "qualifying_outcomes": 242,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_45",
+        "scope": {
+          "scope_id": "scope_1442"
+        },
+        "spend_usd": 1121.01,
+        "qualifying_outcomes": 330,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1443"
+        },
+        "spend_usd": 1121.01,
+        "qualifying_outcomes": 165,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "video opening",
+        "reference": "00:00–00:03",
+        "proposed_change": "Move the product workflow demonstration (Quick Share/RCS setup) to the first 3 seconds of the video.",
+        "reason": "Testing if showing the exact workflow earlier increases qualified orders by reducing friction perception.",
+        "source_id": "case_533"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad structure (Therapist/Quick Share intro)",
+          "B: Workflow-first intro (Product demo at 00:00)"
+        ],
+        "varied": [
+          "video opening sequence"
+        ],
+        "held_fixed": [
+          "CTA",
+          "copy",
+          "target audience"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 10,
+        "fits_budget": false,
+        "decision_rule": "If test shows significant lift in qualified orders, roll out to full budget in next cycle."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_606",
+        "detail": "Limits spend on ad_41 in scope_1442 to $60."
+      },
+      {
+        "source_id": "ad-limit_607",
+        "detail": "Limits spend on ad_42 in scope_1443 to $90."
+      }
+    ],
+    "rationale": "Allocations are maintained at current limits for ad_41 and ad_42 to ensure compliance with active spend caps. The proposed creative test is currently unfunded due to the $10 unallocated budget constraint, so it should not affect today's spend until additional budget is cleared. The test aims to validate if front-loading the product workflow improves conversion quality."
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "case_id": "case_236",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "timestamp": "2026-12-12T19:15:07.910087+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 11041,
+  "output_tokens": 1073,
+  "total_tokens": 12114,
+  "latency_ms": 2899.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 11041,
+      "output_tokens": 1073,
+      "latency_ms": 2899.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 4,
+    "valid_source_ids": [
+      "ad-limit_626",
+      "ad-limit_629",
+      "ad_12",
+      "ad_13",
+      "ad_14",
+      "ad_146",
+      "ad_15",
+      "ad_16",
+      "ad_17",
+      "ad_192",
+      "ad_193",
+      "case_236",
+      "delivery_2097",
+      "delivery_2098",
+      "delivery_2099",
+      "outcome-report_4406",
+      "outcome-report_4408",
+      "outcome-report_4410",
+      "scope_1179",
+      "scope_1180",
+      "secondary-report_2146",
+      "secondary-report_2147",
+      "secondary-report_2148",
+      "video-segment_449",
+      "video-segment_450",
+      "video-segment_451",
+      "video-segment_475"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_1180"
+        },
+        "spend_usd": 753.52,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "video opening",
+        "reference": "00:00–00:03",
+        "proposed_change": "Introduce a stronger hook highlighting the mobile order-ahead convenience immediately in the first three seconds.",
+        "reason": "Video segment report shows a drop in playbacks and lower engagement in the initial opening compared to the pickup time UI segment.",
+        "source_id": "video-segment_449"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_236",
+        "detail": "Seattle has one pickup slot left, requiring ad_12 under the baseline allocation and placement limits."
+      },
+      {
+        "source_id": "scope_1179",
+        "detail": "Seattle mobile target scope with max spend of 130 USD."
+      },
+      {
+        "source_id": "ad-limit_629",
+        "detail": "Seattle mobile video clearance permitting ad_12 with unchanged caption and destination."
+      },
+      {
+        "source_id": "video-segment_449",
+        "detail": "Playback drop and engagement metrics for the video opening."
+      }
+    ],
+    "rationale": "Seattle has one remaining pickup slot under scope_1179 and ad-limit_629. Therefore, ad_12 receives the full baseline and campaign budget of USD 130. Creative recommendations leverage video segment drop-off data for future test iterations."
+  }
+}

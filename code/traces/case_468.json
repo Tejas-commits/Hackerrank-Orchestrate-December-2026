@@ -1,0 +1,123 @@
+{
+  "case_id": "case_468",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "timestamp": "2026-12-12T19:29:23.838337+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 5762,
+  "output_tokens": 693,
+  "total_tokens": 6455,
+  "latency_ms": 2340.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5762,
+      "output_tokens": 693,
+      "latency_ms": 2340.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_365",
+      "ad-limit_367",
+      "ad_123",
+      "ad_124",
+      "ad_125",
+      "ad_126",
+      "ad_182",
+      "case_468",
+      "delivery_1764",
+      "delivery_1765",
+      "outcome-report_3707",
+      "outcome-report_3709",
+      "scope_947",
+      "scope_948",
+      "secondary-report_1833",
+      "secondary-report_1834"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_947"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_947"
+        },
+        "spend_usd": 804.1,
+        "qualifying_outcomes": 253,
+        "primary": {
+          "name": "net_value",
+          "value": 9821.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_948"
+        },
+        "spend_usd": 804.1,
+        "qualifying_outcomes": 187,
+        "primary": {
+          "name": "net_value",
+          "value": 7049.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_365",
+        "detail": "Limits spend for scope_947 to 155 USD."
+      },
+      {
+        "source_id": "ad-limit_367",
+        "detail": "Limits spend for scope_948 to 77 USD."
+      }
+    ],
+    "rationale": "The campaign is constrained by local stock availability and strict spend limits per scope. We have allocated the full 155 USD to scope_947 (ad_123) as it is the only eligible scope with remaining capacity within the current budget, while scope_948 is currently capped at 77 USD and no additional budget is available to scale further before the next cutoff."
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "case_id": "case_233",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "timestamp": "2026-12-12T19:15:05.006566+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8146,
+  "output_tokens": 1458,
+  "total_tokens": 9604,
+  "latency_ms": 3669.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8146,
+      "output_tokens": 1458,
+      "latency_ms": 3669.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_31",
+      "ad_151",
+      "ad_152",
+      "ad_196",
+      "ad_197",
+      "ad_28",
+      "ad_29",
+      "ad_30",
+      "ad_31",
+      "case_233",
+      "delivery_771",
+      "delivery_772",
+      "delivery_773",
+      "outcome-report_1541",
+      "outcome-report_1543",
+      "outcome-report_1545",
+      "scope_301",
+      "scope_302",
+      "secondary-report_840",
+      "secondary-report_841",
+      "secondary-report_842"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_301"
+        },
+        "allocation_usd": 96
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_302"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 44,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_301"
+        },
+        "spend_usd": 93,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_301"
+        },
+        "spend_usd": 93,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_302"
+        },
+        "spend_usd": 93,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "element": "ad_copy",
+        "reference": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+        "proposed_change": "Rewrite the copy to explicitly address households with fewer than four eligible phones, clarifying how to qualify earlier or combine partial lines.",
+        "reason": "Addresses household interest in qualifying with fewer than four phones while maintaining compliance on transfer failure rate thresholds.",
+        "source_id": "ad_29"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard 4-line requirement ad copy (ad_28)",
+          "B: Revised smaller household/early qualification ad copy"
+        ],
+        "varied": [
+          "ad_copy messaging"
+        ],
+        "held_fixed": [
+          "scope_301 delivery platform",
+          "budget allocation"
+        ],
+        "estimated_cost_usd": 64,
+        "available_for_test_usd": 44,
+        "fits_budget": false,
+        "decision_rule": "Switch rollout weighting if lower household requirement messaging yields qualifying outcomes below $3.58 cost per outcome without exceeding the 10% transfer failure rate limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_233",
+        "detail": "Request context for testing smaller household eligibility and rolling out approved caps."
+      },
+      {
+        "source_id": "scope_301",
+        "detail": "Dallas-Fort Worth rollout scope capped at $114."
+      },
+      {
+        "source_id": "scope_302",
+        "detail": "Houston rollout scope capped at $75."
+      },
+      {
+        "source_id": "ad-limit_31",
+        "detail": "Signed placement clearance limiting ad_28 in scope_301 to $96."
+      },
+      {
+        "source_id": "delivery_771",
+        "detail": "Funnel delivery tracking for ad_28 in scope_301."
+      },
+      {
+        "source_id": "delivery_772",
+        "detail": "Funnel delivery tracking for ad_29 in scope_302."
+      },
+      {
+        "source_id": "delivery_773",
+        "detail": "Funnel delivery tracking for ad_29 in scope_301."
+      }
+    ],
+    "rationale": "Funded approved rollout placements in Dallas–Fort Worth (ad_28 at $96) and Houston (ad_29 at $75) to their applicable caps while maintaining $44 in unallocated budget. Proposed a test in Dallas–Fort Worth for fewer than four eligible phones, though the $44 balance falls short of the $64 required test cost for two arms at $32 each."
+  }
+}

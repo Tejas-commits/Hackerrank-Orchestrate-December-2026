@@ -1,0 +1,209 @@
+{
+  "case_id": "case_50",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "timestamp": "2026-12-12T19:05:09.609406+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6565,
+  "output_tokens": 1436,
+  "total_tokens": 8001,
+  "latency_ms": 3894.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6565,
+      "output_tokens": 1436,
+      "latency_ms": 3894.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_10",
+      "ad_01",
+      "ad_02",
+      "ad_03",
+      "ad_04",
+      "ad_05",
+      "ad_143",
+      "ad_144",
+      "ad_212",
+      "ad_213",
+      "case_50",
+      "delivery_750",
+      "delivery_751",
+      "delivery_752",
+      "outcome-report_1499",
+      "outcome-report_1501",
+      "outcome-report_1503",
+      "scope_287",
+      "scope_288",
+      "secondary-report_819",
+      "secondary-report_820",
+      "secondary-report_821"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "allocation_usd": 47
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_288"
+        },
+        "allocation_usd": 68
+      }
+    ],
+    "unallocated_budget_usd": 51,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_288"
+        },
+        "spend_usd": 91,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_143",
+        "element": "ad copy",
+        "reference": "Check your dresser model before requesting the free anchoring kit.",
+        "proposed_change": "Incorporate explicit dresser model eligibility checks in NYC copy (such as ad_143) to meet the secondary rejection rate threshold under 12%.",
+        "reason": "Ad_05 failed the secondary rejection limit (14.29%) in NYC, whereas ad_01 with model check messaging successfully met the limit at 8.33%.",
+        "source_id": "ad_143"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_01 (NYC with model check)",
+          "B: ad_05 (NYC general)"
+        ],
+        "varied": [
+          "dresser model eligibility pre-check copy"
+        ],
+        "held_fixed": [
+          "target audience",
+          "region",
+          "channel"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 51,
+        "fits_budget": true,
+        "decision_rule": "Test whether surfacing the eligibility check keeps the kit rejection rate below 12% while maintaining cost efficiency by January 31."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_50",
+        "detail": "IKEA campaign request for New York City and Chicago test with eligible dresser model check."
+      },
+      {
+        "source_id": "ad-limit_10",
+        "detail": "Signed placement clearance for scope_287 and test parameters."
+      },
+      {
+        "source_id": "scope_287",
+        "detail": "New York City scope with spending limits."
+      },
+      {
+        "source_id": "scope_288",
+        "detail": "Chicago scope with spending limits."
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Ad variant featuring eligible model check copy meeting secondary limits in NYC."
+      },
+      {
+        "source_id": "ad_05",
+        "detail": "General ad variant exceeding secondary rejection limit in NYC."
+      },
+      {
+        "source_id": "ad_143",
+        "detail": "Ad variant with explicit model check wording."
+      }
+    ],
+    "rationale": "Allocations adhere strictly to baseline limits ($47 for NYC scope_287 under ad-limit_10 and $68 for Chicago scope_288), leaving $51 unallocated. The proposed A/B test evaluates model-check framing to control the kit eligibility rejection rate below 12% by January 31, fully fitting within the available unallocated budget."
+  }
+}

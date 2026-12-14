@@ -1,0 +1,210 @@
+{
+  "case_id": "case_161",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-26",
+  "timestamp": "2026-12-12T19:11:09.507505+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6460,
+  "output_tokens": 1628,
+  "total_tokens": 8088,
+  "latency_ms": 4241.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6460,
+      "output_tokens": 1628,
+      "latency_ms": 4241.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_161",
+      "ad_173",
+      "ad_218",
+      "ad_219",
+      "ad_92",
+      "ad_93",
+      "ad_94",
+      "ad_95",
+      "ad_96",
+      "case_161",
+      "delivery_647",
+      "delivery_648",
+      "delivery_649",
+      "delivery_650",
+      "outcome-report_1350",
+      "outcome-report_1352",
+      "outcome-report_1356",
+      "outcome-report_5217",
+      "scope_208",
+      "scope_209",
+      "scope_210",
+      "secondary-report_2500",
+      "secondary-report_741",
+      "secondary-report_742",
+      "secondary-report_744"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 113,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 10.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_209"
+        },
+        "spend_usd": 543,
+        "qualifying_outcomes": 145,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_173",
+        "element": "ad copy",
+        "reference": "Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+        "proposed_change": "Incorporate a specific size-chart confirmation link or prompt right before the primary CTA to address sizing doubts without triggering the 10.46% return rate violation seen in arm_02.",
+        "reason": "Arm_02 successfully lowered cost per outcome to $5.65 but breached the 10% secondary limit at 10.46% return rate. Refining the size messaging can retain conversion efficiency while reducing return risks.",
+        "source_id": "ab-test_161"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_161",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added 'Check available Air Monarch IV sizes before ordering.' to the caption."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm_02 achieved a lower cost per outcome ($5.65 vs $9.83) but failed the secondary return rate limit (10.46% > 10%). Therefore, incumbent ad_92 remains live while ad_173 cannot ship due to the return rate limit."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Incumbent ad_92 with standard copy",
+          "B: Modified ad_173 variant featuring a direct sizing guide link to lower returns"
+        ],
+        "varied": [
+          "Size check phrasing and interactive sizing guidance"
+        ],
+        "held_fixed": [
+          "Media asset, audience segment scope_208, and platform settings"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "If the follow-up test achieves a return rate <= 10% while maintaining a cost per outcome below the incumbent, roll out the new variant."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_161",
+        "detail": "Campaign case context and decision parameters for California."
+      },
+      {
+        "source_id": "ab-test_161",
+        "detail": "Completed A/B test comparing incumbent ad_92 and size-message variant ad_173."
+      },
+      {
+        "source_id": "scope_208",
+        "detail": "Eligible California mobile iOS scope for campaign execution."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Incumbent ad variant meeting the return rate threshold."
+      },
+      {
+        "source_id": "ad_173",
+        "detail": "Tested variant that improved cost per outcome but failed the secondary return rate limit."
+      }
+    ],
+    "rationale": "Based on ab-test_161, the proposed size message variant (ad_173) successfully drove a lower cost per outcome ($5.65) but breached the secondary return rate limit of 10% (at 10.46%). Consequently, the incumbent ad_92 remains fully allocated at $125 to comply with guardrails, while one kept eligible Air Monarch IV order is counted after the return window. A follow-up creative tweak is proposed to mitigate return risk while preserving acquisition gains."
+  }
+}

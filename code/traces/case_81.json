@@ -1,0 +1,129 @@
+{
+  "case_id": "case_81",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "timestamp": "2026-12-12T19:07:04.016363+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5423,
+  "output_tokens": 800,
+  "total_tokens": 6223,
+  "latency_ms": 2288.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5423,
+      "output_tokens": 800,
+      "latency_ms": 2288.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_75",
+      "ad_123",
+      "ad_124",
+      "ad_125",
+      "ad_126",
+      "ad_182",
+      "case_81",
+      "delivery_853",
+      "delivery_854",
+      "outcome-report_1718",
+      "outcome-report_1720",
+      "scope_355",
+      "secondary-report_922",
+      "secondary-report_923"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_355"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_355"
+        },
+        "spend_usd": 96.14,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "net_value",
+          "value": 785.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_355"
+        },
+        "spend_usd": 96.14,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "net_value",
+          "value": 407.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_81",
+        "detail": "Requests committing the remaining $155 budget to retained Coastal Collection orders with at least 10 confirmed outcomes."
+      },
+      {
+        "source_id": "scope_355",
+        "detail": "Target scope for New York Instagram feed with eligible spending up to $155."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Confirmed proven ad variant with 21 qualifying outcomes and positive net value."
+      },
+      {
+        "source_id": "ad-limit_75",
+        "detail": "Ad spend ceiling for ad_124 restricting further allocation, making ad_123 the optimal choice for the remaining budget."
+      }
+    ],
+    "rationale": "Commit the full remaining $155 budget to ad_123 on scope_355, as it has already generated 21 confirmed qualifying outcomes (exceeding the required 10-outcome threshold for proven options) and meets all return rate limits. Ad_124 is restricted by an active ad spend limit, making ad_123 the optimal and compliant choice for maximizing net contribution before the deadline."
+  }
+}

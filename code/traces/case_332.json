@@ -1,0 +1,166 @@
+{
+  "case_id": "case_332",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "timestamp": "2026-12-12T19:20:08.765202+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5180,
+  "output_tokens": 1152,
+  "total_tokens": 6332,
+  "latency_ms": 2964.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5180,
+      "output_tokens": 1152,
+      "latency_ms": 2964.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_546",
+      "ad-limit_547",
+      "ad_157",
+      "ad_158",
+      "ad_46",
+      "ad_47",
+      "ad_48",
+      "ad_49",
+      "case_332",
+      "delivery_2416",
+      "delivery_2417",
+      "outcome-report_5068",
+      "outcome-report_5070",
+      "scope_1411",
+      "scope_1412",
+      "secondary-report_2427",
+      "secondary-report_2428"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1411"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1412"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1411"
+        },
+        "spend_usd": 464.12,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 3.03,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1412"
+        },
+        "spend_usd": 464.12,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "visual/copy",
+        "reference": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "proposed_change": "Explicitly highlight target audience roles (e.g., infrastructure architects and engineering leaders) in the sizing guide creative and copy.",
+        "reason": "Addresses the draft creative question regarding whether the sizing guide should show its audience more explicitly.",
+        "source_id": "case_332"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_47 (standard sizing guide creative)",
+          "B: ad_47 variant with explicit audience framing"
+        ],
+        "varied": [
+          "Audience explicitness in sizing guide creative and copy"
+        ],
+        "held_fixed": [
+          "Platform",
+          "Placement",
+          "Targeting geography",
+          "CTA"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Test the second variant once additional budget or testing allowance becomes available, evaluating cost per unique confirmed AI factory guide download and secondary failure rates."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_332",
+        "detail": "Client has $120 remaining budget allocated across ad_46 ($70) and ad_47 ($50) based on active ad limits."
+      },
+      {
+        "source_id": "ad-limit_546",
+        "detail": "Current spend clearance for ad_46 in scope_1411 is $70."
+      },
+      {
+        "source_id": "ad-limit_547",
+        "detail": "Current spend clearance for ad_47 in scope_1412 is $50."
+      }
+    ],
+    "rationale": "The remaining $120 budget is fully allocated to baseline placements ad_46 ($70 in scope_1411) and ad_47 ($50 in scope_1412) in accordance with active ad limits and baseline rules, leaving $0 unallocated. A proposed comparison to test the second variant with more explicit audience framing for the sizing guide is outlined, pending approval and budget availability."
+  }
+}

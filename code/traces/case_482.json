@@ -1,0 +1,181 @@
+{
+  "case_id": "case_482",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "timestamp": "2026-12-12T19:31:10.095298+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6236,
+  "output_tokens": 1221,
+  "total_tokens": 7457,
+  "latency_ms": 4629.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6236,
+      "output_tokens": 1221,
+      "latency_ms": 4629.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_113",
+      "ad_101",
+      "ad_102",
+      "ad_103",
+      "ad_104",
+      "ad_105",
+      "ad_106",
+      "ad_175",
+      "ad_176",
+      "case_482",
+      "delivery_1187",
+      "delivery_1188",
+      "delivery_1189",
+      "outcome-report_2482",
+      "outcome-report_2484",
+      "outcome-report_2486",
+      "scope_574",
+      "scope_575",
+      "secondary-report_1256",
+      "secondary-report_1257",
+      "secondary-report_1258"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "spend_usd": 540,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "spend_usd": 454.72,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_575"
+        },
+        "spend_usd": 227.36,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 28.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "visual framing",
+        "reference": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+        "proposed_change": "Shift from static Polaroid-style product labels to a lifestyle-focused shot showing the drink in a hand or near a cafe setting.",
+        "reason": "The current creative for ad_102 has zero settled outcomes in scope_574 despite high engagement, suggesting the product-heavy focus is not converting to fulfilled orders.",
+        "source_id": "ad_102"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_102 (Product-focused)",
+          "B: New ad_102 (Lifestyle-focused)"
+        ],
+        "varied": [
+          "visual framing"
+        ],
+        "held_fixed": [
+          "ad_copy",
+          "cta",
+          "audience"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 68,
+        "fits_budget": true,
+        "decision_rule": "If B achieves a lower cost per fulfilled order than A, replace A with B."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad_102",
+        "detail": "Ad 102 shows zero qualifying outcomes in scope_574."
+      },
+      {
+        "source_id": "ad-limit_113",
+        "detail": "Ad 101 is constrained by a 67 USD spend limit in scope_574."
+      }
+    ],
+    "rationale": "Ad 102 has failed to generate any fulfilled orders in scope_574, meeting the criteria for a follow-up creative test. We are maintaining the baseline allocation for the high-performing Ad 101 while proposing a lifestyle-focused creative test for Ad 102 to improve conversion. The test fits within the remaining unallocated budget."
+  }
+}

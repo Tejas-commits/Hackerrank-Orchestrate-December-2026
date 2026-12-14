@@ -1,0 +1,153 @@
+{
+  "case_id": "case_481",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-25",
+  "timestamp": "2026-12-12T19:31:08.160647+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 15399,
+  "output_tokens": 901,
+  "total_tokens": 16300,
+  "latency_ms": 2776.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 15399,
+      "output_tokens": 901,
+      "latency_ms": 2776.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_107",
+      "ad_108",
+      "ad_109",
+      "ad_110",
+      "ad_111",
+      "ad_112",
+      "ad_177",
+      "ad_178",
+      "ad_191",
+      "ad_204",
+      "ad_205",
+      "case_481",
+      "delivery_1184",
+      "delivery_1185",
+      "delivery_1186",
+      "outcome-report_2475",
+      "outcome-report_2477",
+      "outcome-report_2479",
+      "scope_572",
+      "scope_573",
+      "secondary-report_1253",
+      "secondary-report_1254",
+      "secondary-report_1255"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_572"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_572"
+        },
+        "spend_usd": 283.2,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_572"
+        },
+        "spend_usd": 283.2,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_573"
+        },
+        "spend_usd": 353.96,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 1,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_481",
+        "detail": "Campaign 23 objective is to drive first test-mode checkouts while maintaining a live-mode misrouting rate <= 2%."
+      },
+      {
+        "source_id": "scope_572",
+        "detail": "Eligible scope for US Eastern region targeting merchant teams."
+      }
+    ],
+    "rationale": "Ad 107 is the most efficient performer in scope_572 with a cost per outcome of $3.73, which is significantly lower than Ad 108's $5.06. Ad 107 remains within the 2% live-mode misrouting rate limit, making it the optimal choice for the remaining $140 budget. No further testing is proposed as the current performance data provides a clear winner for the primary objective."
+  }
+}

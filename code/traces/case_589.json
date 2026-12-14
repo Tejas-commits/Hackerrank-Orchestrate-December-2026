@@ -1,0 +1,130 @@
+{
+  "case_id": "case_589",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "timestamp": "2026-12-12T19:39:19.036136+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 8946,
+  "output_tokens": 774,
+  "total_tokens": 9720,
+  "latency_ms": 2556.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8946,
+      "output_tokens": 774,
+      "latency_ms": 2556.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_461",
+      "ad-limit_463",
+      "ad_159",
+      "ad_50",
+      "ad_51",
+      "ad_52",
+      "ad_53",
+      "case_589",
+      "delivery_1888",
+      "delivery_1889",
+      "outcome-report_3971",
+      "outcome-report_3973",
+      "scope_1037",
+      "scope_1038",
+      "secondary-report_1957",
+      "secondary-report_1958"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1037"
+        },
+        "allocation_usd": 63
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1038"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1037"
+        },
+        "spend_usd": 1646.88,
+        "qualifying_outcomes": 352,
+        "primary": {
+          "name": "net_value",
+          "value": 7505.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1038"
+        },
+        "spend_usd": 1646.88,
+        "qualifying_outcomes": 256,
+        "primary": {
+          "name": "net_value",
+          "value": 5009.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_461",
+        "detail": "Local stock capacity for scope_1037 limits spend to 125 USD."
+      },
+      {
+        "source_id": "ad-limit_463",
+        "detail": "Local backup capacity for scope_1038 limits spend to 62 USD."
+      }
+    ],
+    "rationale": "The campaign budget is fully allocated based on local stock capacity limits for the Northeast and Midwest regions. Scope 1038 is capped at 62 USD per ad-limit_463, and the remaining 63 USD of the 125 USD budget is allocated to scope 1037, respecting the 125 USD limit per ad-limit_461. Both placements remain within the secondary metric limit for late gift delivery."
+  }
+}

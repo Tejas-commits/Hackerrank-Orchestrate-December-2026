@@ -1,0 +1,192 @@
+{
+  "case_id": "case_592",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "timestamp": "2026-12-12T19:39:23.687114+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6215,
+  "output_tokens": 985,
+  "total_tokens": 7200,
+  "latency_ms": 4534.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6215,
+      "output_tokens": 985,
+      "latency_ms": 4534.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_52",
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80",
+      "case_592",
+      "delivery_792",
+      "delivery_793",
+      "delivery_794",
+      "outcome-report_1583",
+      "outcome-report_1585",
+      "outcome-report_1587",
+      "scope_315",
+      "scope_316",
+      "secondary-report_861",
+      "secondary-report_862",
+      "secondary-report_863"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "allocation_usd": 69
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_316"
+        },
+        "allocation_usd": 78
+      }
+    ],
+    "unallocated_budget_usd": 57,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "spend_usd": 104,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "spend_usd": 104,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 20.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_316"
+        },
+        "spend_usd": 104,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "element": "cta",
+        "reference": "Book Now",
+        "proposed_change": "Change CTA to 'Book Test Drive' to provide a clearer booking cue.",
+        "reason": "The current CTA is generic; a more explicit cue may improve conversion clarity for small fleet buyers.",
+        "source_id": "ad_76"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current 'Book Now' CTA",
+          "B: Proposed 'Book Test Drive' CTA"
+        ],
+        "varied": [
+          "CTA text"
+        ],
+        "held_fixed": [
+          "Creative visual",
+          "Ad copy",
+          "Targeting"
+        ],
+        "estimated_cost_usd": 56,
+        "available_for_test_usd": 57,
+        "fits_budget": true,
+        "decision_rule": "Switch to the variant with the lower cost per attended test drive, provided the dealer no-show rate remains <= 18%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_52",
+        "detail": "Rollout cap for ad_75 in scope_315."
+      },
+      {
+        "source_id": "scope_315",
+        "detail": "Greater London scope."
+      },
+      {
+        "source_id": "scope_316",
+        "detail": "West Midlands scope."
+      }
+    ],
+    "rationale": "Allocations are set to the maximum allowed for the proven rollout in Greater London and West Midlands, respecting the ad-limit for ad_75. The remaining $57 budget is sufficient to fund a $56 A/B test of the booking CTA in Greater London, which addresses the need for a clearer booking cue while staying within the testing allowance."
+  }
+}

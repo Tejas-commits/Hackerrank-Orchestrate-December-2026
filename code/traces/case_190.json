@@ -1,0 +1,214 @@
+{
+  "case_id": "case_190",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "timestamp": "2026-12-12T19:12:24.735536+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6713,
+  "output_tokens": 1597,
+  "total_tokens": 8310,
+  "latency_ms": 4145.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6713,
+      "output_tokens": 1597,
+      "latency_ms": 4145.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_101",
+      "ad_102",
+      "ad_103",
+      "ad_104",
+      "ad_105",
+      "ad_106",
+      "ad_175",
+      "ad_176",
+      "case_190",
+      "delivery_2068",
+      "delivery_2069",
+      "delivery_2070",
+      "delivery_2071",
+      "outcome-report_4346",
+      "outcome-report_4348",
+      "outcome-report_4350",
+      "scope_1158",
+      "scope_1159",
+      "scope_1160",
+      "secondary-report_2122",
+      "secondary-report_2123",
+      "secondary-report_2124"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1158"
+        },
+        "spend_usd": 621.28,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "spend_usd": 657.76,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "spend_usd": 657.76,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1160"
+        },
+        "spend_usd": 774.72,
+        "qualifying_outcomes": 232,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "visual topping and framing",
+        "reference": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+        "proposed_change": "Incorporate seasonal holiday ornaments and cookie crumbles inspired by Gong cha Vietnam's Mint Series presentation to increase visual engagement.",
+        "reason": "Gong cha Vietnam's peer creative successfully leverages themed garnishes and festive props (cookies and holiday ornaments) which can be adapted to enhance the artisanal appeal of CHAGEE's tiramisu drink caps.",
+        "source_id": "ad_105"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard Polaroid product graphic (ad_102)",
+          "B: Festive themed garnish and topping highlights inspired by Gong cha Vietnam (ad_105)"
+        ],
+        "varied": [
+          "Visual toppings and decorative background elements"
+        ],
+        "held_fixed": [
+          "Target audience",
+          "Platform",
+          "Placements",
+          "Ad copy"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Select arm B if cost per fulfilled featured-drink order improves by at least 10% while maintaining a cancellation rate below 8%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_2071",
+        "detail": "Reference extract used for reviewing engagement targets and fulfillment counts."
+      },
+      {
+        "source_id": "ad_105",
+        "detail": "Gong cha Vietnam peer creative featuring themed drinks with crushed cookie garnishes and festive elements inspiring the next creative test idea."
+      },
+      {
+        "source_id": "scope_1159",
+        "detail": "Eligible scope in Los Angeles Facebook feed where ad_102 achieved superior performance with a cost per outcome of USD 4.33."
+      },
+      {
+        "source_id": "case_190",
+        "detail": "Campaign context providing parameters for fulfilled paid featured-drink orders and engagement targets."
+      }
+    ],
+    "rationale": "Based on verified performance metrics in Los Angeles (scope_1159), ad_102 delivers a superior cost per outcome of USD 4.33 compared to ad_101 at USD 5.48, while comfortably meeting the secondary cancellation threshold. The entire budget of USD 135 is allocated to ad_102 on scope_1159. Inspired by Gong cha Vietnam's peer creative (ad_105), a future creative test is proposed to incorporate themed garnishes, though current budget constraints keep unallocated funds at zero."
+  }
+}

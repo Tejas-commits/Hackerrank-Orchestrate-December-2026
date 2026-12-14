@@ -1,0 +1,160 @@
+{
+  "case_id": "case_197",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "timestamp": "2026-12-12T19:13:08.731982+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6409,
+  "output_tokens": 1060,
+  "total_tokens": 7469,
+  "latency_ms": 2822.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6409,
+      "output_tokens": 1060,
+      "latency_ms": 2822.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_725",
+      "ad-limit_727",
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80",
+      "case_197",
+      "delivery_949",
+      "delivery_950",
+      "delivery_951",
+      "outcome-report_1938",
+      "outcome-report_1940",
+      "outcome-report_1943",
+      "scope_417",
+      "scope_418",
+      "secondary-report_1018",
+      "secondary-report_1019",
+      "secondary-report_1020"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_417"
+        },
+        "allocation_usd": 69
+      }
+    ],
+    "unallocated_budget_usd": 86,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_417"
+        },
+        "spend_usd": 432.6,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 130,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_417"
+        },
+        "spend_usd": 432.6,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 100,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_418"
+        },
+        "spend_usd": 432.6,
+        "qualifying_outcomes": 155,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 155,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_197",
+        "detail": "Campaign request for Greater London Renault dealers selecting between signed booking windows."
+      },
+      {
+        "source_id": "ad-limit_725",
+        "detail": "Signed indivisible booking for ad_75: $69 total block price."
+      },
+      {
+        "source_id": "ad-limit_727",
+        "detail": "Signed indivisible booking for ad_76: $142 total block price."
+      },
+      {
+        "source_id": "scope_417",
+        "detail": "Eligible scope for Greater London on Instagram Stories."
+      }
+    ],
+    "rationale": "Evaluating the two signed booking windows for Greater London dealers under scope_417: ad_75 projects floor($69 / $432.6 * 130) = 20 outcomes, whereas ad_76 projects floor($142 / $432.6 * 100) = 32 outcomes. However, the budget constraint of $155 only permits booking at most one complete block without exceeding the limit; booking ad_76 ($142) leaves $13 unallocated, which is insufficient to book ad_75 ($69). Conversely, booking ad_75 ($69) fits within the $155 budget and leaves $86 unallocated. Both candidates meet the settled secondary rate threshold of <=18.0% dealer no-show rate."
+  }
+}

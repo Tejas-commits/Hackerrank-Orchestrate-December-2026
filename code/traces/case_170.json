@@ -1,0 +1,170 @@
+{
+  "case_id": "case_170",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-25",
+  "timestamp": "2026-12-12T19:11:13.744090+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 15544,
+  "output_tokens": 1128,
+  "total_tokens": 16672,
+  "latency_ms": 2948.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 15544,
+      "output_tokens": 1128,
+      "latency_ms": 2948.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_107",
+      "ad_108",
+      "ad_109",
+      "ad_110",
+      "ad_111",
+      "ad_112",
+      "ad_177",
+      "ad_178",
+      "ad_191",
+      "ad_204",
+      "ad_205",
+      "case_170",
+      "delivery_2054",
+      "delivery_2055",
+      "delivery_2056",
+      "outcome-report_4316",
+      "outcome-report_4318",
+      "outcome-report_4320",
+      "scope_1149",
+      "scope_1150",
+      "secondary-report_2110",
+      "secondary-report_2111",
+      "secondary-report_2112"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1149"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1149"
+        },
+        "spend_usd": 427.85,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1149"
+        },
+        "spend_usd": 427.85,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1150"
+        },
+        "spend_usd": 503.95,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_110",
+        "element": "hook and setup message",
+        "reference": "00:00–00:05",
+        "proposed_change": "Incorporate Square's framing around quick business setup ('Easy to set up. Ready to sell.') to inspire onboarding clarity in Stripe's Payment Link flow.",
+        "reason": "Peer ad_110 demonstrates strong setup simplicity framing that can inspire clearer merchant onboarding messaging for test-mode checkout completions.",
+        "source_id": "ad_110"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_170",
+        "detail": "Client review referencing delivery_2057 and requesting peer creative inspiration from Square."
+      },
+      {
+        "source_id": "scope_1149",
+        "detail": "Eligible US Eastern scope allocated with $140 for campaign_23."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Winning ad variant in scope_1149 achieving a confirmed cost per outcome of $4.75."
+      },
+      {
+        "source_id": "ad_110",
+        "detail": "Peer Square ad featuring setup simplicity messaging ('Easy to set up. Ready to sell.') used for creative inspiration."
+      }
+    ],
+    "rationale": "Allocating the entire $140 budget to ad_107 in scope_1149 maximizes first completed test checkouts based on its superior confirmed cost per outcome of $4.75. Square cannot be used directly for Stripe's payment links, but its streamlined setup messaging from peer ad_110 inspires improved creative framing for merchant onboarding. All allocated funds strictly adhere to eligibility rules and verified baselines."
+  }
+}

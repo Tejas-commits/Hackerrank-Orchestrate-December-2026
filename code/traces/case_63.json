@@ -1,0 +1,171 @@
+{
+  "case_id": "case_63",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "timestamp": "2026-12-12T19:06:04.394738+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8325,
+  "output_tokens": 1049,
+  "total_tokens": 9374,
+  "latency_ms": 2790.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8325,
+      "output_tokens": 1049,
+      "latency_ms": 2790.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_707",
+      "ad-limit_709",
+      "ad_151",
+      "ad_152",
+      "ad_196",
+      "ad_197",
+      "ad_28",
+      "ad_29",
+      "ad_30",
+      "ad_31",
+      "case_63",
+      "delivery_837",
+      "delivery_838",
+      "delivery_839",
+      "outcome-report_1681",
+      "outcome-report_1682",
+      "outcome-report_1684",
+      "scope_345",
+      "scope_346",
+      "secondary-report_906",
+      "secondary-report_907",
+      "secondary-report_908"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "allocation_usd": 83
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "spend_usd": 414.16,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 48,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "spend_usd": 414.16,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 64,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_346"
+        },
+        "spend_usd": 414.16,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 108,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_63",
+        "detail": "Evaluated the Dallas-Fort Worth activation block question under campaign constraints and signed block limits."
+      },
+      {
+        "source_id": "ad-limit_707",
+        "detail": "Ad 28 signed block quote of $131 total spend for scope_345."
+      },
+      {
+        "source_id": "ad-limit_709",
+        "detail": "Ad 29 signed block quote of $62 total spend for scope_345."
+      },
+      {
+        "source_id": "scope_345",
+        "detail": "Eligible scope in Dallas–Fort Worth, Instagram feed, iOS mobile."
+      },
+      {
+        "source_id": "scope_346",
+        "detail": "Ineligible scope in Monterrey."
+      }
+    ],
+    "rationale": "Allocated the full USD 145 budget across the signed block quotes in Dallas–Fort Worth (scope_345) using baseline allocations matching ad_29 ($62) and ad_28 ($83), ensuring all secondary number transfer failure rates meet the <10% limit while respecting indivisible block rules."
+  }
+}

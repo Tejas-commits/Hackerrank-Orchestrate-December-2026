@@ -1,0 +1,208 @@
+{
+  "case_id": "case_419",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-28",
+  "timestamp": "2026-12-12T19:25:23.377627+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 14536,
+  "output_tokens": 2284,
+  "total_tokens": 16820,
+  "latency_ms": 7306.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6730,
+      "output_tokens": 1141,
+      "latency_ms": 3433.2,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7806,
+      "output_tokens": 1143,
+      "latency_ms": 3873.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_332",
+      "ad-limit_333",
+      "ad_01",
+      "ad_02",
+      "ad_03",
+      "ad_04",
+      "ad_05",
+      "ad_143",
+      "ad_144",
+      "ad_212",
+      "ad_213",
+      "case_419",
+      "delivery_1702",
+      "delivery_1703",
+      "delivery_1704",
+      "outcome-report_3577",
+      "outcome-report_3579",
+      "outcome-report_3581",
+      "scope_906",
+      "scope_907",
+      "secondary-report_1771",
+      "secondary-report_1772",
+      "secondary-report_1773"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_906"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_907"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_906"
+        },
+        "spend_usd": 224.19,
+        "qualifying_outcomes": 63,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_906"
+        },
+        "spend_usd": 224.19,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_907"
+        },
+        "spend_usd": 238.2,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_03",
+        "element": "visual focus",
+        "reference": "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+        "proposed_change": "Test instructional safety imagery (ad_03) against the family-context imagery (ad_01) to determine if direct hazard demonstration improves conversion.",
+        "reason": "Ad_01 is currently the most efficient, but testing instructional imagery may further reduce cost per outcome by clarifying the safety necessity.",
+        "source_id": "ad_03"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_01 (Family context)",
+          "B: ad_03 (Instructional/Safety focus)"
+        ],
+        "varied": [
+          "Creative imagery and messaging focus"
+        ],
+        "held_fixed": [
+          "Targeting",
+          "Platform",
+          "CTA"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 25,
+        "fits_budget": true,
+        "decision_rule": "Test ad_03 against the high-performing ad_01 to determine if instructional safety imagery improves conversion rates in scope_906."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_419",
+        "detail": "Performance data confirms ad_01 as the most efficient variant for kit requests in scope_906."
+      },
+      {
+        "source_id": "scope_906",
+        "detail": "Max spend limit of 60 USD applied per ad variant."
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Top performing creative variant."
+      },
+      {
+        "source_id": "ad_05",
+        "detail": "Active variant in scope_907."
+      }
+    ],
+    "rationale": "Ad_01 is the top-performing creative in scope_906 and is allocated the full 60 USD limit. Ad_05 remains the active variant for scope_907, receiving its 35 USD limit. The remaining 25 USD is held in reserve to fund a proposed A/B test between the current winner (ad_01) and the instructional variant (ad_03) to optimize future performance."
+  }
+}

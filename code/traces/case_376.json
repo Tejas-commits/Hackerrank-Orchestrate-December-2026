@@ -1,0 +1,223 @@
+{
+  "case_id": "case_376",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-23",
+  "timestamp": "2026-12-12T19:22:14.573771+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 16910,
+  "output_tokens": 1469,
+  "total_tokens": 18379,
+  "latency_ms": 4009.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 16910,
+      "output_tokens": 1469,
+      "latency_ms": 4009.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 6,
+    "valid_source_ids": [
+      "ab-test_376",
+      "ad-limit_843",
+      "ad-limit_844",
+      "ad_107",
+      "ad_108",
+      "ad_109",
+      "ad_110",
+      "ad_111",
+      "ad_112",
+      "ad_177",
+      "ad_178",
+      "ad_191",
+      "ad_204",
+      "ad_205",
+      "case_376",
+      "delivery_2212",
+      "delivery_2213",
+      "delivery_2214",
+      "outcome-report_4653",
+      "outcome-report_5242",
+      "outcome-report_5243",
+      "scope_1263",
+      "scope_1264",
+      "secondary-report_2242",
+      "secondary-report_2243",
+      "secondary-report_2244",
+      "video-segment_579",
+      "video-segment_580",
+      "video-segment_581",
+      "video-segment_582",
+      "video-segment_583",
+      "video-segment_584"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1263"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_204",
+        "scope": {
+          "scope_id": "scope_1263"
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 34,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1263"
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 46,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": "7.87",
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_178",
+        "scope": {
+          "scope_id": "scope_1264"
+        },
+        "spend_usd": 419.7,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_205",
+        "element": "cta",
+        "reference": "00:20–00:25",
+        "proposed_change": "Test an isolated variation of the call-to-action button or closing overlay text while keeping the video timeline and voiceover fixed.",
+        "reason": "To separate the A/B test result from the effect of any single element on the rollout-ready creative ad_205.",
+        "source_id": "ad-limit_843"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_376",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Presentation format and CTA"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Arm 02 (ad_205) achieved a lower cost per qualifying outcome ($7.87 vs $10.65) with zero live-mode misrouting."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Rollout-ready baseline ad_205 with original CTA 'Sign Up'",
+          "B: ad_205 with isolated CTA variation"
+        ],
+        "varied": [
+          "CTA element"
+        ],
+        "held_fixed": [
+          "Audience",
+          "placement",
+          "region",
+          "offer",
+          "destination",
+          "video timeline"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Select the variant yielding a lower cost per test checkout while maintaining zero live-mode misrouting."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_376",
+        "detail": "Campaign request for Stripe US Eastern Payment Link placement and A/B test analysis."
+      },
+      {
+        "source_id": "ab-test_376",
+        "detail": "Analyzed A/B test comparing ad_204 and ad_205."
+      },
+      {
+        "source_id": "ad-limit_843",
+        "detail": "Active ad limit and trafficking handoff instructions for ad_205."
+      },
+      {
+        "source_id": "scope_1263",
+        "detail": "US Eastern scope configuration and budget limit."
+      }
+    ],
+    "rationale": "All $140.00 budget is allocated to the top-performing variant ad_205 in scope_1263, which achieved a confirmed cost per outcome of $7.87 in ab-test_376. The analysis confirms ad_205 outperformed ad_204 while maintaining zero misrouting. A controlled follow-up test on the rollout-ready creative is proposed to isolate the CTA element effect."
+  }
+}

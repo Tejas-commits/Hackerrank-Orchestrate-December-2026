@@ -1,0 +1,123 @@
+{
+  "case_id": "case_557",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "timestamp": "2026-12-12T19:37:09.111151+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 8942,
+  "output_tokens": 734,
+  "total_tokens": 9676,
+  "latency_ms": 3148.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8942,
+      "output_tokens": 734,
+      "latency_ms": 3148.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_429",
+      "ad-limit_431",
+      "ad_159",
+      "ad_50",
+      "ad_51",
+      "ad_52",
+      "ad_53",
+      "case_557",
+      "delivery_1864",
+      "delivery_1865",
+      "outcome-report_3919",
+      "outcome-report_3921",
+      "scope_1017",
+      "scope_1018",
+      "secondary-report_1933",
+      "secondary-report_1934"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1018"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1017"
+        },
+        "spend_usd": 1175.07,
+        "qualifying_outcomes": 286,
+        "primary": {
+          "name": "net_value",
+          "value": 6260.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1018"
+        },
+        "spend_usd": 1175.07,
+        "qualifying_outcomes": 208,
+        "primary": {
+          "name": "net_value",
+          "value": 4232.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_429",
+        "detail": "Scope 1017 (ad_50) is currently restricted to 0 spend due to local stock availability."
+      },
+      {
+        "source_id": "ad-limit_431",
+        "detail": "Scope 1018 (ad_51) has approved backup capacity of 62 USD."
+      }
+    ],
+    "rationale": "Due to local stock constraints in the Northeast (scope_1017), ad_50 is currently ineligible for additional spend. We have allocated the remaining 62 USD to the Midwest (scope_1018) for ad_51, which maintains a healthy late delivery rate and positive net contribution. The remaining 63 USD is held unallocated as no further eligible capacity exists before the next stock release on 2026-12-21."
+  }
+}

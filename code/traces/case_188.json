@@ -1,0 +1,167 @@
+{
+  "case_id": "case_188",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "timestamp": "2026-12-12T19:12:20.586815+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6761,
+  "output_tokens": 1132,
+  "total_tokens": 7893,
+  "latency_ms": 2907.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6761,
+      "output_tokens": 1132,
+      "latency_ms": 2907.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_662",
+      "ad-limit_665",
+      "ad_153",
+      "ad_32",
+      "ad_33",
+      "ad_34",
+      "ad_35",
+      "ad_36",
+      "case_188",
+      "delivery_2065",
+      "delivery_2066",
+      "delivery_2067",
+      "outcome-report_4340",
+      "outcome-report_4342",
+      "outcome-report_4344",
+      "scope_1156",
+      "scope_1157",
+      "secondary-report_2119",
+      "secondary-report_2120",
+      "secondary-report_2121"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "allocation_usd": 118
+      }
+    ],
+    "unallocated_budget_usd": 32,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "spend_usd": 539.52,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "spend_usd": 539.52,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_1157"
+        },
+        "spend_usd": 657.2,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "element": "image composition",
+        "reference": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+        "proposed_change": "Retain the single accepted render showing a real hand holding the dark-red case with the camera cutout visible, ensuring it aligns with the sign-off requirements.",
+        "reason": "Ad limit ad-limit_662 restricts the placement to accept exactly one image showing a real hand holding the dark-red case with the visible camera cutout, rejecting multi-colorway covers.",
+        "source_id": "ad-limit_662"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_188",
+        "detail": "Request context for Mumbai DailyObjects campaign mobile placement recommendation."
+      },
+      {
+        "source_id": "scope_1156",
+        "detail": "Eligible Mumbai mobile scope for Instagram feed."
+      },
+      {
+        "source_id": "ad-limit_662",
+        "detail": "Active ad limit restricting ad_34 spend to USD 118 and enforcing single-image render requirements."
+      },
+      {
+        "source_id": "ad-limit_665",
+        "detail": "Active ad limit specifying correct single-image render for ad_33."
+      }
+    ],
+    "rationale": "Following placement limits and design requirements for Mumbai scope_1156, ad_34 is allocated USD 118 based on its ad-limit cap, while ad_33 is replaced due to render constraints. The remaining USD 32 is kept unallocated to respect the maximum spend boundary."
+  }
+}

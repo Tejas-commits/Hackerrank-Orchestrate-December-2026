@@ -1,0 +1,163 @@
+{
+  "case_id": "case_597",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "timestamp": "2026-12-12T19:39:28.854824+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 11595,
+  "output_tokens": 1630,
+  "total_tokens": 13225,
+  "latency_ms": 4944.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5360,
+      "output_tokens": 842,
+      "latency_ms": 2308.8,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference.",
+        "evidence_refs_json[1] invalid or future source_id='outcome-report_2718'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6235,
+      "output_tokens": 788,
+      "latency_ms": 2635.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_125",
+      "ad_06",
+      "ad_07",
+      "ad_08",
+      "ad_09",
+      "ad_10",
+      "ad_11",
+      "ad_145",
+      "case_597",
+      "delivery_1293",
+      "delivery_1294",
+      "outcome-report_2719",
+      "outcome-report_2720",
+      "scope_642",
+      "secondary-report_1362",
+      "secondary-report_1363"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_642"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_642"
+        },
+        "spend_usd": 87.76,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": null,
+          "unit": "outcomes",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_642"
+        },
+        "spend_usd": 87.76,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 12,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "element": "on_screen_text",
+        "reference": "The most accurate heart rate sensing in a wearable.",
+        "proposed_change": "Highlight holiday delivery availability explicitly in the on-screen text.",
+        "reason": "To improve conversion for the holiday gifting window by addressing the primary campaign goal of timely fulfillment.",
+        "source_id": "ad_09"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_11 (Proven performer)",
+          "B: ad_09 (Pending outcomes with copy edit)"
+        ],
+        "varied": [
+          "creative_content"
+        ],
+        "held_fixed": [
+          "scope_642",
+          "budget_allocation"
+        ],
+        "estimated_cost_usd": 63,
+        "available_for_test_usd": 63,
+        "fits_budget": true,
+        "decision_rule": "If ad_09 reaches 10 confirmed outcomes with the updated copy, reallocate remaining budget to the higher-performing creative."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_125",
+        "detail": "Limits ad_11 spend to $62 in scope_642."
+      },
+      {
+        "source_id": "scope_642",
+        "detail": "Scope for Twin Cities Instagram mobile campaign."
+      }
+    ],
+    "rationale": "Ad_11 has met the 10-outcome threshold and is capped at $62 by existing limits, so we maintain that allocation. Ad_09 remains unproven with pending outcomes; therefore, we propose testing the remaining $63 budget against ad_09 with a copy optimization to determine if it can reach the required performance threshold before the booking deadline."
+  }
+}

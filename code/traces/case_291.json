@@ -1,0 +1,159 @@
+{
+  "case_id": "case_291",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "timestamp": "2026-12-12T19:18:07.010004+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8456,
+  "output_tokens": 1090,
+  "total_tokens": 9546,
+  "latency_ms": 2716.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8456,
+      "output_tokens": 1090,
+      "latency_ms": 2716.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_761",
+      "ad-limit_763",
+      "ad_127",
+      "ad_128",
+      "ad_129",
+      "ad_130",
+      "ad_183",
+      "ad_208",
+      "ad_209",
+      "case_291",
+      "delivery_1037",
+      "delivery_1038",
+      "delivery_1039",
+      "outcome-report_2143",
+      "outcome-report_2145",
+      "outcome-report_2148",
+      "scope_475",
+      "scope_476",
+      "secondary-report_1106",
+      "secondary-report_1107",
+      "secondary-report_1108"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_475"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_475"
+        },
+        "spend_usd": 1059.52,
+        "qualifying_outcomes": 308,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_475"
+        },
+        "spend_usd": 1059.52,
+        "qualifying_outcomes": 242,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_476"
+        },
+        "spend_usd": 1059.52,
+        "qualifying_outcomes": 363,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_291",
+        "detail": "Evaluated two mutually exclusive full-budget retail placements for Hershey's Creme Bars under specified contribution and incentive terms."
+      },
+      {
+        "source_id": "ad-limit_761",
+        "detail": "Ad 127 terms: $5.20 contribution per qualifying order before incentive, scope_475."
+      },
+      {
+        "source_id": "ad-limit_763",
+        "detail": "Ad 128 terms: $7.55 contribution per qualifying order before incentive, scope_475."
+      },
+      {
+        "source_id": "scope_475",
+        "detail": "Target scope meeting secondary substitution rate limits for both ad variants."
+      }
+    ],
+    "rationale": "Ad 127 projects 46 qualifying outcomes ($160 * (308 / 1059.52) = 46.51 -> 46) at a net contribution of ($5.20 - $0.65) * 46 - $160 = $49.32. Ad 128 projects 36 qualifying outcomes ($160 * (242 / 1059.52) = 36.53 -> 36) at a net contribution of ($7.55 - $0.65) * 36 - $160 = $88.40. Both variants meet the secondary substitution rate limit (<10%), but Ad 128 yields higher positive net value and is selected for the full $160 reservation."
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "case_id": "case_72",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "timestamp": "2026-12-12T19:06:12.149634+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 7878,
+  "output_tokens": 1373,
+  "total_tokens": 9251,
+  "latency_ms": 3690.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7878,
+      "output_tokens": 1373,
+      "latency_ms": 3690.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_171",
+      "ad_172",
+      "ad_189",
+      "ad_190",
+      "ad_216",
+      "ad_217",
+      "ad_85",
+      "ad_86",
+      "ad_87",
+      "ad_88",
+      "ad_89",
+      "ad_90",
+      "ad_91",
+      "case_72",
+      "delivery_1981",
+      "delivery_1982",
+      "delivery_1983",
+      "outcome-report_4163",
+      "outcome-report_4165",
+      "outcome-report_4167",
+      "scope_1097",
+      "scope_1098",
+      "secondary-report_2047",
+      "secondary-report_2048",
+      "secondary-report_2049"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "spend_usd": 768.74,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "spend_usd": 768.74,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1098"
+        },
+        "spend_usd": 905.38,
+        "qualifying_outcomes": 217,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad copy",
+        "reference": "Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns",
+        "proposed_change": "Incorporate low-threshold pricing hooks and explicit assurance badges like free delivery, Cash-on-Delivery, and easy returns inspired by peer creative ad_91.",
+        "reason": "Peer ad ad_91 successfully engages shoppers by highlighting clear discount thresholds and trust-building delivery terms, which can be adapted to set an engagement target for upcoming Flipkart app acquisition creative tests.",
+        "source_id": "ad_91"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard apparel welcome offer messaging (ad_85)",
+          "B: Peer-inspired pricing threshold and trust badge messaging (ad_91 style)"
+        ],
+        "varied": [
+          "copy phrasing with explicit price points and trust badges"
+        ],
+        "held_fixed": [
+          "visual asset",
+          "scope_1097",
+          "budget allocation"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Test whether incorporating peer-inspired low-entry pricing and trust badges improves click-through rate and first app order completion efficiency."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_72",
+        "detail": "Review requested using delivery_1984 reference extract, evaluating Meesho peer creative inspiration, and setting engagement targets for future creative tests."
+      },
+      {
+        "source_id": "delivery_1981",
+        "detail": "Baseline delivery and performance metrics for ad_85 in scope_1097."
+      },
+      {
+        "source_id": "ad_91",
+        "detail": "Peer ad from Meesho highlighting first-order discount up to 35% off, free delivery, COD, and easy returns."
+      },
+      {
+        "source_id": "scope_1097",
+        "detail": "Eligible scope in Hyderabad with max spend USD 120."
+      }
+    ],
+    "rationale": "Allocating the entire USD 120 budget to ad_85 in eligible scope_1097 maintains our optimal cost-per-outcome performance while adhering to scope limitations (scope_1098 is ineligible). Inspired by peer creative ad_91, we propose a new creative test concept incorporating explicit pricing thresholds and trust badges to drive higher user engagement. Since no unallocated budget remains, the proposed test can be scheduled once testing allowance is freed up."
+  }
+}

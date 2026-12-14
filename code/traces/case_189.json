@@ -1,0 +1,152 @@
+{
+  "case_id": "case_189",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "timestamp": "2026-12-12T19:12:22.412011+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10089,
+  "output_tokens": 932,
+  "total_tokens": 11021,
+  "latency_ms": 2662.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10089,
+      "output_tokens": 932,
+      "latency_ms": 2662.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_139",
+      "ad_140",
+      "ad_141",
+      "ad_142",
+      "ad_187",
+      "ad_202",
+      "ad_203",
+      "case_189",
+      "delivery_946",
+      "delivery_947",
+      "delivery_948",
+      "outcome-report_1933",
+      "outcome-report_1934",
+      "outcome-report_1936",
+      "scope_415",
+      "scope_416",
+      "secondary-report_2516",
+      "secondary-report_2517"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "spend_usd": 559.38,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 83.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "spend_usd": 559.38,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": ">=",
+          "limit": 82,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_416"
+        },
+        "spend_usd": 559.38,
+        "qualifying_outcomes": 174,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": "3.21",
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 82,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_189",
+        "detail": "Client requests funding the Northeast workflow (scope_415) using settled eligible alternative when the audit is pending, requiring audited rate >= 82%."
+      },
+      {
+        "source_id": "scope_415",
+        "detail": "Target scope for the Northeast region on YouTube in-feed mobile iOS."
+      },
+      {
+        "source_id": "scope_416",
+        "detail": "Ineligible Warsaw scope."
+      }
+    ],
+    "rationale": "Ad variant ad_140 has a pending practice-organization audit status, so per instructions we defer it and allocate the full USD 130 budget to ad_139 in scope_415, which meets the >=82% secondary limit with a confirmed audited rate of 83.33%."
+  }
+}

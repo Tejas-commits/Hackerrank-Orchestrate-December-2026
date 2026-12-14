@@ -1,0 +1,190 @@
+{
+  "case_id": "case_133",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-17",
+  "timestamp": "2026-12-12T19:09:15.573993+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 13935,
+  "output_tokens": 2296,
+  "total_tokens": 16231,
+  "latency_ms": 5404.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6371,
+      "output_tokens": 1179,
+      "latency_ms": 2657.7,
+      "validation_errors": [
+        "decision_metrics ('ad_55', 'scope_1130') primary.value=3.62, expected 5.75.",
+        "decision_metrics ('ad_55', 'scope_1130') secondary.value=17.89, expected 15.69.",
+        "decision_metrics_json missing required deterministic pairs: [('ad_55', 'scope_1131')]",
+        "evidence_refs_json[3] invalid or future source_id='outcome-report_4267'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7564,
+      "output_tokens": 1117,
+      "latency_ms": 2747.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_160",
+      "ad_161",
+      "ad_54",
+      "ad_55",
+      "ad_56",
+      "ad_57",
+      "case_133",
+      "delivery_2028",
+      "delivery_2029",
+      "delivery_2030",
+      "delivery_2031",
+      "outcome-report_4261",
+      "outcome-report_4263",
+      "outcome-report_4265",
+      "scope_1129",
+      "scope_1130",
+      "scope_1131",
+      "secondary-report_2089",
+      "secondary-report_2090",
+      "secondary-report_2091"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1129"
+        },
+        "spend_usd": 260.88,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "spend_usd": 276.24,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1130"
+        },
+        "spend_usd": 276.24,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 15.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1131"
+        },
+        "spend_usd": 325.35,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_133",
+        "detail": "Case review context evaluating past campaign delivery_2031 as a usable benchmark."
+      },
+      {
+        "source_id": "delivery_2031",
+        "detail": "Reference extract used to review baseline performance and metrics."
+      },
+      {
+        "source_id": "scope_1130",
+        "detail": "Eligible scope in the US Northeast supporting targeted ad allocations within budget."
+      }
+    ],
+    "rationale": "Reviewing past delivery_2031 provides a reliable benchmark for cost per attended qualified demo in the US Northeast. With scope_1130 identified as the sole eligible scope and a budget of USD 130, the entire allocation is assigned to ad_54 within scope_1130, aligning with baseline allocations and meeting all secondary no-show rate constraints."
+  }
+}

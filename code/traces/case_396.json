@@ -1,0 +1,161 @@
+{
+  "case_id": "case_396",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-20",
+  "timestamp": "2026-12-12T19:23:22.449269+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 5508,
+  "output_tokens": 960,
+  "total_tokens": 6468,
+  "latency_ms": 5134.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5508,
+      "output_tokens": 960,
+      "latency_ms": 5134.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_318",
+      "ad-limit_319",
+      "ad_157",
+      "ad_158",
+      "ad_46",
+      "ad_47",
+      "ad_48",
+      "ad_49",
+      "case_396",
+      "delivery_1693",
+      "delivery_1694",
+      "delivery_1695",
+      "outcome-report_3558",
+      "outcome-report_3560",
+      "outcome-report_3562",
+      "scope_898",
+      "scope_899",
+      "secondary-report_1762",
+      "secondary-report_1763",
+      "secondary-report_1764"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_898"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_899"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_898"
+        },
+        "spend_usd": 478.38,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_898"
+        },
+        "spend_usd": 478.38,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_899"
+        },
+        "spend_usd": 508.27,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_396",
+        "detail": "Performance data indicates ad_46 is the most efficient creative for unique confirmed AI factory guide downloads in the Northeast scope."
+      },
+      {
+        "source_id": "scope_898",
+        "detail": "Northeast scope allows for a maximum spend of 60 USD."
+      },
+      {
+        "source_id": "scope_899",
+        "detail": "West Coast scope allows for a maximum spend of 35 USD."
+      }
+    ],
+    "rationale": "Ad_46 demonstrates superior performance in the Northeast scope with a lower cost per outcome compared to ad_47. We have allocated the maximum allowable budget to ad_46 in the Northeast and maintained the current allocation for ad_47 in the West Coast to ensure continued delivery within established limits."
+  }
+}

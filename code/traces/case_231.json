@@ -1,0 +1,158 @@
+{
+  "case_id": "case_231",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "timestamp": "2026-12-12T19:15:04.608885+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6234,
+  "output_tokens": 978,
+  "total_tokens": 7212,
+  "latency_ms": 2642.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6234,
+      "output_tokens": 978,
+      "latency_ms": 2642.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_149",
+      "ad_150",
+      "ad_210",
+      "ad_211",
+      "ad_24",
+      "ad_25",
+      "ad_26",
+      "ad_27",
+      "case_231",
+      "delivery_980",
+      "delivery_981",
+      "delivery_982",
+      "outcome-report_2010",
+      "outcome-report_2012",
+      "outcome-report_2014",
+      "scope_438",
+      "scope_439",
+      "secondary-report_1049",
+      "secondary-report_1050",
+      "secondary-report_1051"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_438"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_438"
+        },
+        "spend_usd": 251.19,
+        "qualifying_outcomes": 63,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_438"
+        },
+        "spend_usd": 251.19,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_439"
+        },
+        "spend_usd": 313.98,
+        "qualifying_outcomes": 81,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_231",
+        "detail": "Campaign request to allocate $140 for unique intended PDF downloads with a failed guide delivery rate limit of <= 8%."
+      },
+      {
+        "source_id": "scope_438",
+        "detail": "Eligible US scope for API owners visiting the governance guide page."
+      },
+      {
+        "source_id": "ad_24",
+        "detail": "Ad variant 24 fails the secondary limit with a failed guide delivery rate of 9% (exceeding the 8% cap)."
+      },
+      {
+        "source_id": "ad_25",
+        "detail": "Ad variant 25 meets all constraints with a successful failed guide delivery rate of 6% and confirmed eligibility."
+      }
+    ],
+    "rationale": "Ad variant 24 violates the failed guide delivery rate cap of 8% with a rate of 9%, making it ineligible for further allocation despite a lower cost per outcome. Ad variant 25 successfully meets the secondary limit constraint with a 6% failure rate. Therefore, the full $140 budget is allocated to ad variant 25 in scope 438."
+  }
+}

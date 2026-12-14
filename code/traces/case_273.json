@@ -1,0 +1,176 @@
+{
+  "case_id": "case_273",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "timestamp": "2026-12-12T19:17:08.047894+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 9747,
+  "output_tokens": 1126,
+  "total_tokens": 10873,
+  "latency_ms": 3070.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9747,
+      "output_tokens": 1126,
+      "latency_ms": 3070.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_159",
+      "ad_50",
+      "ad_51",
+      "ad_52",
+      "ad_53",
+      "case_273",
+      "delivery_2125",
+      "delivery_2126",
+      "delivery_2127",
+      "delivery_2128",
+      "outcome-report_4463",
+      "outcome-report_4465",
+      "outcome-report_4467",
+      "scope_1198",
+      "scope_1199",
+      "scope_1200",
+      "secondary-report_2173",
+      "secondary-report_2174",
+      "secondary-report_2175"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1199"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1198"
+        },
+        "spend_usd": 1924,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1199"
+        },
+        "spend_usd": 2037.12,
+        "qualifying_outcomes": 288,
+        "primary": {
+          "name": "net_value",
+          "value": 5450.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1199"
+        },
+        "spend_usd": 2037.12,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "net_value",
+          "value": 3786.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1200"
+        },
+        "spend_usd": 2399.2,
+        "qualifying_outcomes": 448,
+        "primary": {
+          "name": "net_value",
+          "value": 9248.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_273",
+        "detail": "Campaign review request using delivery_2128 as the reference extract for benchmarking and net contribution evaluation."
+      },
+      {
+        "source_id": "delivery_2128",
+        "detail": "Reference extract providing historical baseline performance metrics for review."
+      },
+      {
+        "source_id": "scope_1199",
+        "detail": "Eligible scope in the Northeast providing confirmed positive net value and meeting the late gift delivery rate limit."
+      }
+    ],
+    "rationale": "Based on the review of reference extract delivery_2128 and historical performance metrics, past campaign data provides a reliable benchmark demonstrating positive net value in eligible scopes. Ad variant ad_50 on scope_1199 successfully meets all primary and secondary criteria while respecting eligibility rules. Therefore, the total campaign budget is fully allocated to ad_50 under scope_1199 to maximize net contribution from retained eligible playsets."
+  }
+}

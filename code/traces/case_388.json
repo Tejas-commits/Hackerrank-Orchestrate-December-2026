@@ -1,0 +1,217 @@
+{
+  "case_id": "case_388",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-19",
+  "timestamp": "2026-12-12T19:23:13.831506+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 18337,
+  "output_tokens": 2432,
+  "total_tokens": 20769,
+  "latency_ms": 8596.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8549,
+      "output_tokens": 1365,
+      "latency_ms": 5760.4,
+      "validation_errors": [
+        "comparisons_json[1] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9788,
+      "output_tokens": 1067,
+      "latency_ms": 2836.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_388",
+      "ad-limit_915",
+      "ad-limit_916",
+      "ad_171",
+      "ad_172",
+      "ad_189",
+      "ad_190",
+      "ad_216",
+      "ad_217",
+      "ad_85",
+      "ad_86",
+      "ad_87",
+      "ad_88",
+      "ad_89",
+      "ad_90",
+      "ad_91",
+      "case_388",
+      "delivery_2226",
+      "delivery_2227",
+      "delivery_2228",
+      "outcome-report_4683",
+      "outcome-report_5266",
+      "outcome-report_5267",
+      "scope_1273",
+      "scope_1274",
+      "secondary-report_2254",
+      "secondary-report_2255",
+      "secondary-report_2256"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1273"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1273"
+        },
+        "spend_usd": 509.04,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_217",
+        "scope": {
+          "scope_id": "scope_1273"
+        },
+        "spend_usd": 509.04,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_90",
+        "scope": {
+          "scope_id": "scope_1274"
+        },
+        "spend_usd": 549.57,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.37,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_216",
+        "element": "ad_copy",
+        "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "proposed_change": "Test a variation focusing on the '10% off' incentive explicitly in the English copy.",
+        "reason": "The current English copy is generic; adding the specific incentive value may improve CTR and conversion efficiency.",
+        "source_id": "ad_216"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_388",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Language of ad copy"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Destination"
+        ],
+        "finding": "English copy (ad_216) significantly outperformed the Telugu copy (ad_217) in cost per outcome (5.47 USD vs 7.38 USD)."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current English copy (ad_216)",
+          "B: English copy with explicit 10% off incentive"
+        ],
+        "varied": [
+          "Ad copy messaging"
+        ],
+        "held_fixed": [
+          "Creative asset",
+          "CTA",
+          "Audience",
+          "Placement"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "If cost per outcome improves by >5% with incentive mention, adopt for all English-language placements."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_388",
+        "detail": "Comparison of English vs Telugu copy performance in Hyderabad."
+      },
+      {
+        "source_id": "ad-limit_915",
+        "detail": "Trafficking handoff confirms English copy is the approved standard for this placement."
+      }
+    ],
+    "rationale": "The A/B test confirms that the English copy (ad_216) is more efficient than the Telugu variant (ad_217) for the Hyderabad scope. Budget is allocated entirely to ad_216 to maximize outcomes within the confirmed cost-per-outcome limit. A follow-up test is proposed to refine the English messaging by highlighting the specific incentive."
+  }
+}

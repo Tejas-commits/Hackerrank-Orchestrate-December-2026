@@ -1,0 +1,182 @@
+{
+  "case_id": "case_171",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-18",
+  "timestamp": "2026-12-12T19:12:06.661380+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 12566,
+  "output_tokens": 2143,
+  "total_tokens": 14709,
+  "latency_ms": 5134.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5779,
+      "output_tokens": 1002,
+      "latency_ms": 2611.7,
+      "validation_errors": [
+        "evidence_refs_json[0] missing non-empty 'detail'.",
+        "evidence_refs_json[1] missing non-empty 'detail'.",
+        "evidence_refs_json[2] missing non-empty 'detail'.",
+        "evidence_refs_json[3] missing non-empty 'detail'.",
+        "evidence_refs_json[4] missing non-empty 'detail'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6787,
+      "output_tokens": 1141,
+      "latency_ms": 2523.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_166",
+      "ad_67",
+      "ad_68",
+      "ad_69",
+      "ad_70",
+      "case_171",
+      "delivery_2058",
+      "delivery_2059",
+      "delivery_2060",
+      "outcome-report_4325",
+      "outcome-report_4327",
+      "outcome-report_4329",
+      "scope_1151",
+      "scope_1152",
+      "secondary-report_2113",
+      "secondary-report_2114",
+      "secondary-report_2115"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1151"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1151"
+        },
+        "spend_usd": 546.98,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1151"
+        },
+        "spend_usd": 546.98,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_70",
+        "scope": {
+          "scope_id": "scope_1152"
+        },
+        "spend_usd": 649.53,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "element": "video opening",
+        "reference": "00:00–00:04",
+        "proposed_change": "Incorporate weekend retailer availability messaging and display the multipack availability clearly before the festive dancing montage begins.",
+        "reason": "Placement approval requires the shipped creative to use weekend retailer availability multipack video, ensuring availability appears before the festive montage.",
+        "source_id": "ad_67"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_171",
+        "detail": "Case context details campaign objectives, budget limits, and success criteria for case_171."
+      },
+      {
+        "source_id": "scope_1151",
+        "detail": "Scope 1151 in Greater London is eligible and supports ad variant placement with a max spend of USD 145."
+      },
+      {
+        "source_id": "scope_1152",
+        "detail": "Scope 1152 in West Midlands is currently ineligible for ad allocation."
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Ad variant ad_67 meets performance criteria and cancellation limits within scope_1151."
+      },
+      {
+        "source_id": "ad_68",
+        "detail": "Ad variant ad_68 is an alternative candidate within scope_1151 meeting secondary limit criteria."
+      }
+    ],
+    "rationale": "We fund the eligible ad variant ad_67 within scope_1151 up to the USD 145 limit, meeting secondary cancellation rate thresholds. Retailer availability should appear before the festive montage as required by the placement review rules. Each paid order foretown or featured multipack is counted once upon fulfillment."
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "case_id": "case_360",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-20",
+  "timestamp": "2026-12-12T19:22:04.079324+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5758,
+  "output_tokens": 997,
+  "total_tokens": 6755,
+  "latency_ms": 2609.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5758,
+      "output_tokens": 997,
+      "latency_ms": 2609.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_166",
+      "ad_67",
+      "ad_68",
+      "ad_69",
+      "ad_70",
+      "case_360",
+      "delivery_1092",
+      "delivery_1093",
+      "delivery_1094",
+      "outcome-report_2270",
+      "outcome-report_2272",
+      "outcome-report_2274",
+      "scope_511",
+      "scope_512",
+      "secondary-report_1161",
+      "secondary-report_1162",
+      "secondary-report_1163"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_511"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_511"
+        },
+        "spend_usd": 786.76,
+        "qualifying_outcomes": 312,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_511"
+        },
+        "spend_usd": 786.76,
+        "qualifying_outcomes": 247,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_512"
+        },
+        "spend_usd": 983.45,
+        "qualifying_outcomes": 390,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_360",
+        "detail": "Client optimizing for fulfilled featured multipack orders with a stock-related cancellation rate limit of <= 8%."
+      },
+      {
+        "source_id": "scope_511",
+        "detail": "Eligible scope in Greater London meeting targeting criteria."
+      },
+      {
+        "source_id": "scope_512",
+        "detail": "West Midlands scope ineligible for campaign allocation."
+      },
+      {
+        "source_id": "delivery_1092",
+        "detail": "Delivery metrics and funnel diagnostics for ad_67 in scope_511."
+      },
+      {
+        "source_id": "delivery_1093",
+        "detail": "Delivery metrics and funnel diagnostics for ad_68 in scope_511."
+      }
+    ],
+    "rationale": "Ad variant ad_67 in scope_511 fails the stock-related cancellation rate limit at 9% (exceeding the 8% cap). Ad variant ad_68 meets the secondary limit requirement with a 6% cancellation rate and is the only eligible creative variant in scope_511 that satisfies all constraints to earn the next $145 budget."
+  }
+}

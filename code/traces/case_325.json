@@ -1,0 +1,189 @@
+{
+  "case_id": "case_325",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-23",
+  "timestamp": "2026-12-12T19:20:04.683099+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5808,
+  "output_tokens": 1232,
+  "total_tokens": 7040,
+  "latency_ms": 3451.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5808,
+      "output_tokens": 1232,
+      "latency_ms": 3451.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_157",
+      "ad_158",
+      "ad_46",
+      "ad_47",
+      "ad_48",
+      "ad_49",
+      "case_325",
+      "delivery_2177",
+      "delivery_2178",
+      "delivery_2179",
+      "delivery_2180",
+      "outcome-report_4573",
+      "outcome-report_4575",
+      "outcome-report_4577",
+      "scope_1237",
+      "scope_1238",
+      "scope_1239",
+      "secondary-report_2215",
+      "secondary-report_2216",
+      "secondary-report_2217"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1238"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1237"
+        },
+        "spend_usd": 275.16,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1238"
+        },
+        "spend_usd": 291.36,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1238"
+        },
+        "spend_usd": 291.36,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1239"
+        },
+        "spend_usd": 343.17,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_325",
+        "detail": "Client case context requesting benchmark evaluation and spend allocation for AI factory guide downloads using delivery_2180."
+      },
+      {
+        "source_id": "delivery_2180",
+        "detail": "Reference delivery extract used for past campaign review."
+      },
+      {
+        "source_id": "scope_1237",
+        "detail": "Northeast scope with ineligible status."
+      },
+      {
+        "source_id": "scope_1238",
+        "detail": "Northeast scope with eligible status and max spend limit of USD 120."
+      },
+      {
+        "source_id": "scope_1239",
+        "detail": "West Coast scope with ineligible status."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Ad variant achieving a confirmed USD 4.86 cost per outcome on scope_1238."
+      }
+    ],
+    "rationale": "Reviewing delivery_2180 confirms that past campaign performance provides a viable benchmark, with ad_46 delivering a strong cost per outcome of USD 4.86 within the eligible Northeast scope (scope_1238). Following eligibility and budget limits, the entire USD 120 budget is allocated to ad_46 on scope_1238, while ineligible scopes remain at zero allocation."
+  }
+}

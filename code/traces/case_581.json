@@ -1,0 +1,187 @@
+{
+  "case_id": "case_581",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-18",
+  "timestamp": "2026-12-12T19:39:13.725798+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 12618,
+  "output_tokens": 2047,
+  "total_tokens": 14665,
+  "latency_ms": 9269.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5782,
+      "output_tokens": 1135,
+      "latency_ms": 3526.9,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6836,
+      "output_tokens": 912,
+      "latency_ms": 5742.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_166",
+      "ad_67",
+      "ad_68",
+      "ad_69",
+      "ad_70",
+      "case_581",
+      "delivery_2325",
+      "delivery_2326",
+      "delivery_2327",
+      "outcome-report_4883",
+      "outcome-report_4885",
+      "outcome-report_4887",
+      "scope_1344",
+      "scope_1345",
+      "secondary-report_2341",
+      "secondary-report_2342",
+      "secondary-report_2343"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1344"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1344"
+        },
+        "spend_usd": 609.76,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1344"
+        },
+        "spend_usd": 609.76,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_70",
+        "scope": {
+          "scope_id": "scope_1345"
+        },
+        "spend_usd": 724.16,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "element": "video opening",
+        "reference": "00:00–00:03",
+        "proposed_change": "Move retailer availability information to appear before the festive montage.",
+        "reason": "To ensure immediate clarity on product availability for festive shoppers, aligning with the requested placement review requirements.",
+        "source_id": "ad_68"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current festive montage opening",
+          "B: Retailer availability information opening"
+        ],
+        "varied": [
+          "video sequence order"
+        ],
+        "held_fixed": [
+          "ad copy",
+          "cta",
+          "product showcase"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test if prioritizing retailer availability improves conversion rates for festive multipack orders."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1344",
+        "detail": "Eligible scope for Greater London with confirmed performance metrics."
+      },
+      {
+        "source_id": "ad_67",
+        "detail": "Verified creative meeting festive get-together multipack video requirements."
+      }
+    ],
+    "rationale": "Ad ad_67 is maintained in scope_1344 as it meets all performance and creative requirements for the festive multipack campaign. While ad_68 is eligible, it requires a structural edit to its video timeline to prioritize retailer availability as requested. No additional budget is available for testing, so the current allocation remains focused on the highest-performing compliant creative."
+  }
+}

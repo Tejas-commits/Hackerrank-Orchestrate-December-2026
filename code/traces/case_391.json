@@ -1,0 +1,219 @@
+{
+  "case_id": "case_391",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "timestamp": "2026-12-12T19:23:17.187546+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 21587,
+  "output_tokens": 2708,
+  "total_tokens": 24295,
+  "latency_ms": 10102.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10180,
+      "output_tokens": 1358,
+      "latency_ms": 5616.5,
+      "validation_errors": [
+        "comparisons_json[1] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 11407,
+      "output_tokens": 1350,
+      "latency_ms": 4486.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 6,
+    "valid_source_ids": [
+      "ab-test_391",
+      "ad-limit_939",
+      "ad-limit_940",
+      "ad_170",
+      "ad_220",
+      "ad_221",
+      "ad_81",
+      "ad_82",
+      "ad_83",
+      "ad_84",
+      "case_391",
+      "delivery_2229",
+      "delivery_2230",
+      "delivery_2231",
+      "outcome-report_4689",
+      "outcome-report_5274",
+      "outcome-report_5275",
+      "scope_1275",
+      "scope_1276",
+      "secondary-report_2257",
+      "secondary-report_2258",
+      "secondary-report_2259",
+      "video-segment_615",
+      "video-segment_616",
+      "video-segment_617",
+      "video-segment_618",
+      "video-segment_619",
+      "video-segment_620"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_221",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 82,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_83",
+        "scope": {
+          "scope_id": "scope_1276"
+        },
+        "spend_usd": 733.6,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "element": "video opening",
+        "reference": "00:00–00:03",
+        "proposed_change": "Tighten the opening shot of the porch bags to 00:00–00:01.5 to increase immediate product visibility.",
+        "reason": "Higher engagement observed in the middle segments of the video; shortening the initial porch shot may improve retention.",
+        "source_id": "video-segment_618"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_391",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "creative presentation"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "offer",
+          "destination"
+        ],
+        "finding": "ad_220 outperformed ad_221 with a lower cost per outcome ($6.04 vs $8.10) while maintaining a substitution rate within limits."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_220 (Control)",
+          "B: ad_220 with tightened 00:00–00:01.5 opening"
+        ],
+        "varied": [
+          "video opening duration"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test if reduced opening duration improves click-through rate on the CTA."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_391",
+        "detail": "Completed A/B test comparing ad_220 and ad_221."
+      },
+      {
+        "source_id": "video-segment_618",
+        "detail": "Performance data for ad_220 segment 00:04.9–00:06.7."
+      }
+    ],
+    "rationale": "Based on the completed A/B test, ad_220 is the clear winner for the Atlanta grocery account, delivering a significantly lower cost per outcome. We are allocating the full budget to ad_220 to maximize fulfilled first orders. A follow-up test on the video opening is proposed to further optimize engagement."
+  }
+}

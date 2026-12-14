@@ -1,0 +1,191 @@
+{
+  "case_id": "case_283",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-28",
+  "timestamp": "2026-12-12T19:17:17.855614+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10661,
+  "output_tokens": 1298,
+  "total_tokens": 11959,
+  "latency_ms": 3422.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10661,
+      "output_tokens": 1298,
+      "latency_ms": 3422.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_156",
+      "ad_194",
+      "ad_195",
+      "ad_41",
+      "ad_42",
+      "ad_43",
+      "ad_44",
+      "ad_45",
+      "case_283",
+      "delivery_2140",
+      "delivery_2141",
+      "delivery_2142",
+      "outcome-report_4494",
+      "outcome-report_4496",
+      "outcome-report_4498",
+      "scope_1210",
+      "scope_1211",
+      "secondary-report_2185",
+      "secondary-report_2186",
+      "secondary-report_2187"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1210"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1210"
+        },
+        "spend_usd": 1349.4,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1210"
+        },
+        "spend_usd": 1349.4,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1211"
+        },
+        "spend_usd": 1589.25,
+        "qualifying_outcomes": 325,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.89,
+          "unit": "USD",
+          "status": "confirmed",
+          "operator": null,
+          "limit": null,
+          "meets_limit": null
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "messaging and visual cue",
+        "reference": "ad_44",
+        "proposed_change": "Incorporate a glowing notification or highlight cue referencing Google Messages and WhatsApp compatibility into future ad variants.",
+        "reason": "Inspired by the Google Pixel peer ad ad_44 which highlights inner-circle messaging brightness and app integration.",
+        "source_id": "ad_44"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_41 with standard RCS Messaging framing",
+          "B: New creative variant featuring Google Pixel style messaging highlight and glowing notification overlay"
+        ],
+        "varied": [
+          "messaging framing and visual highlight"
+        ],
+        "held_fixed": [
+          "scope_id",
+          "budget",
+          "channel"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Adopt variant B if cost per retained Fold8 switcher order improves while maintaining an eligible fold8 return rate at or below 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_283",
+        "detail": "Review baseline performance and determine appropriate budget allocation using delivery_2143 reference extract and peer creative inspiration."
+      },
+      {
+        "source_id": "scope_1210",
+        "detail": "Eligible California scope for Fold8 switcher orders."
+      },
+      {
+        "source_id": "scope_1211",
+        "detail": "Ineligible Texas scope."
+      },
+      {
+        "source_id": "ad_44",
+        "detail": "Peer Google Pixel ad inspiring the messaging highlight creative concept."
+      }
+    ],
+    "rationale": "Allocated the full USD 160 budget to ad_41 on scope_1210 as it achieved a superior confirmed cost per outcome of USD 6.92 compared to ad_42's USD 9.44 while keeping the return rate well within the 10% limit. Scope_1211 remains ineligible for allocation. A creative test concept inspired by peer ad_44 was proposed to evaluate messaging highlight integration."
+  }
+}

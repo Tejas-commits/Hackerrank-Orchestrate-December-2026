@@ -1,0 +1,134 @@
+{
+  "case_id": "case_522",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "timestamp": "2026-12-12T19:35:04.046069+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 11506,
+  "output_tokens": 1249,
+  "total_tokens": 12755,
+  "latency_ms": 6899.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5386,
+      "output_tokens": 561,
+      "latency_ms": 4352.7,
+      "validation_errors": [
+        "evidence_refs_json[1] invalid or future source_id='outcome-report_2568'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6120,
+      "output_tokens": 688,
+      "latency_ms": 2546.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_116",
+      "ad_173",
+      "ad_218",
+      "ad_219",
+      "ad_92",
+      "ad_93",
+      "ad_94",
+      "ad_95",
+      "ad_96",
+      "case_522",
+      "delivery_1227",
+      "delivery_1228",
+      "outcome-report_2569",
+      "outcome-report_2570",
+      "scope_600",
+      "secondary-report_1296",
+      "secondary-report_1297"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "spend_usd": 81.98,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "spend_usd": 81.98,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_116",
+        "detail": "Current approved ceiling for ad_93 in scope_600 is 62 USD."
+      },
+      {
+        "source_id": "scope_600",
+        "detail": "Scope 600 is the only eligible delivery line for this campaign."
+      }
+    ],
+    "rationale": "Ad_93 is the only variant that has met the requirement of 8 confirmed outcomes while maintaining a return rate below the 10% limit. Ad_93 is currently capped at 62 USD per ad-limit_116, and no other variants have confirmed outcomes to justify additional funding, resulting in 63 USD remaining unallocated."
+  }
+}

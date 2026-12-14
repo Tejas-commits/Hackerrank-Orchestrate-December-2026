@@ -1,0 +1,176 @@
+{
+  "case_id": "case_99",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-20",
+  "timestamp": "2026-12-12T19:07:16.959301+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6535,
+  "output_tokens": 1114,
+  "total_tokens": 7649,
+  "latency_ms": 2733.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6535,
+      "output_tokens": 1114,
+      "latency_ms": 2733.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_166",
+      "ad_67",
+      "ad_68",
+      "ad_69",
+      "ad_70",
+      "case_99",
+      "delivery_2001",
+      "delivery_2002",
+      "delivery_2003",
+      "delivery_2004",
+      "outcome-report_4204",
+      "outcome-report_4206",
+      "outcome-report_4208",
+      "scope_1110",
+      "scope_1111",
+      "scope_1112",
+      "secondary-report_2065",
+      "secondary-report_2066",
+      "secondary-report_2067"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1111"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1110"
+        },
+        "spend_usd": 1328.46,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1111"
+        },
+        "spend_usd": 1406.72,
+        "qualifying_outcomes": 252,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1111"
+        },
+        "spend_usd": 1406.72,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1112"
+        },
+        "spend_usd": 1656.62,
+        "qualifying_outcomes": 392,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_99",
+        "detail": "Requested review using delivery_2004 as reference extract and assessing past campaign report benchmark."
+      },
+      {
+        "source_id": "delivery_2004",
+        "detail": "Reference extract used for reviewing past campaign performance and baseline benchmark suitability."
+      },
+      {
+        "source_id": "scope_1111",
+        "detail": "Eligible scope in Greater London with confirmed performance for ad_67 meeting all criteria."
+      }
+    ],
+    "rationale": "Delivery_2004 provides a usable baseline benchmark showing solid historical engagement in Greater London, confirming ad_67 as the superior variant for scope_1111. All available budget is allocated to ad_67 in scope_1111, satisfying the primary outcome objective while staying well within the stock-related cancellation rate limit."
+  }
+}

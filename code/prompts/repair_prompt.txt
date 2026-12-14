@@ -1,0 +1,8 @@
+Your previous JSON plan for case_id "{case_id}" failed deterministic validation with these exact errors:
+{errors_bulleted}
+
+Fix every error above and return ONLY the complete, corrected JSON object matching the exact 7-key schema.
+- Ensure `sum(allocation_usd) + unallocated_budget_usd == {budget_usd}`.
+- Ensure `decision_metrics_json` matches the deterministic ground truth values and statuses (`null` for pending/unavailable, `0` for confirmed zero).
+- Ensure every `source_id` in `evidence_refs_json` is in `valid_source_ids`.
+- Ensure `available_for_test_usd == unallocated_budget_usd` and `fits_budget == (available_for_test_usd >= estimated_cost_usd)` if `estimated_cost_usd` is present.

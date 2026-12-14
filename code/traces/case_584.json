@@ -1,0 +1,173 @@
+{
+  "case_id": "case_584",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "timestamp": "2026-12-12T19:39:16.360504+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 22718,
+  "output_tokens": 1743,
+  "total_tokens": 24461,
+  "latency_ms": 7493.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10896,
+      "output_tokens": 955,
+      "latency_ms": 5187.2,
+      "validation_errors": [
+        "evidence_refs_json[1] invalid or future source_id='outcome-report_3958'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 11822,
+      "output_tokens": 788,
+      "latency_ms": 2306.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_456",
+      "ad-limit_457",
+      "ad_156",
+      "ad_194",
+      "ad_195",
+      "ad_41",
+      "ad_42",
+      "ad_43",
+      "ad_44",
+      "ad_45",
+      "case_584",
+      "delivery_1882",
+      "delivery_1883",
+      "delivery_1884",
+      "outcome-report_3957",
+      "outcome-report_3959",
+      "outcome-report_3961",
+      "scope_1033",
+      "scope_1034",
+      "secondary-report_1951",
+      "secondary-report_1952",
+      "secondary-report_1953"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1033"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1034"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 45,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1033"
+        },
+        "spend_usd": 948.09,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1033"
+        },
+        "spend_usd": 948.09,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1034"
+        },
+        "spend_usd": 1007.38,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 18.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_584",
+        "detail": "Performance data confirms ad_42 as the superior creative for retained Fold8 switcher orders across both California and Texas scopes."
+      },
+      {
+        "source_id": "scope_1033",
+        "detail": "Scope 1033 allows for a maximum spend of 80 USD."
+      },
+      {
+        "source_id": "scope_1034",
+        "detail": "Scope 1034 allows for a maximum spend of 35 USD."
+      }
+    ],
+    "rationale": "Ad_42 significantly outperforms ad_41 in cost-per-outcome and maintains a return rate well within the 10% limit. We have allocated the maximum allowable budget to ad_42 in both eligible scopes to maximize retained switcher orders. The remaining budget is held unallocated as no other variants currently meet the performance threshold for additional investment."
+  }
+}

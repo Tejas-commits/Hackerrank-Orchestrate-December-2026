@@ -1,0 +1,186 @@
+{
+  "case_id": "case_128",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "timestamp": "2026-12-12T19:09:08.680799+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6216,
+  "output_tokens": 1356,
+  "total_tokens": 7572,
+  "latency_ms": 3472.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6216,
+      "output_tokens": 1356,
+      "latency_ms": 3472.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_128",
+      "ad_06",
+      "ad_07",
+      "ad_08",
+      "ad_09",
+      "ad_10",
+      "ad_11",
+      "ad_145",
+      "case_128",
+      "delivery_532",
+      "delivery_533",
+      "delivery_534",
+      "outcome-report_1120",
+      "outcome-report_1122",
+      "outcome-report_1124",
+      "scope_133",
+      "scope_134",
+      "secondary-report_621",
+      "secondary-report_622",
+      "secondary-report_624"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "spend_usd": 814.87,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 91,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "spend_usd": 814.87,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 154,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_134"
+        },
+        "spend_usd": 692.65,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 189,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_145",
+        "element": "ad copy opening line",
+        "reference": "Check holiday pickup availability for this Apple Watch before you order.",
+        "proposed_change": "Retain the opening line added in arm_02 (“Check holiday pickup availability for this Apple Watch before you order.”) for the upcoming flight in Twin Cities.",
+        "reason": "The A/B test shows that adding this pickup availability prompt increased qualifying outcomes from 91 to 154 and lowered cost per outcome from $8.95 to $5.29. However, the secondary metric (late gift fulfillment rate) is still pending settlement, so full rollout should wait until secondary confirmation.",
+        "source_id": "ab-test_128"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_128",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added opening line to caption: 'Check holiday pickup availability for this Apple Watch before you order.'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm 02 (ad_145) achieved 154 qualifying outcomes at $5.29 per outcome compared to 91 outcomes at $8.95 for control ad_09. Secondary metric (late gift fulfillment rate) is confirmed at 5.49% for control but pending for treatment."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_128",
+        "detail": "Review A/B report for net fulfilled featured Apple units and determine if creative edit can be applied in Twin Cities before the next flight."
+      },
+      {
+        "source_id": "ab-test_128",
+        "detail": "A/B test comparing control ad_09 and treatment ad_145 in Twin Cities (scope_133)."
+      },
+      {
+        "source_id": "scope_133",
+        "detail": "Twin Cities scope eligible for campaign spending up to $125.00."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_128) demonstrates that the creative edit introducing holiday pickup availability (ad_145) significantly increases qualifying outcomes and reduces cost per outcome in Twin Cities. However, because the secondary metric (late gift fulfillment rate) remains pending for the treatment arm, baseline allocation is maintained on control ad_09 until secondary settlement confirms compliance with the 6% limit."
+  }
+}

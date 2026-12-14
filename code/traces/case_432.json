@@ -1,0 +1,181 @@
+{
+  "case_id": "case_432",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "timestamp": "2026-12-12T19:27:06.586932+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 9087,
+  "output_tokens": 1170,
+  "total_tokens": 10257,
+  "latency_ms": 4619.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9087,
+      "output_tokens": 1170,
+      "latency_ms": 4619.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_112",
+      "ad_147",
+      "ad_148",
+      "ad_18",
+      "ad_19",
+      "ad_20",
+      "ad_21",
+      "ad_22",
+      "ad_23",
+      "case_432",
+      "delivery_1154",
+      "delivery_1155",
+      "delivery_1156",
+      "outcome-report_2410",
+      "outcome-report_2411",
+      "outcome-report_2414",
+      "scope_552",
+      "scope_553",
+      "secondary-report_1223",
+      "secondary-report_1224",
+      "secondary-report_1225"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_552"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_552"
+        },
+        "spend_usd": 342.35,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_552"
+        },
+        "spend_usd": 406.6,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_553"
+        },
+        "spend_usd": 171.2,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 17.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "video opening",
+        "reference": "00:00–00:01",
+        "proposed_change": "Replace the static purple shutter opening with a more direct visual hook showing the chocolate bar gift.",
+        "reason": "The current cohort for ad_21 has zero confirmed gift claims, suggesting the current opening fails to drive immediate conversion.",
+        "source_id": "case_432"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_21 (shutter opening)",
+          "B: Revised ad_21 (product-focused opening)"
+        ],
+        "varied": [
+          "video opening"
+        ],
+        "held_fixed": [
+          "CTA",
+          "copy",
+          "audience"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 68,
+        "fits_budget": true,
+        "decision_rule": "If B achieves a lower cost per confirmed gift claim than A, replace A with B."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_432",
+        "detail": "The current cohort for ad_21 in scope_552 has zero confirmed gift claims, triggering the recommendation for a creative test."
+      },
+      {
+        "source_id": "ad-limit_112",
+        "detail": "Confirmed spending limit for ad_23 in scope_552."
+      }
+    ],
+    "rationale": "Ad_21 is currently underperforming with zero confirmed gift claims in scope_552, necessitating a creative test to improve conversion. We are maintaining the baseline allocation for ad_23, which is performing reliably, while proposing a creative revision for ad_21 to test if a more direct product-focused opening improves outcomes."
+  }
+}

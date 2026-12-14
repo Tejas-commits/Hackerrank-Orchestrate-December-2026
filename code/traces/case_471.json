@@ -1,0 +1,170 @@
+{
+  "case_id": "case_471",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-16",
+  "timestamp": "2026-12-12T19:29:27.034170+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6930,
+  "output_tokens": 1063,
+  "total_tokens": 7993,
+  "latency_ms": 3076.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6930,
+      "output_tokens": 1063,
+      "latency_ms": 3076.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_471",
+      "ad_153",
+      "ad_32",
+      "ad_33",
+      "ad_34",
+      "ad_35",
+      "ad_36",
+      "case_471",
+      "delivery_561",
+      "delivery_562",
+      "delivery_563",
+      "outcome-report_1178",
+      "outcome-report_1180",
+      "outcome-report_1182",
+      "scope_152",
+      "scope_153",
+      "secondary-report_651",
+      "secondary-report_652",
+      "secondary-report_653"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "spend_usd": 981.6,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 9.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "spend_usd": 981.6,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_153"
+        },
+        "spend_usd": 834.4,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 9.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_471",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "media asset",
+          "offer",
+          "CTA label"
+        ],
+        "finding": "The treatment (ad_153) with the opening line 'Check your iPhone model before choosing a Stack Leatherette color' significantly outperformed the control (ad_33) in cost per outcome (5.33 USD vs 8.76 USD) while remaining within the return rate limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_471",
+        "detail": "A/B test comparing copy variations in Mumbai."
+      },
+      {
+        "source_id": "scope_152",
+        "detail": "Eligible scope for Mumbai campaign."
+      }
+    ],
+    "rationale": "The A/B test confirms that the creative edit in ad_153 is highly effective, achieving a lower cost per outcome of 5.33 USD compared to the control. We have allocated the full 150 USD budget to ad_153 in Mumbai as it meets all performance and return rate criteria. No further creative edits are required at this time as the winning variant is already identified."
+  }
+}

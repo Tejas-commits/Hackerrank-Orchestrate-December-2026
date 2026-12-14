@@ -1,0 +1,134 @@
+{
+  "case_id": "case_315",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "timestamp": "2026-12-12T19:19:09.124752+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 12765,
+  "output_tokens": 833,
+  "total_tokens": 13598,
+  "latency_ms": 2482.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 12765,
+      "output_tokens": 833,
+      "latency_ms": 2482.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_103",
+      "ad_117",
+      "ad_118",
+      "ad_119",
+      "ad_120",
+      "ad_121",
+      "ad_122",
+      "ad_181",
+      "ad_200",
+      "ad_201",
+      "case_315",
+      "delivery_1056",
+      "delivery_1057",
+      "outcome-report_2187",
+      "outcome-report_2189",
+      "scope_487",
+      "secondary-report_1125",
+      "secondary-report_1126"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "spend_usd": 85.12,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_487",
+          "max_spend_usd": 75.0
+        },
+        "spend_usd": 85.12,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_315",
+        "detail": "Client requested to commit the remaining $150 budget today to drive retained Soundgear Clips orders."
+      },
+      {
+        "source_id": "scope_487",
+        "detail": "Targeting California Instagram mobile shoppers with max spend capacity of $150."
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "High performing variant delivering a superior cost per retained outcome ($4.26) and satisfying the return rate threshold."
+      },
+      {
+        "source_id": "ad-limit_103",
+        "detail": "Active ad spending ceiling limits variant ad_118 to $75 max spend."
+      }
+    ],
+    "rationale": "All available remaining budget ($150) is allocated to ad_117 within scope_487, as it significantly outperforms ad_118 with a lower cost per retained order ($4.26 vs. $7.74) and easily satisfies the return rate limit. Variant ad_118 is capped at a maximum spend of $75 per ad-limit_103 and exhibits inferior primary efficiency, making full concentration on ad_117 the optimal strategy to maximize confirmed outcomes."
+  }
+}

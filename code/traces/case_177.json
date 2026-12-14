@@ -1,0 +1,130 @@
+{
+  "case_id": "case_177",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "timestamp": "2026-12-12T19:12:08.857146+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8596,
+  "output_tokens": 868,
+  "total_tokens": 9464,
+  "latency_ms": 2190.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8596,
+      "output_tokens": 868,
+      "latency_ms": 2190.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_89",
+      "ad_159",
+      "ad_50",
+      "ad_51",
+      "ad_52",
+      "ad_53",
+      "case_177",
+      "delivery_935",
+      "delivery_936",
+      "outcome-report_1909",
+      "outcome-report_1911",
+      "scope_408",
+      "secondary-report_1004",
+      "secondary-report_1005"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_408"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_408"
+        },
+        "spend_usd": 119.68,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "net_value",
+          "value": 452.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_408"
+        },
+        "spend_usd": 119.68,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "net_value",
+          "value": 218.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_177",
+        "detail": "Client requested to commit the last $125 today targeting net contribution from retained eligible playsets before the booking deadline."
+      },
+      {
+        "source_id": "scope_408",
+        "scope_id": "scope_408",
+        "detail": "Eligible scope for YouTube in-feed tablet ads targeting adult gift shoppers in the US Northeast and Midwest with a max spend of $125."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Proven top-performing ad variant with 22 confirmed qualifying outcomes (exceeding the requirement of at least 11 confirmed outcomes) and a confirmed net value of $452.32."
+      },
+      {
+        "source_id": "ad-limit_89",
+        "detail": "Ad limit restricting ad_51 to a max spend of $62.0, reinforcing the allocation of the remaining $125 to ad_50."
+      }
+    ],
+    "rationale": "We committed the final $125 budget to ad_50 on scope_408 because it successfully surpasses the requirement of at least 11 confirmed outcomes with 22 confirmed qualifying outcomes and delivers superior net value ($452.32) while staying well within the late gift delivery rate limit. Ad_51 remains capped by its ad spending limit and yields lower net returns, making ad_50 the optimal choice for maximizing net contribution before the deadline."
+  }
+}

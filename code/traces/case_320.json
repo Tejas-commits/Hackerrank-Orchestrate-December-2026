@@ -1,0 +1,194 @@
+{
+  "case_id": "case_320",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "timestamp": "2026-12-12T19:19:13.375190+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 13628,
+  "output_tokens": 1319,
+  "total_tokens": 14947,
+  "latency_ms": 3297.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 13628,
+      "output_tokens": 1319,
+      "latency_ms": 3297.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_538",
+      "ad-limit_539",
+      "ad_117",
+      "ad_118",
+      "ad_119",
+      "ad_120",
+      "ad_121",
+      "ad_122",
+      "ad_181",
+      "ad_200",
+      "ad_201",
+      "case_320",
+      "delivery_2410",
+      "delivery_2411",
+      "delivery_2412",
+      "outcome-report_5056",
+      "outcome-report_5058",
+      "outcome-report_5060",
+      "scope_1407",
+      "scope_1408",
+      "secondary-report_2421",
+      "secondary-report_2422",
+      "secondary-report_2423"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "allocation_usd": 55
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1408"
+        },
+        "allocation_usd": 85
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_121",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 14.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1408"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "element": "video opening",
+        "reference": "00:00–00:10",
+        "proposed_change": "Lead the opening shot with a clear demonstration of the ear fit while holding the travel/use case fixed.",
+        "reason": "Tests whether showing the ear fit immediately improves initial engagement and conversion while staying within compliance limits.",
+        "source_id": "ad_117"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_117 standard travel opening",
+          "B: ad_117 edited with ear fit featured in the first shot"
+        ],
+        "varied": [
+          "video opening shot"
+        ],
+        "held_fixed": [
+          "use case",
+          "audio track",
+          "CTA"
+        ],
+        "estimated_cost_usd": 40,
+        "available_for_test_usd": 10,
+        "fits_budget": false,
+        "decision_rule": "Do not affect today's spend as the test is awaiting approval and unallocated budget is insufficient to cover the estimated test cost."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_320",
+        "detail": "Campaign allocation split and creative question regarding ear fit."
+      },
+      {
+        "source_id": "ad-limit_538",
+        "detail": "Spend clearance limit for scope_1407 on ad_117."
+      },
+      {
+        "source_id": "ad-limit_539",
+        "detail": "Spend clearance limit for scope_1408 on ad_118."
+      }
+    ],
+    "rationale": "Split the $150 budget across the baseline approved placements ($55 for ad_117 in California and $85 for ad_118 in Florida), leaving $10 unallocated, adhering strictly to active ad spend limits and eligibility criteria. The proposed creative comparison addressing whether the first shot can show the ear fit while holding the use case fixed is currently awaiting approval and exceeds available unallocated funds, so it should not affect today's spend."
+  }
+}

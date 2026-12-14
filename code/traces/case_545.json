@@ -1,0 +1,160 @@
+{
+  "case_id": "case_545",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-14",
+  "timestamp": "2026-12-12T19:35:23.044770+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 9853,
+  "output_tokens": 1700,
+  "total_tokens": 11553,
+  "latency_ms": 5442.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4491,
+      "output_tokens": 864,
+      "latency_ms": 2424.8,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5362,
+      "output_tokens": 836,
+      "latency_ms": 3018.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_119",
+      "ad_100",
+      "ad_174",
+      "ad_97",
+      "ad_98",
+      "ad_99",
+      "case_545",
+      "delivery_1240",
+      "delivery_1241",
+      "outcome-report_2600",
+      "outcome-report_2601",
+      "scope_608",
+      "secondary-report_1309",
+      "secondary-report_1310"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_608"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_608"
+        },
+        "spend_usd": 118.68,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_608"
+        },
+        "spend_usd": 118.68,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_99",
+        "element": "creative_visual",
+        "reference": "media/puma/app-exclusive-drops-1080446293931056.jpg",
+        "proposed_change": "Test ad_99 against ad_98 to determine if the alternative creative improves conversion rate while maintaining uninstall rates below 10%.",
+        "reason": "ad_98 has reached its spend limit and confirmed 11 outcomes; ad_99 uses the same high-performing visual assets but different copy to test conversion lift.",
+        "source_id": "ad_99"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_98 (Current Performer)",
+          "B: ad_99 (Alternative Creative)"
+        ],
+        "varied": [
+          "creative_visual"
+        ],
+        "held_fixed": [
+          "scope_608",
+          "cta"
+        ],
+        "estimated_cost_usd": 65,
+        "available_for_test_usd": 65,
+        "fits_budget": true,
+        "decision_rule": "Test ad_99 against ad_98 to determine if the alternative creative improves conversion rate while maintaining uninstall rates below 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_119",
+        "detail": "Ad ad_98 is capped at $65 spend for this scope."
+      },
+      {
+        "source_id": "delivery_1241",
+        "detail": "Confirmed 11 outcomes for ad_98."
+      }
+    ],
+    "rationale": "Ad ad_98 has successfully met the 9-outcome threshold with a confirmed cost per outcome of $10.79 and a healthy uninstall rate. We are maintaining the $65 allocation for ad_98 due to the current spend limit, while leaving the remaining $65 unallocated to support a proposed A/B test between ad_98 and ad_99 to optimize creative performance."
+  }
+}

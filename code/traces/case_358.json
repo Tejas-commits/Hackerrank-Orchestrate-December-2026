@@ -1,0 +1,156 @@
+{
+  "case_id": "case_358",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "timestamp": "2026-12-12T19:22:04.541675+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10064,
+  "output_tokens": 1008,
+  "total_tokens": 11072,
+  "latency_ms": 2948.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10064,
+      "output_tokens": 1008,
+      "latency_ms": 2948.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_139",
+      "ad_140",
+      "ad_141",
+      "ad_142",
+      "ad_187",
+      "ad_202",
+      "ad_203",
+      "case_358",
+      "delivery_1089",
+      "delivery_1090",
+      "delivery_1091",
+      "outcome-report_2263",
+      "outcome-report_2265",
+      "outcome-report_2268",
+      "scope_509",
+      "scope_510",
+      "secondary-report_2520",
+      "secondary-report_2521"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "spend_usd": 496,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 78.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_509"
+        },
+        "spend_usd": 496,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 84.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_510"
+        },
+        "spend_usd": 496,
+        "qualifying_outcomes": 145,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 82,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_358",
+        "detail": "Campaign request to extend GitHub creative for developers in the Northeast meeting the 82% practice workspace quality floor."
+      },
+      {
+        "source_id": "scope_509",
+        "detail": "Eligible scope in US Northeast for YouTube in-feed mobile campaign."
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Ad variant meeting the 82% quality floor (84.44%) in scope_509, selected for the baseline allocation."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Ad variant failing the secondary metric threshold (78.16% < 82%) in scope_509 and thus ineligible for funding."
+      }
+    ],
+    "rationale": "Ad variant ad_140 is fully allocated to scope_509 as the only eligible creative meeting the 82% quality floor requirement (achieving 84.44%). Ad variant ad_139 fails the secondary metric threshold at 78.16% and is excluded. The entire USD 130 budget is allocated accordingly."
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "case_id": "case_569",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "timestamp": "2026-12-12T19:37:21.371034+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 8492,
+  "output_tokens": 691,
+  "total_tokens": 9183,
+  "latency_ms": 5209.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8492,
+      "output_tokens": 691,
+      "latency_ms": 5209.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_159",
+      "ad_50",
+      "ad_51",
+      "ad_52",
+      "ad_53",
+      "case_569",
+      "delivery_2454",
+      "delivery_2455",
+      "outcome-report_5144",
+      "outcome-report_5146",
+      "scope_1444",
+      "secondary-report_2465",
+      "secondary-report_2466"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1444"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1444"
+        },
+        "spend_usd": 921.05,
+        "qualifying_outcomes": 260,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1444"
+        },
+        "spend_usd": 921.05,
+        "qualifying_outcomes": 208,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_569",
+        "detail": "Contribution per unit is $18 for ad_50 and $25 for ad_51."
+      },
+      {
+        "source_id": "scope_1444",
+        "detail": "Eligible scope for Barnes & Noble campaign."
+      }
+    ],
+    "rationale": "Ad_50 has a higher historical volume of qualifying outcomes (260 vs 208) compared to ad_51. Despite ad_51 having a higher contribution per unit ($25 vs $18), the significantly higher conversion rate of ad_50 results in a superior projected net value for the $125 budget block. Therefore, the entire budget is allocated to ad_50 to maximize total retained units."
+  }
+}

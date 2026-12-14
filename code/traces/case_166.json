@@ -1,0 +1,175 @@
+{
+  "case_id": "case_166",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-07",
+  "timestamp": "2026-12-12T19:12:30.102621+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 11480,
+  "output_tokens": 1135,
+  "total_tokens": 12615,
+  "latency_ms": 3704.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 11480,
+      "output_tokens": 1135,
+      "latency_ms": 3704.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_166",
+      "ad_113",
+      "ad_114",
+      "ad_115",
+      "ad_116",
+      "ad_179",
+      "ad_180",
+      "ad_198",
+      "ad_199",
+      "case_166",
+      "delivery_669",
+      "delivery_670",
+      "delivery_671",
+      "outcome-report_1394",
+      "outcome-report_1396",
+      "outcome-report_1398",
+      "scope_223",
+      "scope_224",
+      "secondary-report_764",
+      "secondary-report_765",
+      "secondary-report_766"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_179",
+        "scope": {
+          "scope_id": "scope_223"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_223"
+        },
+        "spend_usd": 1050.3,
+        "qualifying_outcomes": 99,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_179",
+        "scope": {
+          "scope_id": "scope_223"
+        },
+        "spend_usd": 1050.3,
+        "qualifying_outcomes": 225,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_224"
+        },
+        "spend_usd": 892.71,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_179",
+        "element": "ad_copy",
+        "reference": "Run the required workflow before publishing your first project.",
+        "proposed_change": "Apply this specific instructional opening to all future creative variants targeting new builders.",
+        "reason": "The A/B test confirmed that explicitly instructing users to run the workflow before publishing significantly improved conversion efficiency (4.67 USD vs 10.61 USD) while maintaining verification quality.",
+        "source_id": "ab-test_166"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_166",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy opening line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "media asset",
+          "total spend"
+        ],
+        "finding": "Adding 'Run the required workflow before publishing your first project.' to the ad copy reduced cost per verified project by over 50%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_166",
+        "detail": "Confirmed that the instructional copy edit in ad_179 significantly outperformed the control ad_113."
+      }
+    ],
+    "rationale": "The campaign will continue to allocate the full budget to ad_179 in the Northeast, as the A/B test proved the instructional copy edit is highly effective at driving verified first published projects. We recommend standardizing this copy across all new builder creative to maintain the observed cost efficiency. No further testing is proposed at this time as the current variant meets all success criteria."
+  }
+}

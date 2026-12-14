@@ -1,0 +1,189 @@
+{
+  "case_id": "case_250",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-16",
+  "timestamp": "2026-12-12T19:16:04.974649+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6127,
+  "output_tokens": 1390,
+  "total_tokens": 7517,
+  "latency_ms": 3751.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6127,
+      "output_tokens": 1390,
+      "latency_ms": 3751.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_250",
+      "ad_160",
+      "ad_161",
+      "ad_54",
+      "ad_55",
+      "ad_56",
+      "ad_57",
+      "case_250",
+      "delivery_596",
+      "delivery_597",
+      "delivery_598",
+      "outcome-report_1248",
+      "outcome-report_1250",
+      "outcome-report_1252",
+      "scope_175",
+      "scope_176",
+      "secondary-report_688",
+      "secondary-report_689",
+      "secondary-report_690"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_161",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_161",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "spend_usd": 291.06,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "spend_usd": 291.06,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_176"
+        },
+        "spend_usd": 247.41,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_161",
+        "element": "ad copy opening line and CTA",
+        "reference": "See which team owns a charge before your next AI-spend review. / See Details",
+        "proposed_change": "Retain the winning opening hook 'See which team owns a charge before your next AI-spend review.' and 'See Details' CTA across active US Northeast placements.",
+        "reason": "A/B test ab-test_250 demonstrated that adding this specific opening line and updating the CTA to 'See Details' more than halved the cost per attended qualified demo from $8.82 to $3.88 while keeping no-show rates below the 20% limit.",
+        "source_id": "ab-test_250"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_250",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added opening line 'See which team owns a charge before your next AI-spend review.'",
+          "CTA changed from 'Learn More' to 'See Details'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "Total arm spend"
+        ],
+        "finding": "The treatment (ad_161) achieved a lower cost per attended qualified demo ($3.88 vs $8.82) compared to the control (ad_54), while maintaining a compliant no-show rate of 19.09%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_250",
+        "detail": "Client case context detailing the objective to claim and repeat the performance improvement from the single creative edit."
+      },
+      {
+        "source_id": "ab-test_250",
+        "detail": "A/B test comparing control ad_54 and treatment ad_161 in US Northeast scope_175."
+      },
+      {
+        "source_id": "ad_161",
+        "detail": "Winning ad variant featuring the revised opening copy and 'See Details' CTA."
+      },
+      {
+        "source_id": "scope_175",
+        "detail": "Eligible US Northeast scope for campaign placement."
+      }
+    ],
+    "rationale": "Allocate the full $130 budget to the winning creative variant ad_161 in the eligible US Northeast scope (scope_175). Based on verified A/B test results (ab-test_250), this creative edit successfully reduced the cost per attended qualified demo to $3.88 while meeting the secondary no-show rate limit."
+  }
+}

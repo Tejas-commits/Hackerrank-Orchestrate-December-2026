@@ -1,0 +1,196 @@
+{
+  "case_id": "case_570",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "timestamp": "2026-12-12T19:37:27.963189+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 23181,
+  "output_tokens": 2173,
+  "total_tokens": 25354,
+  "latency_ms": 10692.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 11029,
+      "output_tokens": 1201,
+      "latency_ms": 4914.3,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 12152,
+      "output_tokens": 972,
+      "latency_ms": 5778.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 4,
+    "valid_source_ids": [
+      "ad-limit_632",
+      "ad-limit_635",
+      "ad_12",
+      "ad_13",
+      "ad_14",
+      "ad_146",
+      "ad_15",
+      "ad_16",
+      "ad_17",
+      "ad_192",
+      "ad_193",
+      "case_570",
+      "delivery_2312",
+      "delivery_2313",
+      "delivery_2314",
+      "outcome-report_4857",
+      "outcome-report_4859",
+      "outcome-report_4861",
+      "scope_1335",
+      "scope_1336",
+      "secondary-report_2329",
+      "secondary-report_2330",
+      "secondary-report_2331",
+      "video-segment_460",
+      "video-segment_461",
+      "video-segment_462",
+      "video-segment_499"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1335"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1335"
+        },
+        "spend_usd": 732.08,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1335"
+        },
+        "spend_usd": 732.08,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_1336"
+        },
+        "spend_usd": 827.84,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "element": "ad_copy",
+        "reference": "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+        "proposed_change": "On a tight break? Skip the line: Order in the Starbucks app and schedule your pickup time at a participating store.",
+        "reason": "The current copy is functional but lacks urgency; adding 'Skip the line' emphasizes the primary benefit of the app-based pickup feature.",
+        "source_id": "ad-limit_632"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current copy (ad_12)",
+          "B: Proposed copy (ad_12 with 'Skip the line' edit)"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "scope_1335",
+          "cta"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test copy variation in Seattle scope if additional budget becomes available to determine if urgency-based messaging improves conversion."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_632",
+        "detail": "Confirmed caption-only placement for Seattle scope; prohibits video/image assets."
+      },
+      {
+        "source_id": "scope_1335",
+        "detail": "Targeting iPhone users in Seattle; primary scope for current campaign budget."
+      }
+    ],
+    "rationale": "Ad_12 is the only compliant asset for the caption-only Seattle placement, as ad_13 requires video assets which are prohibited by the placement note. Ad_12 meets the secondary metric limit and is the only eligible choice for this specific inventory. I have recommended a copy refinement to improve conversion for future testing."
+  }
+}

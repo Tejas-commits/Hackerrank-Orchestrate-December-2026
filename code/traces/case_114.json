@@ -1,0 +1,128 @@
+{
+  "case_id": "case_114",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "timestamp": "2026-12-12T19:08:09.911988+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8269,
+  "output_tokens": 787,
+  "total_tokens": 9056,
+  "latency_ms": 2260.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8269,
+      "output_tokens": 787,
+      "latency_ms": 2260.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_80",
+      "ad_170",
+      "ad_220",
+      "ad_221",
+      "ad_81",
+      "ad_82",
+      "ad_83",
+      "ad_84",
+      "case_114",
+      "delivery_880",
+      "delivery_881",
+      "outcome-report_1781",
+      "outcome-report_1783",
+      "scope_372",
+      "secondary-report_949",
+      "secondary-report_950"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_372"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_372"
+        },
+        "spend_usd": 114.08,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_372"
+        },
+        "spend_usd": 114.08,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_114",
+        "detail": "Client requested to commit the remaining USD 160 budget today for fulfilled first grocery orders under campaign_18."
+      },
+      {
+        "source_id": "ad-limit_80",
+        "source_type": "ad_limit",
+        "detail": "Ad ad_82 is capped at USD 80 max spend, while ad_81 has no such restriction and robust performance."
+      },
+      {
+        "source_id": "scope_372",
+        "detail": "Target scope in Atlanta on Instagram Reels meeting all performance and substitution limits."
+      }
+    ],
+    "rationale": "All USD 160 of remaining budget is allocated entirely to ad_81 within scope_372 because it achieves a superior confirmed cost per outcome ($5.43 vs $9.51 for ad_82) with 21 confirmed qualifying outcomes, easily satisfying the requirement of at least 10 confirmed outcomes. Ad_82 is restricted by an active ad spend limit of USD 80 (ad-limit_80) and lower efficiency. Both variants meet the secondary substitution rate limit of under 10%."
+  }
+}

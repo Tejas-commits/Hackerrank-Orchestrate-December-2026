@@ -1,0 +1,153 @@
+{
+  "case_id": "case_65",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "timestamp": "2026-12-12T19:06:06.010875+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 3811,
+  "output_tokens": 950,
+  "total_tokens": 4761,
+  "latency_ms": 2080.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 3811,
+      "output_tokens": 950,
+      "latency_ms": 2080.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_162",
+      "ad_163",
+      "ad_58",
+      "ad_59",
+      "ad_60",
+      "ad_61",
+      "ad_62",
+      "case_65",
+      "delivery_840",
+      "delivery_841",
+      "delivery_842",
+      "outcome-report_1686",
+      "outcome-report_1688",
+      "outcome-report_1691",
+      "scope_347",
+      "scope_348",
+      "secondary-report_909",
+      "secondary-report_910",
+      "secondary-report_911"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_347"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_347"
+        },
+        "spend_usd": 300.72,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_347"
+        },
+        "spend_usd": 300.72,
+        "qualifying_outcomes": 51,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_348"
+        },
+        "spend_usd": 300.72,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_65",
+        "detail": "The discrepancy between scheduled announcements and final results arises because workspaces only count once their first announcement is confirmed live on both assigned channels."
+      },
+      {
+        "source_id": "scope_347",
+        "detail": "Eligible target scope for the US Eastern/Pacific workspace campaign."
+      },
+      {
+        "source_id": "delivery_840",
+        "detail": "Funnel diagnostics tracking announcement scheduling events for ad_58 in scope_347."
+      }
+    ],
+    "rationale": "The discrepancy between scheduled announcements and final results occurs because announcements are initially scheduled but only count as a qualifying outcome once confirmed live on both channels. Ad variant ad_58 outperforms ad_61 in scope_347 with a lower cost per outcome ($4.36 vs $5.90) while meeting secondary failure rate limits. Therefore, the remaining $135 budget is allocated fully to ad_58 in scope_347."
+  }
+}

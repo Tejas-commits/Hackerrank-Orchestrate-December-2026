@@ -1,0 +1,222 @@
+{
+  "case_id": "case_305",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "timestamp": "2026-12-12T19:19:05.573016+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 7175,
+  "output_tokens": 1637,
+  "total_tokens": 8812,
+  "latency_ms": 3939.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7175,
+      "output_tokens": 1637,
+      "latency_ms": 3939.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_305",
+      "ad-limit_891",
+      "ad-limit_892",
+      "ad_01",
+      "ad_02",
+      "ad_03",
+      "ad_04",
+      "ad_05",
+      "ad_143",
+      "ad_144",
+      "ad_212",
+      "ad_213",
+      "case_305",
+      "delivery_2166",
+      "delivery_2167",
+      "delivery_2168",
+      "outcome-report_4554",
+      "outcome-report_5258",
+      "outcome-report_5259",
+      "scope_1229",
+      "scope_1230",
+      "secondary-report_2206",
+      "secondary-report_2207",
+      "secondary-report_2208"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_212",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 49,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_02",
+        "scope": {
+          "scope_id": "scope_1230"
+        },
+        "spend_usd": 818.65,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.1,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "element": "ad copy",
+        "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+        "proposed_change": "Refine the pre-request callout to highlight a direct model verification prompt while retaining the woman holding a power drill with a child playing nearby in family context.",
+        "reason": "Ad_213 outperformed ad_212 by achieving a lower cost per outcome ($14.07 vs $19.15) and meeting the secondary rejection rate limit under the safety framing.",
+        "source_id": "ab-test_305"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_305",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad variant presentation and copy framing between ad_213 and ad_212"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience",
+          "Placement",
+          "Delivery dates",
+          "Qualifying cohort",
+          "Offer and destination"
+        ],
+        "finding": "Arm_01 (ad_213) achieved a lower cost per confirmed outcome ($14.07 vs $19.15) and a lower secondary rejection rate (8.82% vs 9.80%), both meeting the 12% limit."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_213 (Current baseline copy and family context image)",
+          "B: ad_213 with refined direct model check wording"
+        ],
+        "varied": [
+          "Slight copy adjustment for model verification clarity"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Destination",
+          "CTA",
+          "Visual asset"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Deploy ad_213 fully for today's budget allocation and evaluate refined copy in subsequent cycles."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_305",
+        "detail": "Campaign context and wall-anchoring kit requirements for New York placement."
+      },
+      {
+        "source_id": "scope_1229",
+        "detail": "New York City mobile Google Display scope for adults 45-54."
+      },
+      {
+        "source_id": "ad_213",
+        "detail": "Winning ad variant using family context image and model check copy."
+      },
+      {
+        "source_id": "ad_212",
+        "detail": "Comparison ad variant using studio tip visual and general copy."
+      },
+      {
+        "source_id": "ab-test_305",
+        "detail": "Completed A/B test results comparing ad_213 and ad_212."
+      },
+      {
+        "source_id": "ad-limit_891",
+        "detail": "Trafficking handoff notes restricting the New York placement to approved assets."
+      }
+    ],
+    "rationale": "Following the signed trafficking handoff and completed A/B test results in ab-test_305, ad_213 is selected for full budget allocation in New York scope_1229 with a confirmed cost per outcome of $14.07. Each eligible kit request is counted once upon fulfillment confirmation. A follow-up test on the rollout-ready creative is proposed to further optimize model-verification messaging while keeping all other brand cues fixed."
+  }
+}

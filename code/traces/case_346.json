@@ -1,0 +1,160 @@
+{
+  "case_id": "case_346",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "timestamp": "2026-12-12T19:21:04.612595+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6150,
+  "output_tokens": 1169,
+  "total_tokens": 7319,
+  "latency_ms": 3043.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6150,
+      "output_tokens": 1169,
+      "latency_ms": 3043.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_752",
+      "ad-limit_754",
+      "ad_173",
+      "ad_218",
+      "ad_219",
+      "ad_92",
+      "ad_93",
+      "ad_94",
+      "ad_95",
+      "ad_96",
+      "case_346",
+      "delivery_1081",
+      "delivery_1082",
+      "delivery_1083",
+      "outcome-report_2244",
+      "outcome-report_2246",
+      "outcome-report_2249",
+      "scope_504",
+      "scope_505",
+      "secondary-report_1150",
+      "secondary-report_1151",
+      "secondary-report_1152"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_504"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_504"
+        },
+        "spend_usd": 899.19,
+        "qualifying_outcomes": 207,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_504"
+        },
+        "spend_usd": 899.19,
+        "qualifying_outcomes": 153,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_505"
+        },
+        "spend_usd": 899.19,
+        "qualifying_outcomes": 252,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_346",
+        "detail": "Evaluated net value for ad_92 and ad_93 reservations under scope_504 based on signed account finance terms, per-order incentive, and historical outcomes."
+      },
+      {
+        "source_id": "ad-limit_752",
+        "detail": "Signed account finance terms for ad_92 reservation providing $17.80 contribution per qualifying order before incentives."
+      },
+      {
+        "source_id": "ad-limit_754",
+        "detail": "Signed account finance terms for ad_93 reservation providing $27.85 contribution per qualifying order before incentives."
+      },
+      {
+        "source_id": "scope_504",
+        "detail": "Eligible scope in California meeting the secondary return rate limit."
+      }
+    ],
+    "rationale": "For ad_92 under scope_504, projected outcomes = floor(125 * (207 / 899.19)) = floor(28.77) = 28 orders. Net value = 28 * ($17.80 - $3.00) - $125 = 28 * $14.80 - $125 = $414.40 - $125 = $289.40. For ad_93 under scope_504, projected outcomes = floor(125 * (153 / 899.19)) = floor(21.26) = 21 orders. Net value = 21 * ($27.85 - $3.00) - $125 = 21 * $24.85 - $125 = $521.85 - $125 = $396.85. Both options meet the secondary return rate limits and offer positive net value, with ad_93 yielding the higher net value."
+  }
+}

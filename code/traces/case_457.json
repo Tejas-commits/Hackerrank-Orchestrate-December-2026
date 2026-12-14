@@ -1,0 +1,181 @@
+{
+  "case_id": "case_457",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "timestamp": "2026-12-12T19:29:10.835152+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6870,
+  "output_tokens": 1114,
+  "total_tokens": 7984,
+  "latency_ms": 5781.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6870,
+      "output_tokens": 1114,
+      "latency_ms": 5781.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_457",
+      "ad-limit_705",
+      "ad-limit_706",
+      "ad_167",
+      "ad_188",
+      "ad_71",
+      "ad_72",
+      "ad_73",
+      "ad_74",
+      "case_457",
+      "delivery_617",
+      "delivery_618",
+      "delivery_619",
+      "delivery_620",
+      "outcome-report_1290",
+      "outcome-report_1292",
+      "outcome-report_1294",
+      "outcome-report_1296",
+      "scope_189",
+      "scope_190",
+      "secondary-report_710",
+      "secondary-report_711",
+      "secondary-report_712",
+      "secondary-report_713"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_189"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_189"
+        },
+        "spend_usd": 352.23,
+        "qualifying_outcomes": 81,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_189"
+        },
+        "spend_usd": 352.23,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_190"
+        },
+        "spend_usd": 382.76,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_167",
+        "element": "visual",
+        "reference": "full image",
+        "proposed_change": "Crop to top 76% of height",
+        "reason": "Required for compliance with ad-limit_705 and ad-limit_706 for the next Nashik placement.",
+        "source_id": "ad-limit_705"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_457",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption opening"
+        ],
+        "held_fixed": [
+          "media",
+          "offer",
+          "CTA"
+        ],
+        "finding": "Adding the specific location callout in ad_167 significantly improved cost per outcome (4.35 USD vs 7.34 USD)."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_457",
+        "detail": "Performance comparison between ad_71 and ad_167."
+      },
+      {
+        "source_id": "ad-limit_705",
+        "detail": "Mandatory crop requirement for Nashik storefront artwork."
+      }
+    ],
+    "rationale": "Ad 167 is the clear performer for the Nashik scope, delivering a significantly lower cost per outcome compared to ad 71. We have allocated the full budget to ad 167, ensuring it is cropped to the top 76% of the original image to comply with the latest storefront artwork clearance requirements."
+  }
+}

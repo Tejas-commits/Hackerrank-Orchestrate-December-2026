@@ -1,0 +1,177 @@
+{
+  "case_id": "case_641",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "timestamp": "2026-12-12T19:43:30.461569+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 8300,
+  "output_tokens": 1055,
+  "total_tokens": 9355,
+  "latency_ms": 6956.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8300,
+      "output_tokens": 1055,
+      "latency_ms": 6956.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_641",
+      "ad_171",
+      "ad_172",
+      "ad_189",
+      "ad_190",
+      "ad_216",
+      "ad_217",
+      "ad_85",
+      "ad_86",
+      "ad_87",
+      "ad_88",
+      "ad_89",
+      "ad_90",
+      "ad_91",
+      "case_641",
+      "delivery_2479",
+      "delivery_2480",
+      "delivery_2481",
+      "outcome-report_5194",
+      "outcome-report_5196",
+      "outcome-report_5198",
+      "scope_1460",
+      "scope_1461",
+      "secondary-report_2490",
+      "secondary-report_2491",
+      "secondary-report_2492"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_190",
+        "scope": {
+          "scope_id": "scope_1460"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_190",
+        "scope": {
+          "scope_id": "scope_1460"
+        },
+        "spend_usd": 723.84,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1460"
+        },
+        "spend_usd": 723.84,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1461"
+        },
+        "spend_usd": 615.2,
+        "qualifying_outcomes": 264,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_641",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy language",
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "media asset",
+          "offer"
+        ],
+        "finding": "The Telugu language ad (ad_190) significantly outperformed the English control (ad_85), reducing cost per outcome from USD 6.46 to USD 3.23."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_641",
+        "detail": "Confirmed performance lift for Telugu language creative in Hyderabad."
+      },
+      {
+        "source_id": "scope_1460",
+        "detail": "Target scope for Hyderabad new app shoppers."
+      }
+    ],
+    "rationale": "The A/B test confirms that the Telugu-language creative (ad_190) is twice as efficient as the English control in Hyderabad, achieving a cost per outcome of USD 3.23. Given the strong performance and the objective to maximize outcomes within the budget, the full allocation is directed to ad_190. No further testing is required at this time as the language variable has been validated."
+  }
+}

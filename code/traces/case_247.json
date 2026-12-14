@@ -1,0 +1,157 @@
+{
+  "case_id": "case_247",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "timestamp": "2026-12-12T19:16:04.035933+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5279,
+  "output_tokens": 1074,
+  "total_tokens": 6353,
+  "latency_ms": 2921.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5279,
+      "output_tokens": 1074,
+      "latency_ms": 2921.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_731",
+      "ad-limit_733",
+      "ad_131",
+      "ad_132",
+      "ad_133",
+      "ad_134",
+      "ad_184",
+      "case_247",
+      "delivery_1000",
+      "delivery_1001",
+      "delivery_1002",
+      "outcome-report_2056",
+      "outcome-report_2058",
+      "outcome-report_2061",
+      "scope_451",
+      "scope_452",
+      "secondary-report_1069",
+      "secondary-report_1070",
+      "secondary-report_1071"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "allocation_usd": 53
+      }
+    ],
+    "unallocated_budget_usd": 67,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 140,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "confirmed_other_outcomes",
+          "value": 98,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_452"
+        },
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 175,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_247",
+        "detail": "Campaign request to reserve one Texas placement block for LinkedIn Campaign Manager exercise under budget USD 120."
+      },
+      {
+        "source_id": "ad-limit_731",
+        "detail": "Signed indivisible booking for ad_131 in scope_451 totaling USD 53."
+      },
+      {
+        "source_id": "ad-limit_733",
+        "detail": "Signed indivisible booking for ad_132 in scope_451 totaling USD 107."
+      },
+      {
+        "source_id": "scope_451",
+        "detail": "Eligible scope for Texas with max spend USD 120."
+      }
+    ],
+    "rationale": "We evaluated the two signed placement blocks available for Texas (scope_451). Ad block ad_131 costs USD 53 (yielding projected outcomes = 53 / 590.1 * 140 = 12 rounded down) and meets the secondary failure rate limit (7.92% <= 10%). Ad block ad_132 costs USD 107 (yielding projected outcomes = 107 / 590.1 * 98 = 17 rounded down) but consumes nearly the entire budget and yields fewer projected outcomes per dollar than ad_131. Reserving ad_131 maximizes efficiency under our USD 120 budget constraint, leaving USD 67 unallocated."
+  }
+}

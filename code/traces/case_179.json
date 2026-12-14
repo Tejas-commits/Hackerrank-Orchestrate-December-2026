@@ -1,0 +1,161 @@
+{
+  "case_id": "case_179",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-20",
+  "timestamp": "2026-12-12T19:12:11.563458+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5725,
+  "output_tokens": 1013,
+  "total_tokens": 6738,
+  "latency_ms": 2702.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5725,
+      "output_tokens": 1013,
+      "latency_ms": 2702.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_06",
+      "ad_07",
+      "ad_08",
+      "ad_09",
+      "ad_10",
+      "ad_11",
+      "ad_145",
+      "case_179",
+      "delivery_937",
+      "delivery_938",
+      "delivery_939",
+      "outcome-report_1913",
+      "outcome-report_1915",
+      "outcome-report_1917",
+      "scope_409",
+      "scope_410",
+      "secondary-report_1006",
+      "secondary-report_1007",
+      "secondary-report_1008"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_409"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_409"
+        },
+        "spend_usd": 870.39,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 198,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_409"
+        },
+        "spend_usd": 870.39,
+        "qualifying_outcomes": 153,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 153,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_410"
+        },
+        "spend_usd": 1088.01,
+        "qualifying_outcomes": 252,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 252,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_179",
+        "detail": "Campaign optimization for net fulfilled featured Apple units under a 6% late gift fulfillment rate cap."
+      },
+      {
+        "source_id": "scope_409",
+        "detail": "Eligible scope in Twin Cities for mobile iOS Google Display."
+      },
+      {
+        "source_id": "scope_410",
+        "detail": "Ineligible scope in Chicago due to platform/audience restrictions."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Apple Watch Series 12 ad variant delivering 198 confirmed outcomes in scope_409 while meeting the <= 6% secondary limit."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "AirPods Max 2 ad variant delivering 153 confirmed outcomes in scope_409."
+      }
+    ],
+    "rationale": "To maximize net fulfilled featured Apple units while respecting the 6% late gift fulfillment rate cap, the $125 budget is fully allocated to ad variant ad_09 within eligible scope scope_409. Variant ad_09 outperforms ad_11 in confirmed outcomes (198 vs 153) while maintaining compliance with the secondary limit (exactly at the 6% limit)."
+  }
+}

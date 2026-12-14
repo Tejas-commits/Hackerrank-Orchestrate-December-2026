@@ -1,0 +1,158 @@
+{
+  "case_id": "case_235",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "timestamp": "2026-12-12T19:15:07.059230+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5858,
+  "output_tokens": 1027,
+  "total_tokens": 6885,
+  "latency_ms": 2447.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5858,
+      "output_tokens": 1027,
+      "latency_ms": 2447.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_94",
+      "ad_160",
+      "ad_161",
+      "ad_54",
+      "ad_55",
+      "ad_56",
+      "ad_57",
+      "case_235",
+      "delivery_986",
+      "delivery_987",
+      "delivery_988",
+      "outcome-report_2025",
+      "outcome-report_2026",
+      "outcome-report_2029",
+      "scope_442",
+      "scope_443",
+      "secondary-report_1055",
+      "secondary-report_1056",
+      "secondary-report_1057"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_442"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_442"
+        },
+        "spend_usd": 415.25,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_442"
+        },
+        "spend_usd": 493.1,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_443"
+        },
+        "spend_usd": 207.6,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "element": "ad_copy",
+        "reference": "Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+        "proposed_change": "Revise the headline and framing to focus more directly on cost ownership visibility for token spend management before initiating a follow-up test.",
+        "reason": "Account note specifies recommending a follow-up creative test for ad_54 only if the current cohort has a settled count of zero.",
+        "source_id": "case_235"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_235",
+        "detail": "Account note specifying follow-up creative test conditions for ad_54 when settled count is zero."
+      },
+      {
+        "source_id": "ad-limit_94",
+        "detail": "Approved spending limit and allocation rules for scope_442."
+      }
+    ],
+    "rationale": "Maintain the baseline allocation of USD 65 for ad_55 on scope_442 while keeping the remaining USD 65 unallocated. Because ad_54 currently has a pending outcome count and settled count of zero under scope_442, we outline a creative revision and conditional follow-up test as requested by the account note."
+  }
+}

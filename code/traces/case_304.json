@@ -1,0 +1,195 @@
+{
+  "case_id": "case_304",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "timestamp": "2026-12-12T19:19:05.193018+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 12960,
+  "output_tokens": 2599,
+  "total_tokens": 15559,
+  "latency_ms": 6628.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5873,
+      "output_tokens": 1315,
+      "latency_ms": 3440.1,
+      "validation_errors": [
+        "Allocated pair ('ad_182', 'scope_1227') has no eligible historical delivery in this case."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7087,
+      "output_tokens": 1284,
+      "latency_ms": 3188.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_123",
+      "ad_124",
+      "ad_125",
+      "ad_126",
+      "ad_182",
+      "case_304",
+      "delivery_2163",
+      "delivery_2164",
+      "delivery_2165",
+      "outcome-report_4544",
+      "outcome-report_4546",
+      "outcome-report_4548",
+      "scope_1227",
+      "scope_1228",
+      "secondary-report_2203",
+      "secondary-report_2204",
+      "secondary-report_2205"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1227"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1227"
+        },
+        "spend_usd": 395.22,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "net_value",
+          "value": 3132.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1227"
+        },
+        "spend_usd": 395.22,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "net_value",
+          "value": 3132.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_126",
+        "scope": {
+          "scope_id": "scope_1228"
+        },
+        "spend_usd": 426.72,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "net_value",
+          "value": 4613.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "element": "ad_copy",
+        "reference": "Looking for the open-ear option? Check availability for Bose Sport Open Earbuds in the Coastal Collection.",
+        "proposed_change": "Lead with actual SKU availability metrics and inventory counts at the very beginning of the copy before mentioning the broader Coastal Collection.",
+        "reason": "Putting SKU availability upfront directly addresses customer search intent and inventory prioritization requirements.",
+        "source_id": "ad_123"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard collection-first ad copy (ad_123)",
+          "B: SKU availability-first ad copy (ad_182)"
+        ],
+        "varied": [
+          "ad_copy opening focus on SKU availability"
+        ],
+        "held_fixed": [
+          "media asset",
+          "CTA",
+          "target scope_1227"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "If placing SKU availability first increases net value and keeps returns below 8%, adopt availability-first framing."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_304",
+        "detail": "Campaign context regarding Bose Coastal Collection in New York and Massachusetts with return rate limitations."
+      },
+      {
+        "source_id": "scope_1227",
+        "detail": "Eligible scope for New York with max spend of USD 155.0."
+      },
+      {
+        "source_id": "scope_1228",
+        "detail": "Ineligible scope for Massachusetts."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Eligible historical ad variant for scope_1227 with confirmed performance."
+      }
+    ],
+    "rationale": "Funded eligible ad variant ad_123 in scope_1227 (New York) up to the full budget limit of USD 155.0, complying with historical eligibility rules. Ad variant ad_182 lacks historical delivery in this scope and cannot be funded directly without testing. Massachusetts scope_1228 remains ineligible."
+  }
+}

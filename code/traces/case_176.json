@@ -1,0 +1,167 @@
+{
+  "case_id": "case_176",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-28",
+  "timestamp": "2026-12-12T19:13:04.462801+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10675,
+  "output_tokens": 1123,
+  "total_tokens": 11798,
+  "latency_ms": 3051.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10675,
+      "output_tokens": 1123,
+      "latency_ms": 3051.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_156",
+      "ad_194",
+      "ad_195",
+      "ad_41",
+      "ad_42",
+      "ad_43",
+      "ad_44",
+      "ad_45",
+      "case_176",
+      "delivery_2061",
+      "delivery_2062",
+      "delivery_2063",
+      "outcome-report_4331",
+      "outcome-report_4333",
+      "outcome-report_4335",
+      "scope_1154",
+      "scope_1155",
+      "secondary-report_2116",
+      "secondary-report_2117",
+      "secondary-report_2118"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1155"
+        },
+        "spend_usd": 1419.6,
+        "qualifying_outcomes": 325,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "element": "visual overlay",
+        "reference": "00:07–00:10",
+        "proposed_change": "Incorporate a glowing messaging bubble indicator inspired by Google Pixel peer creative ad_44 to emphasize seamless messaging transitions.",
+        "reason": "Peer creative ad_44 successfully uses glowing chat bubble overlays to highlight inner-circle connectivity, which can be adapted to reinforce RCS messaging value propositions.",
+        "source_id": "ad_44"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_176",
+        "detail": "Review requested using delivery_2064 as reference extract, evaluating Google Pixel engagement target ideas and retained switcher orders."
+      },
+      {
+        "source_id": "scope_1154",
+        "detail": "Eligible California mobile audience scope for Samsung Galaxy Z Fold8 switchers."
+      },
+      {
+        "source_id": "scope_1155",
+        "detail": "Ineligible Texas scope, excluded from current budget allocation."
+      },
+      {
+        "source_id": "ad_44",
+        "detail": "Google Pixel peer creative demonstrating a glowing messaging bubble overlay ('You're glowing') for messaging features."
+      }
+    ],
+    "rationale": "Allocated the full USD 160 budget to ad_41 within California scope_1154, as it achieves a superior confirmed cost per outcome ($6.18) while safely meeting the secondary return rate limit. Texas scope_1155 remains ineligible for allocation. Inspired by Google Pixel peer creative ad_44, a creative recommendation is provided to test glowing messaging bubble overlays for future messaging tests."
+  }
+}

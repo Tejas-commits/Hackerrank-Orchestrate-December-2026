@@ -1,0 +1,160 @@
+{
+  "case_id": "case_591",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "timestamp": "2026-12-12T19:39:19.943235+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6269,
+  "output_tokens": 804,
+  "total_tokens": 7073,
+  "latency_ms": 2751.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6269,
+      "output_tokens": 804,
+      "latency_ms": 2751.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_464",
+      "ad-limit_465",
+      "ad_123",
+      "ad_124",
+      "ad_125",
+      "ad_126",
+      "ad_182",
+      "case_591",
+      "delivery_1890",
+      "delivery_1891",
+      "delivery_1892",
+      "outcome-report_3975",
+      "outcome-report_3977",
+      "outcome-report_3979",
+      "scope_1039",
+      "scope_1040",
+      "secondary-report_1959",
+      "secondary-report_1960",
+      "secondary-report_1961"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1039"
+        },
+        "allocation_usd": 77
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1040"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 43,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1039"
+        },
+        "spend_usd": 1281.28,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "net_value",
+          "value": 3338.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1039"
+        },
+        "spend_usd": 1281.28,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 6110.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1040"
+        },
+        "spend_usd": 1361.36,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "net_value",
+          "value": 1872.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad_124",
+        "detail": "Video creative ad_124 consistently outperforms ad_123 in net value and return rate metrics across scope_1039."
+      },
+      {
+        "source_id": "scope_1039",
+        "detail": "Max spend limit of 77 USD reached for ad_124 in New York."
+      },
+      {
+        "source_id": "scope_1040",
+        "detail": "Max spend limit of 35 USD reached for ad_124 in Massachusetts."
+      }
+    ],
+    "rationale": "Ad variant ad_124 is the top performer for net contribution and maintains a healthy return rate below the 8% threshold. We have allocated the maximum allowable budget to ad_124 in both New York and Massachusetts scopes as per the performance data. The remaining budget is held unallocated as no other eligible variants currently meet the performance criteria for additional scaling."
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "case_id": "case_479",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-17",
+  "timestamp": "2026-12-12T19:31:05.205097+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 13701,
+  "output_tokens": 1223,
+  "total_tokens": 14924,
+  "latency_ms": 3426.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 13701,
+      "output_tokens": 1223,
+      "latency_ms": 3426.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_479",
+      "ad_117",
+      "ad_118",
+      "ad_119",
+      "ad_120",
+      "ad_121",
+      "ad_122",
+      "ad_181",
+      "ad_200",
+      "ad_201",
+      "case_479",
+      "delivery_675",
+      "delivery_676",
+      "delivery_677",
+      "outcome-report_1406",
+      "outcome-report_1408",
+      "outcome-report_1410",
+      "scope_227",
+      "scope_228",
+      "secondary-report_770",
+      "secondary-report_771",
+      "secondary-report_772"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_227"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_227"
+        },
+        "spend_usd": 1109.88,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 9.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_227"
+        },
+        "spend_usd": 1109.88,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_228"
+        },
+        "spend_usd": 943.38,
+        "qualifying_outcomes": 234,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_181",
+        "element": "ad copy",
+        "reference": "See how the clip sits around your ear before choosing a pair.",
+        "proposed_change": "Maintain the current winning copy variant (ad_181) as it significantly outperformed the control in cost per outcome.",
+        "reason": "The A/B test confirmed that the copy focusing on the fit ('See how the clip sits...') resulted in a lower cost per outcome ($5.87 vs $10.28) while maintaining a return rate below the 10% limit.",
+        "source_id": "ab-test_479"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_479",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "media asset",
+          "CTA",
+          "audience",
+          "platform"
+        ],
+        "finding": "The treatment (ad_181) with the opening line 'See how the clip sits around your ear before choosing a pair.' significantly outperformed the control (ad_117) in cost per outcome ($5.87 vs $10.28)."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_479",
+        "detail": "A/B test comparing ad copy opening lines for Soundgear Clips in California."
+      },
+      {
+        "source_id": "scope_227",
+        "detail": "California scope for Instagram feed mobile iOS."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_479) clearly demonstrates that ad_181 is the superior creative, achieving a significantly lower cost per outcome while remaining well within the return rate limit. We are allocating the full budget to ad_181 in California to maximize performance. No further testing is required at this time as the current creative is highly effective."
+  }
+}

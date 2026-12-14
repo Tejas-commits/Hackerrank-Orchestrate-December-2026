@@ -1,0 +1,125 @@
+{
+  "case_id": "case_227",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "timestamp": "2026-12-12T19:14:13.860499+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5412,
+  "output_tokens": 732,
+  "total_tokens": 6144,
+  "latency_ms": 2102.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5412,
+      "output_tokens": 732,
+      "latency_ms": 2102.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_92",
+      "ad_123",
+      "ad_124",
+      "ad_125",
+      "ad_126",
+      "ad_182",
+      "case_227",
+      "delivery_975",
+      "delivery_976",
+      "outcome-report_1999",
+      "outcome-report_2000",
+      "scope_435",
+      "secondary-report_1044",
+      "secondary-report_1045"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_435"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_435"
+        },
+        "spend_usd": 94.21,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_435"
+        },
+        "spend_usd": 94.21,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "net_value",
+          "value": 409.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_227",
+        "detail": "Requests committing the final budget while requiring confirmed outcomes and adhering to return limits."
+      },
+      {
+        "source_id": "ad-limit_92",
+        "detail": "Establishes the approved ceiling of USD 77.0 for ad_124 under scope_435."
+      },
+      {
+        "source_id": "scope_435",
+        "detail": "Target scope for New York Bose shoppers interested in the Coastal Collection."
+      }
+    ],
+    "rationale": "We allocate the maximum permitted USD 77.0 to ad_124, which has confirmed positive net value and 12 qualifying outcomes, well exceeding the requirement of at least 10 confirmed outcomes. Ad_123 is left unfunded due to a pending primary status. The remaining USD 78.0 is kept unallocated to respect the active ad spend ceiling limit."
+  }
+}

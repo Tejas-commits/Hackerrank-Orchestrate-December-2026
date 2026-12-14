@@ -1,0 +1,187 @@
+{
+  "case_id": "case_347",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-07",
+  "timestamp": "2026-12-12T19:21:07.930522+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6274,
+  "output_tokens": 1239,
+  "total_tokens": 7513,
+  "latency_ms": 3553.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6274,
+      "output_tokens": 1239,
+      "latency_ms": 3553.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_347",
+      "ad_154",
+      "ad_155",
+      "ad_214",
+      "ad_215",
+      "ad_37",
+      "ad_38",
+      "ad_39",
+      "ad_40",
+      "case_347",
+      "delivery_570",
+      "delivery_571",
+      "delivery_572",
+      "outcome-report_1196",
+      "outcome-report_1198",
+      "outcome-report_1200",
+      "scope_158",
+      "scope_159",
+      "secondary-report_661",
+      "secondary-report_662",
+      "secondary-report_663"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_155",
+        "scope": {
+          "scope_id": "scope_158"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_155",
+        "scope": {
+          "scope_id": "scope_158"
+        },
+        "spend_usd": 475.92,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_158"
+        },
+        "spend_usd": 475.92,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_159"
+        },
+        "spend_usd": 404.52,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_155",
+        "element": "headline copy",
+        "reference": "Check whether your Android model qualifies before starting an estimate.\nSave on a new iPhone 18 Pro by trading in your Android phone.",
+        "proposed_change": "Maintain the qualification qualifying opener while testing CTA refinement back to 'Check trade-in value' vs 'Learn More'.",
+        "reason": "The creative edit successfully lowered cost per completed eligible trade-in estimate to $3.17 while maintaining invalid estimate rates below 6.8%.",
+        "source_id": "ab-test_347"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_347",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption opening line",
+          "CTA button"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "Adding the qualifying opener and changing the CTA to 'Learn More' (ad_155) reduced cost per outcome from $7.21 to $3.17 while keeping invalid estimate rates within limits."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_347",
+        "detail": "Campaign context regarding the creative edit improvement for first completed eligible trade-in estimates."
+      },
+      {
+        "source_id": "ab-test_347",
+        "detail": "A/B test confirming ad_155 outperforms ad_37 in California."
+      },
+      {
+        "source_id": "scope_158",
+        "detail": "Eligible scope in California for Google Display."
+      }
+    ],
+    "rationale": "The account team can claim that adding a qualifying opening line and updating the CTA reduced the cost per completed trade-in estimate to $3.17 in California. This winning creative variant (ad_155) is fully allocated in scope_158. Future iterations can repeat this framing across eligible regional expansions."
+  }
+}

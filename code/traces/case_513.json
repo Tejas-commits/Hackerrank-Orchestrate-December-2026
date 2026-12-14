@@ -1,0 +1,192 @@
+{
+  "case_id": "case_513",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "timestamp": "2026-12-12T19:33:16.130937+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 13885,
+  "output_tokens": 2285,
+  "total_tokens": 16170,
+  "latency_ms": 7884.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6361,
+      "output_tokens": 1243,
+      "latency_ms": 4806.8,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7524,
+      "output_tokens": 1042,
+      "latency_ms": 3077.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_656",
+      "ad-limit_659",
+      "ad_101",
+      "ad_102",
+      "ad_103",
+      "ad_104",
+      "ad_105",
+      "ad_106",
+      "ad_175",
+      "ad_176",
+      "case_513",
+      "delivery_2295",
+      "delivery_2296",
+      "delivery_2297",
+      "outcome-report_4821",
+      "outcome-report_4823",
+      "outcome-report_4825",
+      "scope_1323",
+      "scope_1324",
+      "secondary-report_2314",
+      "secondary-report_2316",
+      "secondary-report_2499"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "spend_usd": 736.08,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 8.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "spend_usd": 736.08,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_106",
+        "scope": {
+          "scope_id": "scope_1324"
+        },
+        "spend_usd": 874.14,
+        "qualifying_outcomes": 174,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "product card imagery",
+        "reference": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "proposed_change": "Combine the matcha and oolong product visuals into a single composite card showing both matcha presentations.",
+        "reason": "Current ad limits (ad-limit_656, ad-limit_659) explicitly block single-serve oolong artwork and require both matcha presentations to be shown together for the LA pickup slot.",
+        "source_id": "ad-limit_656"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_102 (Da Hong Pao focus)",
+          "B: New composite creative (Matcha + Oolong)"
+        ],
+        "varied": [
+          "visual composition"
+        ],
+        "held_fixed": [
+          "copy",
+          "cta",
+          "audience"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test composite creative against ad_102 once new assets are available to ensure compliance with pickup card requirements."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_656",
+        "detail": "Requirement to show both matcha presentations together; single-serve oolong artwork is excluded."
+      },
+      {
+        "source_id": "ad-limit_659",
+        "detail": "Cross-check unit against placement sign-off; single-serve oolong artwork is excluded."
+      }
+    ],
+    "rationale": "Ad_102 is the only eligible creative for the Los Angeles scope that meets the secondary cancellation rate limit of 8%. Ad_101 is excluded due to failing the cancellation rate threshold, and ad_106 is ineligible for this scope. I have allocated the full budget to ad_102 while advising the designer to create a composite image that includes both matcha presentations to satisfy the current pickup card placement requirements."
+  }
+}

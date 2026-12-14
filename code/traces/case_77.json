@@ -1,0 +1,185 @@
+{
+  "case_id": "case_77",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "timestamp": "2026-12-12T19:06:15.109481+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5595,
+  "output_tokens": 1320,
+  "total_tokens": 6915,
+  "latency_ms": 2815.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5595,
+      "output_tokens": 1320,
+      "latency_ms": 2815.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_77",
+      "ad_157",
+      "ad_158",
+      "ad_46",
+      "ad_47",
+      "ad_48",
+      "ad_49",
+      "case_77",
+      "delivery_584",
+      "delivery_585",
+      "delivery_586",
+      "outcome-report_1224",
+      "outcome-report_1226",
+      "outcome-report_1228",
+      "scope_167",
+      "scope_168",
+      "secondary-report_675",
+      "secondary-report_676",
+      "secondary-report_677"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_158",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_158",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "spend_usd": 720.12,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "spend_usd": 720.12,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_168"
+        },
+        "spend_usd": 612.12,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_158",
+        "element": "ad copy and CTA",
+        "reference": "Ad caption opening line and CTA button",
+        "proposed_change": "Retain the added opening line 'Start here if you are planning AI factory infrastructure.' and the updated CTA 'See Details'.",
+        "reason": "The creative edit successfully lowered the cost per unique confirmed AI factory guide download from $9.23 (control ad_46) to $4.45 (treatment ad_158).",
+        "source_id": "ab-test_77"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_77",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy ('Start here if you are planning AI factory infrastructure.')",
+          "CTA changed from 'Learn more' to 'See Details'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "Total arm spend"
+        ],
+        "finding": "Adding the intent-driven opening line and changing the CTA to 'See Details' more than halved the cost per unique confirmed AI factory guide download from $9.23 to $4.45 while keeping the failed guide delivery rate within the acceptable limit (7.14%)."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_77",
+        "detail": "Client request regarding crediting the creative edit for unique confirmed AI factory guide downloads."
+      },
+      {
+        "source_id": "ab-test_77",
+        "detail": "A/B test comparison showing the performance improvement of ad_158 over control ad_46."
+      },
+      {
+        "source_id": "scope_167",
+        "detail": "Eligible target scope for the campaign in the Northeast US."
+      }
+    ],
+    "rationale": "Based on the verified A/B test results from ab-test_77, adding the introductory framing line 'Start here if you are planning AI factory infrastructure.' and updating the CTA to 'See Details' successfully reduced the cost per unique confirmed AI factory guide download to $4.45. We allocate the full $120 budget to the winning variant ad_158 in scope_167, as secondary delivery failure rates remain well below the 8% limit."
+  }
+}

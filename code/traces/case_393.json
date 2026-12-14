@@ -1,0 +1,176 @@
+{
+  "case_id": "case_393",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "timestamp": "2026-12-12T19:23:17.201615+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6858,
+  "output_tokens": 1112,
+  "total_tokens": 7970,
+  "latency_ms": 3256.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6858,
+      "output_tokens": 1112,
+      "latency_ms": 3256.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_393",
+      "ad_01",
+      "ad_02",
+      "ad_03",
+      "ad_04",
+      "ad_05",
+      "ad_143",
+      "ad_144",
+      "ad_212",
+      "ad_213",
+      "case_393",
+      "delivery_526",
+      "delivery_527",
+      "delivery_528",
+      "outcome-report_1108",
+      "outcome-report_1110",
+      "outcome-report_1112",
+      "scope_129",
+      "scope_130",
+      "secondary-report_615",
+      "secondary-report_616",
+      "secondary-report_617"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_144",
+        "scope": {
+          "scope_id": "scope_129"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_129"
+        },
+        "spend_usd": 464.45,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_144",
+        "scope": {
+          "scope_id": "scope_129"
+        },
+        "spend_usd": 464.45,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_130"
+        },
+        "spend_usd": 394.8,
+        "qualifying_outcomes": 155,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_144",
+        "element": "ad_copy",
+        "reference": "Check your dresser model before requesting the free anchoring kit.",
+        "proposed_change": "Maintain this opening line for all future creative iterations.",
+        "reason": "The addition of this instructional opening line significantly improved conversion efficiency by filtering for relevant users, reducing cost per outcome from 7.74 USD to 3.57 USD.",
+        "source_id": "ab-test_393"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_393",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line in ad copy",
+          "CTA button"
+        ],
+        "held_fixed": [
+          "media asset",
+          "audience",
+          "platform"
+        ],
+        "finding": "Adding an instructional opening line and changing the CTA to 'See Details' reduced cost per outcome by over 50%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_393",
+        "detail": "Confirmed that ad_144 outperformed ad_01 in NYC by providing clearer instructions upfront."
+      }
+    ],
+    "rationale": "The campaign successfully identified that adding an instructional opening line to the ad copy significantly improves conversion efficiency. We are allocating the full budget to ad_144 in the NYC scope, as it is the proven high-performer. No further testing is required at this time as the current strategy is meeting all success criteria."
+  }
+}

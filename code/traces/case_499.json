@@ -1,0 +1,126 @@
+{
+  "case_id": "case_499",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "timestamp": "2026-12-12T19:32:03.766409+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 10426,
+  "output_tokens": 581,
+  "total_tokens": 11007,
+  "latency_ms": 2683.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10426,
+      "output_tokens": 581,
+      "latency_ms": 2683.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_393",
+      "ad-limit_395",
+      "ad_156",
+      "ad_194",
+      "ad_195",
+      "ad_41",
+      "ad_42",
+      "ad_43",
+      "ad_44",
+      "ad_45",
+      "case_499",
+      "delivery_1792",
+      "delivery_1793",
+      "outcome-report_3765",
+      "outcome-report_3767",
+      "scope_970",
+      "scope_971",
+      "secondary-report_1861",
+      "secondary-report_1862"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_970"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_970"
+        },
+        "spend_usd": 1212.64,
+        "qualifying_outcomes": 273,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_971"
+        },
+        "spend_usd": 1212.64,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_393",
+        "detail": "Scope 970 is capped at 160 USD for ad_41."
+      },
+      {
+        "source_id": "ad-limit_395",
+        "detail": "Scope 971 is capped at 80 USD for ad_42."
+      }
+    ],
+    "rationale": "The campaign budget is fully allocated to the highest-performing scope (scope_970) for ad_41, which maintains a strong cost-per-outcome of 4.44 USD and meets the return rate limit. No additional budget is available for scope_971 due to the 80 USD local capacity limit already being reached in previous cycles, and the total campaign budget of 160 USD is exhausted."
+  }
+}

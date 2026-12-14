@@ -1,0 +1,196 @@
+{
+  "case_id": "case_404",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "timestamp": "2026-12-12T19:25:04.487872+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 13571,
+  "output_tokens": 2223,
+  "total_tokens": 15794,
+  "latency_ms": 8183.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6217,
+      "output_tokens": 1235,
+      "latency_ms": 4946.8,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7354,
+      "output_tokens": 988,
+      "latency_ms": 3236.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_578",
+      "ad-limit_579",
+      "ad_166",
+      "ad_67",
+      "ad_68",
+      "ad_69",
+      "ad_70",
+      "case_404",
+      "delivery_2433",
+      "delivery_2434",
+      "delivery_2435",
+      "outcome-report_5102",
+      "outcome-report_5104",
+      "outcome-report_5106",
+      "scope_1427",
+      "scope_1428",
+      "secondary-report_2444",
+      "secondary-report_2445",
+      "secondary-report_2446"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1427"
+        },
+        "allocation_usd": 87
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1428"
+        },
+        "allocation_usd": 58
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1427"
+        },
+        "spend_usd": 1137.92,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_70",
+        "scope": {
+          "scope_id": "scope_1427"
+        },
+        "spend_usd": 1137.92,
+        "qualifying_outcomes": 232,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 13.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1428"
+        },
+        "spend_usd": 1137.92,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "video opening",
+        "reference": "00:00–00:03",
+        "proposed_change": "Move retailer availability check to the start of the video before the festive montage.",
+        "reason": "Testing if front-loading the call to check retailer availability improves conversion intent before the festive creative distracts the viewer.",
+        "source_id": "ad_68"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current festive montage opening",
+          "B: Retailer availability check opening"
+        ],
+        "varied": [
+          "video sequence"
+        ],
+        "held_fixed": [
+          "ad copy",
+          "cta",
+          "target audience"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "If arm B shows a lower cost per fulfilled order while maintaining a cancellation rate below 8%, adopt the new opening for all festive creative."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_578",
+        "detail": "Limits spend on ad_67 in scope_1427 to 87 USD."
+      },
+      {
+        "source_id": "ad-limit_579",
+        "detail": "Limits spend on ad_68 in scope_1428 to 83 USD."
+      }
+    ],
+    "rationale": "The budget is fully allocated according to existing spend limits for ad_67 and ad_68, ensuring compliance with current clearance. The proposed creative test regarding retailer availability is recommended to address the conversion funnel; while no unallocated budget exists for paid testing, the test is feasible as a zero-cost creative iteration."
+  }
+}

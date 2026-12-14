@@ -1,0 +1,180 @@
+{
+  "case_id": "case_638",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "timestamp": "2026-12-12T19:43:22.575800+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6723,
+  "output_tokens": 1159,
+  "total_tokens": 7882,
+  "latency_ms": 3746.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6723,
+      "output_tokens": 1159,
+      "latency_ms": 3746.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_638",
+      "ad_167",
+      "ad_188",
+      "ad_71",
+      "ad_72",
+      "ad_73",
+      "ad_74",
+      "case_638",
+      "delivery_2468",
+      "delivery_2469",
+      "delivery_2470",
+      "delivery_2471",
+      "outcome-report_5172",
+      "outcome-report_5174",
+      "outcome-report_5176",
+      "outcome-report_5178",
+      "scope_1453",
+      "scope_1454",
+      "secondary-report_2479",
+      "secondary-report_2480",
+      "secondary-report_2481",
+      "secondary-report_2482"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1453"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1453"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1453"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1454"
+        },
+        "spend_usd": 98.27,
+        "qualifying_outcomes": 32,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_188",
+        "element": "image crop",
+        "reference": "top 76% of image",
+        "proposed_change": "Apply a crop to display only the top 76% of the image to remove the incorrect store address while keeping copy and CTA unchanged.",
+        "reason": "The current asset displays an incorrect address for the Panchvati location; cropping ensures compliance with production rules while maintaining the high-performing Marathi copy.",
+        "source_id": "case_638"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_638",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy language"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "media asset",
+          "CTA"
+        ],
+        "finding": "The Marathi copy (arm_02) significantly outperformed the English copy (arm_01) with a cost per outcome of 4.28 USD vs 7.23 USD."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_638",
+        "detail": "Historical test confirming Marathi copy superiority in Nashik."
+      },
+      {
+        "source_id": "case_638",
+        "detail": "Requirement to crop asset to top 76% to remove incorrect address."
+      }
+    ],
+    "rationale": "The Marathi ad variant (ad_188) is the clear winner based on the ab-test_638 results, providing a lower cost per outcome. To resolve the address discrepancy, the creative must be cropped to the top 76% as specified. The full budget is allocated to this optimized variant to maximize in-store purchases."
+  }
+}

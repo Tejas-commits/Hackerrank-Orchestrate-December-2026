@@ -1,0 +1,155 @@
+{
+  "case_id": "case_180",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "timestamp": "2026-12-12T19:12:14.217211+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8967,
+  "output_tokens": 945,
+  "total_tokens": 9912,
+  "latency_ms": 2651.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8967,
+      "output_tokens": 945,
+      "latency_ms": 2651.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_159",
+      "ad_50",
+      "ad_51",
+      "ad_52",
+      "ad_53",
+      "case_180",
+      "delivery_940",
+      "delivery_941",
+      "delivery_942",
+      "outcome-report_1919",
+      "outcome-report_1921",
+      "outcome-report_1923",
+      "scope_411",
+      "scope_412",
+      "secondary-report_1009",
+      "secondary-report_1010",
+      "secondary-report_1011"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "spend_usd": 1048.08,
+        "qualifying_outcomes": 209,
+        "primary": {
+          "name": "net_value",
+          "value": 4385.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "spend_usd": 1048.08,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "net_value",
+          "value": 2955.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_412"
+        },
+        "spend_usd": 1310.1,
+        "qualifying_outcomes": 275,
+        "primary": {
+          "name": "net_value",
+          "value": 5839.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_180",
+        "detail": "Campaign optimization for net contribution from retained playset orders with an 8% late delivery limit."
+      },
+      {
+        "source_id": "scope_411",
+        "detail": "Eligible scope in US Northeast matching the target audience and budget cap."
+      },
+      {
+        "source_id": "ad_50",
+        "detail": "Ad variant achieving superior net value performance within scope_411 while meeting the secondary delivery rate limit."
+      },
+      {
+        "source_id": "delivery_940",
+        "detail": "Fulfillment and delivery tracking supporting order placement diagnostics."
+      }
+    ],
+    "rationale": "Ad variant ad_50 on scope_411 delivers the highest confirmed net contribution ($4,385.92) while strictly adhering to the late gift delivery rate limit of 8%. Therefore, the full $125 budget is allocated to ad_50 in scope_411."
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "case_id": "case_454",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-06",
+  "timestamp": "2026-12-12T19:29:16.930047+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 14384,
+  "output_tokens": 2674,
+  "total_tokens": 17058,
+  "latency_ms": 15011.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6587,
+      "output_tokens": 1338,
+      "latency_ms": 3697.4,
+      "validation_errors": [
+        "comparisons_json[1] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7797,
+      "output_tokens": 1336,
+      "latency_ms": 11314.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_454",
+      "ad-limit_909",
+      "ad-limit_910",
+      "ad_154",
+      "ad_155",
+      "ad_214",
+      "ad_215",
+      "ad_37",
+      "ad_38",
+      "ad_39",
+      "ad_40",
+      "case_454",
+      "delivery_2262",
+      "delivery_2263",
+      "delivery_2264",
+      "outcome-report_4757",
+      "outcome-report_5264",
+      "outcome-report_5265",
+      "scope_1299",
+      "scope_1300",
+      "secondary-report_2287",
+      "secondary-report_2288",
+      "secondary-report_2289"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_214",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 74,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_40",
+        "scope": {
+          "scope_id": "scope_1300"
+        },
+        "spend_usd": 982.08,
+        "qualifying_outcomes": 171,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_215",
+        "element": "product render",
+        "reference": "minimalist white background",
+        "proposed_change": "Test a lifestyle-integrated background instead of the minimalist white render.",
+        "reason": "The current render is performing well, but testing a contextual environment may further improve engagement for the Android-to-iPhone trade-in audience.",
+        "source_id": "ad_215"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_454",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_215",
+          "ad_214"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination"
+        ],
+        "finding": "ad_215 outperformed ad_214 with a lower cost per outcome (7.04 USD vs 9.51 USD) while remaining within the invalid estimate rate limit."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_215 (minimalist white background)",
+          "B: New creative (lifestyle-integrated background)"
+        ],
+        "varied": [
+          "background setting"
+        ],
+        "held_fixed": [
+          "copy",
+          "CTA",
+          "audience",
+          "placement"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "If cost per outcome remains below 8.00 USD and invalid rate stays under 8%, adopt the lifestyle background."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_454",
+        "detail": "Comparison of ad_215 and ad_214 in California."
+      },
+      {
+        "source_id": "ad-limit_910",
+        "detail": "Confirmed eligibility and trafficking for ad_215."
+      }
+    ],
+    "rationale": "Ad_215 is the clear winner based on the analyzed A/B test, delivering a lower cost per outcome of 7.04 USD. We are allocating the full 155 USD budget to ad_215 to maximize performance in the California scope. A follow-up test is proposed to iterate on the creative background, which is budget-neutral for planning purposes."
+  }
+}

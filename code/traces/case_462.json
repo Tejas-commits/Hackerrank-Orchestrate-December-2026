@@ -1,0 +1,125 @@
+{
+  "case_id": "case_462",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "timestamp": "2026-12-12T19:29:19.002318+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 5694,
+  "output_tokens": 709,
+  "total_tokens": 6403,
+  "latency_ms": 2431.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5694,
+      "output_tokens": 709,
+      "latency_ms": 2431.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_355",
+      "ad-limit_357",
+      "ad_06",
+      "ad_07",
+      "ad_08",
+      "ad_09",
+      "ad_10",
+      "ad_11",
+      "ad_145",
+      "case_462",
+      "delivery_1751",
+      "delivery_1752",
+      "outcome-report_3680",
+      "outcome-report_3682",
+      "scope_938",
+      "scope_939",
+      "secondary-report_1820",
+      "secondary-report_1821"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_939"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_938"
+        },
+        "spend_usd": 994.18,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 176,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 1.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_939"
+        },
+        "spend_usd": 994.18,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 110,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_355",
+        "detail": "Scope 938 ad_09 is currently restricted to 0 spend due to local fulfillment constraints."
+      },
+      {
+        "source_id": "ad-limit_357",
+        "detail": "Scope 939 ad_11 has approved local backup capacity of 62 USD."
+      }
+    ],
+    "rationale": "The campaign is constrained by local fulfillment availability for featured Apple units. Ad 09 in scope 938 is currently ineligible for additional spend until the next release on 2026-12-21, while ad 11 in scope 939 has 62 USD of approved capacity which has been allocated. The remaining 63 USD is unallocated as no other eligible scopes currently permit additional spend."
+  }
+}

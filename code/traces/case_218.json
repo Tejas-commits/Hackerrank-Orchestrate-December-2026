@@ -1,0 +1,157 @@
+{
+  "case_id": "case_218",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "timestamp": "2026-12-12T19:14:07.642425+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8616,
+  "output_tokens": 1002,
+  "total_tokens": 9618,
+  "latency_ms": 2524.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8616,
+      "output_tokens": 1002,
+      "latency_ms": 2524.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_170",
+      "ad_220",
+      "ad_221",
+      "ad_81",
+      "ad_82",
+      "ad_83",
+      "ad_84",
+      "case_218",
+      "delivery_967",
+      "delivery_968",
+      "delivery_969",
+      "outcome-report_1981",
+      "outcome-report_1983",
+      "outcome-report_1985",
+      "scope_429",
+      "scope_430",
+      "secondary-report_1036",
+      "secondary-report_1037",
+      "secondary-report_1038"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_429"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_429"
+        },
+        "spend_usd": 691.2,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_429"
+        },
+        "spend_usd": 691.2,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_430"
+        },
+        "spend_usd": 863.92,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_218",
+        "detail": "Campaign request to allocate $160 budget for fulfilled first grocery orders while maintaining substitution rate <= 10% in eligible scope scope_429."
+      },
+      {
+        "source_id": "scope_429",
+        "detail": "Eligible Atlanta Instagram Reels scope for first-order shoppers with a maximum spend of $160."
+      },
+      {
+        "source_id": "ad_81",
+        "detail": "Ad variant achieving a lower cost per fulfilled first grocery order ($5.08) while meeting the <= 10% substitution rate limit in scope_429."
+      },
+      {
+        "source_id": "ad_82",
+        "detail": "Ad variant with a higher cost per outcome ($7.20) in scope_429."
+      }
+    ],
+    "rationale": "Ad variant ad_81 earns the next $160 in scope_429 because it delivers a superior cost per fulfilled first grocery order ($5.08 vs. $7.20 for ad_82) while successfully meeting the substitution rate limit of 10%. Scope_430 is ineligible and scope_429's max spend limit is respected by fully allocating the $160 budget to ad_81."
+  }
+}

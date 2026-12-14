@@ -1,0 +1,194 @@
+{
+  "case_id": "case_47",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-10",
+  "timestamp": "2026-12-12T19:05:06.534933+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 4299,
+  "output_tokens": 1397,
+  "total_tokens": 5696,
+  "latency_ms": 3450.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 4299,
+      "output_tokens": 1397,
+      "latency_ms": 3450.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_47",
+      "ad_162",
+      "ad_163",
+      "ad_58",
+      "ad_59",
+      "ad_60",
+      "ad_61",
+      "ad_62",
+      "case_47",
+      "delivery_599",
+      "delivery_600",
+      "delivery_601",
+      "outcome-report_1254",
+      "outcome-report_1256",
+      "outcome-report_1258",
+      "scope_177",
+      "scope_178",
+      "secondary-report_691",
+      "secondary-report_692",
+      "secondary-report_693"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_162",
+        "scope": {
+          "scope_id": "scope_177"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_162",
+        "scope": {
+          "scope_id": "scope_177"
+        },
+        "spend_usd": 453.12,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_177"
+        },
+        "spend_usd": 453.12,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 11.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_178"
+        },
+        "spend_usd": 385.16,
+        "qualifying_outcomes": 124,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 11.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_162",
+        "element": "ad copy opening line",
+        "reference": "Open the preview and check both publishing destinations.",
+        "proposed_change": "Maintain the preview-focused opening line that prompts users to verify publishing destinations before scheduling.",
+        "reason": "A/B test ab-test_47 demonstrated that adding the opening instruction cut cost per first confirmed cross-post from $9.44 to $4.36 while keeping failure rates under the 12% limit.",
+        "source_id": "ab-test_47"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_47",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy ('Open the preview and check both publishing destinations.')"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Adding the preview-checking opening line (ad_162) more than doubled qualifying outcomes (104 vs 48) and lowered cost per outcome from $9.44 to $4.36 compared to the control (ad_58), while successfully meeting the secondary failure rate limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_47",
+        "detail": "Client request inquiring about the single creative edit improvement in first verified two-channel cross-posts."
+      },
+      {
+        "source_id": "ab-test_47",
+        "detail": "A/B test comparing control ad_58 and treatment ad_162 in US Eastern."
+      },
+      {
+        "source_id": "scope_177",
+        "detail": "Eligible scope for US Eastern small marketing teams."
+      },
+      {
+        "source_id": "ad_162",
+        "detail": "Winning ad variant featuring the preview-checking opening copy."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Control ad variant without the preview-checking opening copy."
+      }
+    ],
+    "rationale": "We can claim that adding the preview-checking opening line to the ad copy significantly improves efficiency, dropping the cost per first confirmed two-channel cross-post from $9.44 to $4.36 in US Eastern (scope_177) while maintaining publication failure well below the 12% limit. We fully allocate the $135 budget to the winning creative variant (ad_162) and recommend repeating this messaging structure across eligible future expansions."
+  }
+}

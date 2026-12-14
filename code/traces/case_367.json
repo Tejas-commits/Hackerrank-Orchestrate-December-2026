@@ -1,0 +1,139 @@
+{
+  "case_id": "case_367",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-03",
+  "timestamp": "2026-12-12T19:22:06.876882+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10171,
+  "output_tokens": 829,
+  "total_tokens": 11000,
+  "latency_ms": 2328.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10171,
+      "output_tokens": 829,
+      "latency_ms": 2328.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_301",
+      "ad-limit_303",
+      "ad_12",
+      "ad_13",
+      "ad_14",
+      "ad_146",
+      "ad_15",
+      "ad_16",
+      "ad_17",
+      "ad_192",
+      "ad_193",
+      "case_367",
+      "delivery_1664",
+      "delivery_1665",
+      "outcome-report_3499",
+      "outcome-report_3501",
+      "scope_879",
+      "scope_880",
+      "secondary-report_1733",
+      "secondary-report_1734"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_880"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_879"
+        },
+        "spend_usd": 742.91,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_880"
+        },
+        "spend_usd": 742.91,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_367",
+        "detail": "Campaign request to allocate additional spend for first fulfilled orders before operating cutoff."
+      },
+      {
+        "source_id": "scope_879",
+        "detail": "Seattle scope with max allocatable spend restricted to 0 USD due to active local ad limit."
+      },
+      {
+        "source_id": "scope_880",
+        "detail": "Boston scope with max spend approved up to 65 USD."
+      },
+      {
+        "source_id": "ad-limit_301",
+        "detail": "Active local ad limit restricting ad_13 spend in scope_879 to 0 USD."
+      },
+      {
+        "source_id": "ad-limit_303",
+        "detail": "Active local backup capacity approving up to 65 USD spend for ad_12 in scope_880."
+      }
+    ],
+    "rationale": "Based on the operating constraints and active ad limits, spend for scope_879 (ad_13) is restricted to 0 USD due to local availability. Scope_880 (ad_12) is approved for the baseline and maximum available capacity of 65 USD, leaving the remaining 65 USD unallocated to adhere strictly to the rules and capacity caps."
+  }
+}

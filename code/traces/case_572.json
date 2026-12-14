@@ -1,0 +1,176 @@
+{
+  "case_id": "case_572",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "timestamp": "2026-12-12T19:37:21.014747+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 4952,
+  "output_tokens": 1146,
+  "total_tokens": 6098,
+  "latency_ms": 3031.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4952,
+      "output_tokens": 1146,
+      "latency_ms": 3031.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_131",
+      "ad_132",
+      "ad_133",
+      "ad_134",
+      "ad_184",
+      "case_572",
+      "delivery_2315",
+      "delivery_2316",
+      "delivery_2317",
+      "outcome-report_4863",
+      "outcome-report_4865",
+      "outcome-report_4867",
+      "scope_1337",
+      "scope_1338",
+      "secondary-report_2332",
+      "secondary-report_2333",
+      "secondary-report_2334"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "spend_usd": 457.8,
+        "qualifying_outcomes": 54,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "spend_usd": 457.8,
+        "qualifying_outcomes": 54,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_134",
+        "scope": {
+          "scope_id": "scope_1338"
+        },
+        "spend_usd": 557.58,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_184",
+        "element": "ad_copy",
+        "reference": "Create a draft in the sandbox, then publish your first test campaign.",
+        "proposed_change": "Move the 'draft-to-publish' walkthrough instruction to the primary opening line, followed by the high-level benefit.",
+        "reason": "Aligns copy structure with placement review requirements to ensure users understand the sandbox workflow immediately.",
+        "source_id": "ad_184"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current copy structure",
+          "B: Walkthrough-first copy structure"
+        ],
+        "varied": [
+          "copy_order"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test copy structure to improve conversion rate of sandbox publish events."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_572",
+        "detail": "Placement review requires sandbox walkthrough copy."
+      },
+      {
+        "source_id": "scope_1337",
+        "detail": "Only eligible scope for current budget allocation."
+      }
+    ],
+    "rationale": "Ad 132 is selected for the full budget allocation in scope 1337 due to its superior performance in the secondary metric (6.35% failure rate) compared to ad 131. A creative recommendation is provided for ad 184 to reorder copy to prioritize the sandbox walkthrough as requested by the placement review guidelines."
+  }
+}

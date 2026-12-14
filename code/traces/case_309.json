@@ -1,0 +1,150 @@
+{
+  "case_id": "case_309",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-08",
+  "timestamp": "2026-12-12T19:19:06.484021+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5761,
+  "output_tokens": 857,
+  "total_tokens": 6618,
+  "latency_ms": 2446.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5761,
+      "output_tokens": 857,
+      "latency_ms": 2446.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_154",
+      "ad_155",
+      "ad_214",
+      "ad_215",
+      "ad_37",
+      "ad_38",
+      "ad_39",
+      "ad_40",
+      "case_309",
+      "delivery_1051",
+      "delivery_1052",
+      "delivery_1053",
+      "outcome-report_2175",
+      "outcome-report_2177",
+      "outcome-report_2179",
+      "scope_484",
+      "scope_485",
+      "secondary-report_1120",
+      "secondary-report_1121",
+      "secondary-report_1122"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_484"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_484"
+        },
+        "spend_usd": 1450.96,
+        "qualifying_outcomes": 266,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_484"
+        },
+        "spend_usd": 1450.96,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_485"
+        },
+        "spend_usd": 1813.7,
+        "qualifying_outcomes": 350,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_309",
+        "detail": "Client is optimizing for first completed eligible trade-in estimates with an invalid estimate rate cap of 8%."
+      },
+      {
+        "source_id": "scope_484",
+        "detail": "California iOS mobile audience scope eligible for allocation up to $155."
+      }
+    ],
+    "rationale": "Ad variant ad_37 fails the secondary invalid estimate rate limit at 9% (exceeding the 8% cap), making ad_38 the only eligible variant that meets all constraints for scope_484. Therefore, the entire $155 budget is allocated to ad_38."
+  }
+}

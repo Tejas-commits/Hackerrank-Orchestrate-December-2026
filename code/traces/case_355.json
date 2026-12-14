@@ -1,0 +1,188 @@
+{
+  "case_id": "case_355",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "timestamp": "2026-12-12T19:21:14.981356+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10536,
+  "output_tokens": 1288,
+  "total_tokens": 11824,
+  "latency_ms": 3680.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10536,
+      "output_tokens": 1288,
+      "latency_ms": 3680.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_355",
+      "ad_139",
+      "ad_140",
+      "ad_141",
+      "ad_142",
+      "ad_187",
+      "ad_202",
+      "ad_203",
+      "case_355",
+      "delivery_707",
+      "delivery_708",
+      "delivery_709",
+      "delivery_710",
+      "outcome-report_1470",
+      "outcome-report_1472",
+      "outcome-report_1474",
+      "outcome-report_1476",
+      "scope_248",
+      "scope_249",
+      "secondary-report_805",
+      "secondary-report_806",
+      "secondary-report_807",
+      "secondary-report_808"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_249"
+        },
+        "spend_usd": 243.96,
+        "qualifying_outcomes": 87,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 11.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_187",
+        "element": "opening-line caption",
+        "reference": "ad_copy prefix: 'Verify the assigned workflow result before finishing the exercise.'",
+        "proposed_change": "Retain the opening verification reminder in the ad copy caption.",
+        "reason": "The tested opening-line addition successfully improved verified completion outcomes for the Northeast cohort compared to the incumbent.",
+        "source_id": "ab-test_355"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_355",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening-line caption prefix ('Verify the assigned workflow result before finishing the exercise.')"
+        ],
+        "held_fixed": [
+          "Offer and CTA",
+          "Same media and original body copy",
+          "Same market, channel, and delivery dates"
+        ],
+        "finding": "Arm 02 (ad_187) significantly improved verified completion outcomes with a cost per outcome of $3.55 versus $6.55 for the incumbent arm_01 (ad_139), while meeting the verification failure rate limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_355",
+        "detail": "Campaign request and constraints for Northeast GitHub exercise."
+      },
+      {
+        "source_id": "scope_248",
+        "detail": "Eligible scope for US Northeast YouTube in-feed mobile developers."
+      },
+      {
+        "source_id": "ab-test_355",
+        "detail": "Opening-line experiment comparing ad_139 and ad_187."
+      },
+      {
+        "source_id": "ad_187",
+        "detail": "Winning ad variant with verification reminder prefix in the Northeast cohort."
+      }
+    ],
+    "rationale": "The opening-line experiment (ab-test_355) conclusively demonstrated that adding a verification reminder to the ad copy caption (ad_187) improved verified completion outcomes for the Northeast cohort, lowering cost per outcome from $6.55 to $3.55 while keeping the verification failure rate below the 12% limit. Therefore, the entire $130 budget is allocated to ad_187 in scope_248."
+  }
+}

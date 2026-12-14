@@ -1,0 +1,222 @@
+{
+  "case_id": "case_127",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "timestamp": "2026-12-12T19:09:09.048228+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 9503,
+  "output_tokens": 1606,
+  "total_tokens": 11109,
+  "latency_ms": 3988.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9503,
+      "output_tokens": 1606,
+      "latency_ms": 3988.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 6,
+    "valid_source_ids": [
+      "ab-test_127",
+      "ad-limit_795",
+      "ad-limit_796",
+      "ad_151",
+      "ad_152",
+      "ad_196",
+      "ad_197",
+      "ad_28",
+      "ad_29",
+      "ad_30",
+      "ad_31",
+      "case_127",
+      "delivery_2018",
+      "delivery_2019",
+      "delivery_2020",
+      "outcome-report_4244",
+      "outcome-report_5226",
+      "outcome-report_5227",
+      "scope_1122",
+      "scope_1123",
+      "secondary-report_2080",
+      "secondary-report_2081",
+      "secondary-report_2082",
+      "video-segment_531",
+      "video-segment_532",
+      "video-segment_533",
+      "video-segment_534",
+      "video-segment_535",
+      "video-segment_536"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1122"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_196",
+        "scope": {
+          "scope_id": "scope_1122"
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 31.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1122"
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 23.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_1123"
+        },
+        "spend_usd": 633.06,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_197",
+        "element": "CTA and closing card",
+        "reference": "00:06–00:11",
+        "proposed_change": "Test a variation of the CTA button label from 'Learn More' to 'Shop Now' while keeping the core 'Same phones. New plan' opening visual and offer text fixed.",
+        "reason": "Arm 02 (using ad_197 with 'Shop Now') outperformed Arm 01 ('Learn More') with a lower cost per outcome ($23.07 vs $31.57), suggesting stronger direct conversion intent.",
+        "source_id": "video-segment_535"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_127",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA and presentation variant"
+        ],
+        "held_fixed": [
+          "Eligible randomized audience",
+          "Placement",
+          "Delivery dates",
+          "Qualifying cohort",
+          "Offer and destination"
+        ],
+        "finding": "Arm 02 (ad_197) achieved 26 qualifying outcomes at $23.07 per outcome with a 6.45% transfer failure rate, outperforming Arm 01 (ad_196) which yielded 19 outcomes at $31.57 per outcome."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_197 with 'Shop Now' CTA",
+          "B: ad_197 with revised secondary copy frame"
+        ],
+        "varied": [
+          "Secondary framing copy"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Destination",
+          "Offer",
+          "Primary CTA"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Measure cost per household with four active lines and transfer failure rate within 7 days; select the variant yielding lower cost per outcome."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_127",
+        "detail": "Client request and parameters for Dallas-Fort Worth placement."
+      },
+      {
+        "source_id": "ab-test_127",
+        "detail": "Completed A/B test comparing ad_196 and ad_197 in scope_1122."
+      },
+      {
+        "source_id": "ad-limit_795",
+        "detail": "Active ad limit and trafficking handoff instructions for ad_196."
+      },
+      {
+        "source_id": "ad-limit_796",
+        "detail": "Active ad limit and trafficking handoff instructions for ad_197."
+      },
+      {
+        "source_id": "scope_1122",
+        "detail": "Eligible scope for Dallas-Fort Worth mobile iOS audience."
+      }
+    ],
+    "rationale": "Allocated the full $145.00 budget to ad_197 in scope_1122 based on its superior performance in test ab-test_127 ($23.07 cost per outcome vs. $31.57 for ad_196) while satisfying the secondary transfer failure rate limit. Reconciled account terms to ensure four active lines and completed transfers within seven days. Proposed a follow-up test focusing on framing variations while holding the approved CTA and audience fixed."
+  }
+}

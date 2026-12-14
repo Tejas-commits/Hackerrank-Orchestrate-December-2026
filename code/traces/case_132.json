@@ -1,0 +1,162 @@
+{
+  "case_id": "case_132",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-18",
+  "timestamp": "2026-12-12T19:09:12.189752+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5797,
+  "output_tokens": 1036,
+  "total_tokens": 6833,
+  "latency_ms": 3138.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5797,
+      "output_tokens": 1036,
+      "latency_ms": 3138.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_06",
+      "ad_07",
+      "ad_08",
+      "ad_09",
+      "ad_10",
+      "ad_11",
+      "ad_145",
+      "case_132",
+      "delivery_2025",
+      "delivery_2026",
+      "delivery_2027",
+      "outcome-report_4255",
+      "outcome-report_4257",
+      "outcome-report_4259",
+      "scope_1127",
+      "scope_1128",
+      "secondary-report_2086",
+      "secondary-report_2087",
+      "secondary-report_2088"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1127"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1127"
+        },
+        "spend_usd": 790.8,
+        "qualifying_outcomes": 170,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 170,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1127"
+        },
+        "spend_usd": 790.8,
+        "qualifying_outcomes": 170,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 170,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_1128"
+        },
+        "spend_usd": 916.2,
+        "qualifying_outcomes": 230,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 230,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "element": "ad copy",
+        "reference": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card.",
+        "proposed_change": "Lead the ad copy and on-screen text with holiday pickup availability and Apple Watch close-up visuals.",
+        "reason": "Meets placement review requirements by featuring Apple Watch close-up and leading with holiday pickup availability.",
+        "source_id": "case_132"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_132",
+        "detail": "Campaign request specifying placement review for Apple Watch ads, holiday pickup availability lead, and net fulfilled units."
+      },
+      {
+        "source_id": "scope_1127",
+        "detail": "Eligible scope in Twin Cities with USD 125 max spend."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Existing campaign ad variant featuring Apple Watch Series 12 eligible for funding."
+      }
+    ],
+    "rationale": "Under the placement review for campaign_02, ad_09 is funded in the eligible Twin Cities scope (scope_1127) up to the USD 125 budget limit, meeting all primary and secondary metrics. Holiday pickup availability and Apple Watch close-up framing should lead the ad copy as requested."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "case_id": "case_60",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "timestamp": "2026-12-12T19:06:03.925623+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6073,
+  "output_tokens": 985,
+  "total_tokens": 7058,
+  "latency_ms": 2521.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6073,
+      "output_tokens": 985,
+      "latency_ms": 2521.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_167",
+      "ad_188",
+      "ad_71",
+      "ad_72",
+      "ad_73",
+      "ad_74",
+      "case_60",
+      "delivery_834",
+      "delivery_835",
+      "delivery_836",
+      "outcome-report_1673",
+      "outcome-report_1675",
+      "outcome-report_1677",
+      "scope_342",
+      "scope_343",
+      "scope_344",
+      "secondary-report_903",
+      "secondary-report_904",
+      "secondary-report_905"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_343"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_342"
+        },
+        "spend_usd": 373.48,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_343"
+        },
+        "spend_usd": 373.48,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_344"
+        },
+        "spend_usd": 466.84,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_60",
+        "detail": "Client is optimizing for receipt-verified eligible in-store purchases while capping the invalid campaign-code rate at 10%."
+      },
+      {
+        "source_id": "scope_342",
+        "detail": "Parbhani scope ineligible due to exceeding the invalid campaign-code rate limit of 10% (actual rate 11%)."
+      },
+      {
+        "source_id": "scope_343",
+        "detail": "Nashik scope meets the secondary limit constraint with an 8% invalid campaign-code rate and is eligible for the $150 allocation."
+      },
+      {
+        "source_id": "scope_344",
+        "detail": "Nashik scope marked ineligible for active campaign allocation."
+      }
+    ],
+    "rationale": "To maximize receipt-verified eligible in-store purchases while strictly adhering to the 10% invalid campaign-code rate ceiling, the $150 budget is fully allocated to ad_71 in scope_343 (Nashik). Scope_342 (Parbhani) is excluded because its invalid campaign-code rate of 11% violates the secondary limit."
+  }
+}

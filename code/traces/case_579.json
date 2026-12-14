@@ -1,0 +1,211 @@
+{
+  "case_id": "case_579",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "timestamp": "2026-12-12T19:39:08.596782+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 15479,
+  "output_tokens": 2460,
+  "total_tokens": 17939,
+  "latency_ms": 7219.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7126,
+      "output_tokens": 1352,
+      "latency_ms": 4271.6,
+      "validation_errors": [
+        "comparisons_json[1] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8353,
+      "output_tokens": 1108,
+      "latency_ms": 2948.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_579",
+      "ad-limit_885",
+      "ad-limit_886",
+      "ad_149",
+      "ad_150",
+      "ad_210",
+      "ad_211",
+      "ad_24",
+      "ad_25",
+      "ad_26",
+      "ad_27",
+      "case_579",
+      "delivery_2322",
+      "delivery_2323",
+      "delivery_2324",
+      "outcome-report_4881",
+      "outcome-report_5256",
+      "outcome-report_5257",
+      "scope_1342",
+      "scope_1343",
+      "secondary-report_2338",
+      "secondary-report_2339",
+      "secondary-report_2340"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 92,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_211",
+        "scope": {
+          "scope_id": "scope_1342"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_26",
+        "scope": {
+          "scope_id": "scope_1343"
+        },
+        "spend_usd": 466.15,
+        "qualifying_outcomes": 125,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "element": "on-screen text",
+        "reference": "Platform Engineering for Financial Services: From API Sprawl to Governed by Default",
+        "proposed_change": "Test a variation focusing on 'API Sprawl' as the primary hook versus 'Governance' in the sub-headline.",
+        "reason": "The financial services edition is performing well; testing the hierarchy of the problem statement (Sprawl vs. Governance) can optimize click-through rates for the US engineering audience.",
+        "source_id": "ad_210"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_579",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "PDF edition",
+          "destination"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates"
+        ],
+        "finding": "The financial-services edition (ad_210) outperformed the general platform engineering guide (ad_211) with a cost per outcome of 6.07 USD vs 8.21 USD."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current headline (Governance focus)",
+          "B: Sprawl-focused headline"
+        ],
+        "varied": [
+          "headline copy"
+        ],
+        "held_fixed": [
+          "creative visual",
+          "CTA",
+          "audience"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Compare conversion rates between governance-led and sprawl-led messaging."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_579",
+        "detail": "Comparison between ad_210 and ad_211 confirmed ad_210 as the superior performer."
+      },
+      {
+        "source_id": "ad-limit_886",
+        "detail": "Confirms ad_210 is the approved financial-services variant for the US scope."
+      }
+    ],
+    "rationale": "The completed A/B test confirms that the financial-services edition (ad_210) is the most efficient performer for the US engineering audience. I have allocated the full budget to ad_210 to maintain performance. A follow-up test on headline messaging is proposed to further refine the conversion funnel."
+  }
+}

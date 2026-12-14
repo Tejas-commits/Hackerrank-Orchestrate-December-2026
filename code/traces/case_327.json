@@ -1,0 +1,133 @@
+{
+  "case_id": "case_327",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "timestamp": "2026-12-12T19:19:16.762061+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 7302,
+  "output_tokens": 762,
+  "total_tokens": 8064,
+  "latency_ms": 2239.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7302,
+      "output_tokens": 762,
+      "latency_ms": 2239.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_104",
+      "ad_171",
+      "ad_172",
+      "ad_189",
+      "ad_190",
+      "ad_216",
+      "ad_217",
+      "ad_85",
+      "ad_86",
+      "ad_87",
+      "ad_88",
+      "ad_89",
+      "ad_90",
+      "ad_91",
+      "case_327",
+      "delivery_1064",
+      "delivery_1065",
+      "outcome-report_2205",
+      "outcome-report_2206",
+      "scope_492",
+      "secondary-report_1133",
+      "secondary-report_1134"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_492"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 60,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_492"
+        },
+        "spend_usd": 82.23,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_492"
+        },
+        "spend_usd": 82.23,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 8.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_327",
+        "detail": "Client requires at least 11 confirmed outcomes before funding an unproven option and wants to commit the remaining budget before the booking deadline."
+      },
+      {
+        "source_id": "ad-limit_104",
+        "detail": "Ad ad_86 has an approved max spend ceiling of USD 60.0 on scope_492."
+      },
+      {
+        "source_id": "scope_492",
+        "detail": "Target scope for Flipkart first app orders in Hyderabad with a max spend limit."
+      }
+    ],
+    "rationale": "We allocate the maximum permitted USD 60 to ad_86, which has 13 confirmed qualifying outcomes (satisfying the requirement of at least 11 confirmed outcomes) at a cost per outcome of USD 6.33 and meets the delivery failure rate limit. Ad_85 has a pending outcome status and cannot be funded per the client requirement. The remaining USD 60 is left unallocated due to the spending ceiling on the proven option."
+  }
+}

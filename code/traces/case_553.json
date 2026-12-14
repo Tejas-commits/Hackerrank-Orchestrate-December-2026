@@ -1,0 +1,189 @@
+{
+  "case_id": "case_553",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "timestamp": "2026-12-12T19:37:05.826483+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 21076,
+  "output_tokens": 2104,
+  "total_tokens": 23180,
+  "latency_ms": 9757.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9997,
+      "output_tokens": 1163,
+      "latency_ms": 5438.9,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 11079,
+      "output_tokens": 941,
+      "latency_ms": 4319.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_139",
+      "ad_140",
+      "ad_141",
+      "ad_142",
+      "ad_187",
+      "ad_202",
+      "ad_203",
+      "case_553",
+      "delivery_1251",
+      "delivery_1252",
+      "delivery_1253",
+      "outcome-report_2624",
+      "outcome-report_2626",
+      "outcome-report_2628",
+      "scope_615",
+      "scope_616",
+      "secondary-report_1320",
+      "secondary-report_1321",
+      "secondary-report_1322"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_615"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_615"
+        },
+        "spend_usd": 386.16,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_615"
+        },
+        "spend_usd": 386.16,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_616"
+        },
+        "spend_usd": 482.72,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_140",
+        "element": "video opening",
+        "reference": "00:00–00:01",
+        "proposed_change": "Add explicit instruction to verify output in the opening title card.",
+        "reason": "Ad 140 has a lower failure rate (10%) than Ad 139 (12%) but higher cost per outcome; improving the opening clarity may help bridge the performance gap while maintaining quality.",
+        "source_id": "ad_140"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_140",
+          "B: ad_140 with explicit verification instruction in opening"
+        ],
+        "varied": [
+          "opening text"
+        ],
+        "held_fixed": [
+          "CTA",
+          "targeting",
+          "platform"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test if improved opening clarity reduces cost per outcome while keeping failure rate below 12%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_553",
+        "detail": "Campaign 30 optimization for first verified workflow."
+      },
+      {
+        "source_id": "scope_615",
+        "detail": "Targeting US Northeast, iOS, YouTube in-feed."
+      }
+    ],
+    "rationale": "Ad 139 is the most cost-effective performer in scope_615 while remaining within the 12% verification failure rate limit. As the budget is fully allocated to this top performer, no additional spend is available for testing, but a creative refinement for ad_140 is proposed to improve its efficiency for future cycles."
+  }
+}

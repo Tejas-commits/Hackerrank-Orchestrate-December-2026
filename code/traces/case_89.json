@@ -1,0 +1,199 @@
+{
+  "case_id": "case_89",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-16",
+  "timestamp": "2026-12-12T19:07:15.766502+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 15063,
+  "output_tokens": 2633,
+  "total_tokens": 17696,
+  "latency_ms": 6764.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6915,
+      "output_tokens": 1336,
+      "latency_ms": 3528.7,
+      "validation_errors": [
+        "Allocated ('ad_153', 'scope_154') fails secondary limit check (status=pending, meets_limit=None)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8148,
+      "output_tokens": 1297,
+      "latency_ms": 3235.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_89",
+      "ad_153",
+      "ad_32",
+      "ad_33",
+      "ad_34",
+      "ad_35",
+      "ad_36",
+      "case_89",
+      "delivery_564",
+      "delivery_565",
+      "delivery_566",
+      "outcome-report_1184",
+      "outcome-report_1186",
+      "outcome-report_1188",
+      "scope_154",
+      "scope_155",
+      "secondary-report_654",
+      "secondary-report_655",
+      "secondary-report_657"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_154"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_154"
+        },
+        "spend_usd": 686.16,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_154"
+        },
+        "spend_usd": 686.16,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_155"
+        },
+        "spend_usd": 583.26,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 9.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_153",
+        "element": "ad copy opening line",
+        "reference": "Check your iPhone model before choosing a Stack Leatherette color.",
+        "proposed_change": "Retain the added opening copy line once secondary return rate metrics fully settle and meet the required limit.",
+        "reason": "The treatment variant ad_153 achieved a superior cost per outcome, but its secondary return rate is currently pending verification.",
+        "source_id": "ab-test_89"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_89",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy (\"Check your iPhone model before choosing a Stack Leatherette color.\")"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "The treatment ad_153 achieved a superior confirmed cost per outcome of USD 4.97 compared to control ad_33 at USD 8.17, while secondary return rate metrics remain pending verification."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_89",
+        "detail": "Client request to review A/B report for retained eligible case orders and apply the proposed creative edit in Mumbai."
+      },
+      {
+        "source_id": "ab-test_89",
+        "detail": "A/B test summary comparing control ad_33 and treatment ad_153 in Mumbai scope_154."
+      },
+      {
+        "source_id": "scope_154",
+        "detail": "Eligible scope in Mumbai for iPhone owners browsing Stack Leatherette colors."
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Control ad variant meeting secondary return rate limits with confirmed status."
+      }
+    ],
+    "rationale": "While the treatment ad variant ad_153 demonstrated improved primary cost per outcome, its secondary return rate status is currently pending and ineligible for allocation under safety rules. Consequently, the full budget is allocated to the baseline control variant ad_33 in Mumbai, which has fully confirmed secondary metrics meeting the required limits."
+  }
+}

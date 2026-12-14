@@ -1,0 +1,133 @@
+{
+  "case_id": "case_102",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "timestamp": "2026-12-12T19:08:04.268331+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 9845,
+  "output_tokens": 755,
+  "total_tokens": 10600,
+  "latency_ms": 2364.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9845,
+      "output_tokens": 755,
+      "latency_ms": 2364.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_78",
+      "ad_12",
+      "ad_13",
+      "ad_14",
+      "ad_146",
+      "ad_15",
+      "ad_16",
+      "ad_17",
+      "ad_192",
+      "ad_193",
+      "case_102",
+      "delivery_863",
+      "delivery_864",
+      "outcome-report_1742",
+      "outcome-report_1744",
+      "scope_361",
+      "secondary-report_932",
+      "secondary-report_933"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_361"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_361"
+        },
+        "spend_usd": 73.99,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_361"
+        },
+        "spend_usd": 73.99,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_102",
+        "detail": "Campaign request to allocate remaining budget towards confirmed performing ads meeting outcome and uninstall rate criteria."
+      },
+      {
+        "source_id": "scope_361",
+        "detail": "Target scope for iPhone users in Seattle on Facebook."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Ad variant demonstrating superior cost per outcome efficiency of $3.36."
+      },
+      {
+        "source_id": "ad-limit_78",
+        "detail": "Spending ceiling limit for ad_12 which restricts further scaling on that variant."
+      }
+    ],
+    "rationale": "Allocated the full remaining $130 budget to ad_13 within scope_361, as it achieved 22 qualifying outcomes at an efficient cost per outcome of $3.36 and met secondary uninstall rate limits. Ad_12 was restricted due to spending caps and higher cost per outcome. No unallocated budget remains."
+  }
+}

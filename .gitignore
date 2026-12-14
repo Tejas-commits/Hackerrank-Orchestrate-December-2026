@@ -1,0 +1,17 @@
+# Environment Variables
+.env
+code/.env
+
+# Python caches
+__pycache__/
+*.pyc
+.venv/
+
+# Submission & transcript artifacts
+log.txt
+agent-trace/
+agent-trace.zip
+code.zip
+output.csv
+chat_transcript.zip
+submission-stage/

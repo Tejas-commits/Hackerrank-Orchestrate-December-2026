@@ -1,0 +1,191 @@
+{
+  "case_id": "case_601",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "timestamp": "2026-12-12T19:41:09.093039+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 21958,
+  "output_tokens": 2260,
+  "total_tokens": 24218,
+  "latency_ms": 6986.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10399,
+      "output_tokens": 1242,
+      "latency_ms": 3976.6,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 11559,
+      "output_tokens": 1018,
+      "latency_ms": 3009.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_12",
+      "ad_13",
+      "ad_14",
+      "ad_146",
+      "ad_15",
+      "ad_16",
+      "ad_17",
+      "ad_192",
+      "ad_193",
+      "case_601",
+      "delivery_2345",
+      "delivery_2346",
+      "delivery_2347",
+      "outcome-report_4924",
+      "outcome-report_4926",
+      "outcome-report_4928",
+      "scope_1361",
+      "scope_1362",
+      "secondary-report_2359",
+      "secondary-report_2360",
+      "secondary-report_2361"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "spend_usd": 732.72,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "spend_usd": 732.72,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1362"
+        },
+        "spend_usd": 862.96,
+        "qualifying_outcomes": 240,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "offer framing",
+        "reference": "ad_17",
+        "proposed_change": "Introduce a specific, time-bound bundle offer (e.g., 'Breakfast Bundle') similar to the Dunkin' $6 Meal Deal.",
+        "reason": "The peer creative (ad_17) uses a high-value, clear-cut bundle offer that drives immediate engagement; Starbucks can leverage this by highlighting a specific 'first order' incentive bundle to lower the cost per outcome.",
+        "source_id": "ad_17"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current video creative (ad_13)",
+          "B: New creative featuring a specific 'First Order' bundle offer"
+        ],
+        "varied": [
+          "offer framing"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "channel"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test if a specific bundle offer reduces the cost per first fulfilled order below the current $4.58 benchmark."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_601",
+        "detail": "Reference extract delivery_2348 confirms the need for engagement targets based on peer performance."
+      },
+      {
+        "source_id": "ad_17",
+        "detail": "Dunkin' peer creative uses a $6 meal deal to drive app-linked breakfast bundle interest."
+      }
+    ],
+    "rationale": "Ad_13 remains the most efficient performer in scope_1361 with a $4.58 cost per outcome, justifying the full allocation of the $130 budget. To improve future performance, I recommend testing a specific bundle offer inspired by the Dunkin' peer creative (ad_17), which effectively uses a clear price-point incentive to drive first-order behavior. While the current budget is fully committed, this creative direction should be prioritized for the next testing cycle to further optimize the cost per first fulfilled order."
+  }
+}

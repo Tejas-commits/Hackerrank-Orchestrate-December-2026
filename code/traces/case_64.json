@@ -1,0 +1,182 @@
+{
+  "case_id": "case_64",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "timestamp": "2026-12-12T19:06:08.295888+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10925,
+  "output_tokens": 2231,
+  "total_tokens": 13156,
+  "latency_ms": 5040.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 4931,
+      "output_tokens": 1058,
+      "latency_ms": 2615.1,
+      "validation_errors": [
+        "evidence_refs_json[0] missing non-empty 'detail'.",
+        "evidence_refs_json[1] missing non-empty 'detail'.",
+        "evidence_refs_json[2] missing non-empty 'detail'.",
+        "evidence_refs_json[3] missing non-empty 'detail'.",
+        "evidence_refs_json[4] missing non-empty 'detail'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5994,
+      "output_tokens": 1173,
+      "latency_ms": 2425.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_131",
+      "ad_132",
+      "ad_133",
+      "ad_134",
+      "ad_184",
+      "case_64",
+      "delivery_1971",
+      "delivery_1972",
+      "delivery_1973",
+      "outcome-report_4142",
+      "outcome-report_4144",
+      "outcome-report_4146",
+      "scope_1089",
+      "scope_1090",
+      "secondary-report_2038",
+      "secondary-report_2039",
+      "secondary-report_2040"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "spend_usd": 294.12,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "spend_usd": 294.12,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_134",
+        "scope": {
+          "scope_id": "scope_1090"
+        },
+        "spend_usd": 358.24,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "element": "ad copy",
+        "reference": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "proposed_change": "Ensure the creative and copy specifically use the views-without-conversions framing as required by placement approval.",
+        "reason": "Placement approval requires the shipped creative to use views-without-conversions creative and copy.",
+        "source_id": "ad_132"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_64",
+        "detail": "Campaign case request specifying placement review rules and budget limits for eligible Texas marketers."
+      },
+      {
+        "source_id": "scope_1089",
+        "detail": "Eligible scope in Texas with a max spend of USD 120.0."
+      },
+      {
+        "source_id": "scope_1090",
+        "detail": "Ineligible scope in New York with null max spend."
+      },
+      {
+        "source_id": "ad_132",
+        "detail": "Ad variant featuring views-without-conversions messaging satisfying placement approval requirements and meeting secondary limits."
+      },
+      {
+        "source_id": "delivery_1972",
+        "detail": "Delivery and funnel reporting reference confirming performance metrics for ad_132 in scope_1089."
+      }
+    ],
+    "rationale": "We fund ad_132 in Texas (scope_1089) with the full $120 budget because placement approval specifically requires the shipped creative to use views-without-conversions creative and copy. Ad_132 meets all secondary metrics with a superior failure rate (6.35%) compared to ad_131, while scope_1090 is ineligible. All $120 is fully allocated to ad_132."
+  }
+}

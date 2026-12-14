@@ -1,0 +1,184 @@
+{
+  "case_id": "case_124",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "timestamp": "2026-12-12T19:08:20.681847+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 11203,
+  "output_tokens": 1238,
+  "total_tokens": 12441,
+  "latency_ms": 3441.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 11203,
+      "output_tokens": 1238,
+      "latency_ms": 3441.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_83",
+      "ad_113",
+      "ad_114",
+      "ad_115",
+      "ad_116",
+      "ad_179",
+      "ad_180",
+      "ad_198",
+      "ad_199",
+      "case_124",
+      "delivery_893",
+      "delivery_894",
+      "delivery_895",
+      "outcome-report_1811",
+      "outcome-report_1813",
+      "outcome-report_1815",
+      "scope_381",
+      "scope_382",
+      "secondary-report_962",
+      "secondary-report_963",
+      "secondary-report_964"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_381"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 73,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_381"
+        },
+        "spend_usd": 383.05,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_381"
+        },
+        "spend_usd": 454.85,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_382"
+        },
+        "spend_usd": 191.55,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "element": "ad copy",
+        "reference": "Ready to share your first Lovable project? Verify that the required workflow works, then publish it and check the URL.",
+        "proposed_change": "Revise copy to emphasize clearer verification instructions and direct guidance on publishing working projects.",
+        "reason": "Ad ad_113 has a settled count of zero qualifying outcomes, satisfying the criteria for a follow-up creative test.",
+        "source_id": "case_124"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_113 original copy",
+          "B: ad_113 revised copy emphasizing workflow verification"
+        ],
+        "varied": [
+          "ad copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "scope_id"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 73,
+        "fits_budget": true,
+        "decision_rule": "Test the revised creative for ad_113 since the current cohort has a settled count of zero qualifying outcomes."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_124",
+        "detail": "Account note recommending a follow-up creative test for ad_113 only if the current cohort has a settled count of zero."
+      },
+      {
+        "source_id": "ad-limit_83",
+        "detail": "Approved spending ceiling for ad_114 under scope_381."
+      },
+      {
+        "source_id": "scope_381",
+        "detail": "Eligible target scope for the campaign."
+      }
+    ],
+    "rationale": "Ad ad_113 has a settled count of zero qualifying outcomes in scope_381, fulfilling the condition to recommend a follow-up creative test. We commit USD 72 to ad_114 according to its active spending limit while keeping USD 73 unallocated. A proposed test for ad_113 fits well within our available unallocated budget."
+  }
+}

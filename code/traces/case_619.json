@@ -1,0 +1,172 @@
+{
+  "case_id": "case_619",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "timestamp": "2026-12-12T19:43:04.446878+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 26297,
+  "output_tokens": 2342,
+  "total_tokens": 28639,
+  "latency_ms": 8315.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8242,
+      "output_tokens": 676,
+      "latency_ms": 1962.6,
+      "validation_errors": [
+        "evidence_refs_json[1] invalid or future source_id='outcome-report_2735'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8959,
+      "output_tokens": 848,
+      "latency_ms": 3343.2,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 3,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9096,
+      "output_tokens": 818,
+      "latency_ms": 3009.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_127",
+      "ad_170",
+      "ad_220",
+      "ad_221",
+      "ad_81",
+      "ad_82",
+      "ad_83",
+      "ad_84",
+      "case_619",
+      "delivery_1300",
+      "delivery_1301",
+      "outcome-report_2736",
+      "outcome-report_2737",
+      "scope_647",
+      "secondary-report_1369",
+      "secondary-report_1370"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 80,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "spend_usd": 106.89,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "spend_usd": 106.89,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "element": "video opening",
+        "reference": "00:02–00:04",
+        "proposed_change": "Replace the static app landing screen with a dynamic shot of fresh produce being added to a cart.",
+        "reason": "Ad 81 currently lacks confirmed outcomes; a more active product demo in the opening may improve conversion rates.",
+        "source_id": "delivery_1300"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_82 (current)",
+          "B: ad_81 (optimized opening)"
+        ],
+        "varied": [
+          "video opening"
+        ],
+        "held_fixed": [
+          "scope_647",
+          "budget_allocation"
+        ],
+        "estimated_cost_usd": 80,
+        "available_for_test_usd": 80,
+        "fits_budget": true,
+        "decision_rule": "If ad_81 achieves 10 outcomes with substitution rate <= 10%, it will be considered for scale."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_127",
+        "detail": "Ad 82 is capped at $80 spend per current approved ceiling."
+      },
+      {
+        "source_id": "scope_647",
+        "detail": "Scope 647 is the only eligible scope for this campaign."
+      }
+    ],
+    "rationale": "Ad 82 is the only variant with confirmed outcomes meeting the 10-outcome threshold, but it is currently capped at $80 by ad-limit_127. We are maintaining the $80 allocation for ad_82 and holding the remaining $80 unallocated to test an optimized version of ad_81, which has not yet produced confirmed outcomes to justify further spend."
+  }
+}

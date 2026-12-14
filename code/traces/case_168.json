@@ -1,0 +1,160 @@
+{
+  "case_id": "case_168",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "timestamp": "2026-12-12T19:11:12.395284+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8158,
+  "output_tokens": 1016,
+  "total_tokens": 9174,
+  "latency_ms": 2726.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8158,
+      "output_tokens": 1016,
+      "latency_ms": 2726.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_87",
+      "ad_151",
+      "ad_152",
+      "ad_196",
+      "ad_197",
+      "ad_28",
+      "ad_29",
+      "ad_30",
+      "ad_31",
+      "case_168",
+      "delivery_929",
+      "delivery_930",
+      "delivery_931",
+      "outcome-report_1893",
+      "outcome-report_1895",
+      "outcome-report_1897",
+      "scope_404",
+      "scope_405",
+      "secondary-report_1000",
+      "secondary-report_998",
+      "secondary-report_999"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 73,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "spend_usd": 470.7,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "spend_usd": 558.95,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_405"
+        },
+        "spend_usd": 235.35,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 23.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "element": "ad copy",
+        "reference": "Bring four eligible phones and see whether your household qualifies...",
+        "proposed_change": "Revise the primary call-to-action copy to emphasize verifying phone compatibility before initiating port transfers for all four lines.",
+        "reason": "Ad_28 recorded zero qualifying outcomes despite positive click traffic, warranting a follow-up creative test given its settled count of zero.",
+        "source_id": "case_168"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_168",
+        "detail": "Account note confirms recommending a follow-up creative test for ad_28 only if the current cohort has a settled count of zero."
+      },
+      {
+        "source_id": "ad-limit_87",
+        "detail": "Current approved ceiling for scope_404 ad_29 delivery line is USD 72."
+      }
+    ],
+    "rationale": "Following the disappointing launch for ad_28 with a settled count of zero qualifying outcomes in scope_404, we allocate the baseline USD 72 to ad_29 while holding USD 73 unallocated. Because ad_28 has a settled count of zero, a follow-up creative test and copy revision are recommended as requested."
+  }
+}

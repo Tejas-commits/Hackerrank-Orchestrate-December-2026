@@ -1,0 +1,171 @@
+{
+  "case_id": "case_201",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "timestamp": "2026-12-12T19:13:12.143911+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10900,
+  "output_tokens": 1058,
+  "total_tokens": 11958,
+  "latency_ms": 2850.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10900,
+      "output_tokens": 1058,
+      "latency_ms": 2850.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_208",
+      "ad-limit_209",
+      "ad_156",
+      "ad_194",
+      "ad_195",
+      "ad_41",
+      "ad_42",
+      "ad_43",
+      "ad_44",
+      "ad_45",
+      "case_201",
+      "delivery_1476",
+      "delivery_1477",
+      "delivery_1478",
+      "outcome-report_3105",
+      "outcome-report_3107",
+      "outcome-report_3109",
+      "scope_760",
+      "scope_761",
+      "secondary-report_1545",
+      "secondary-report_1546",
+      "secondary-report_1547"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_761"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 45,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "spend_usd": 1242.56,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_760"
+        },
+        "spend_usd": 1242.56,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_761"
+        },
+        "spend_usd": 1320.16,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 16.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_201",
+        "detail": "Campaign context and request details for budget allocation."
+      },
+      {
+        "source_id": "ad-limit_208",
+        "detail": "Placement approval for ad_41 in scope_760."
+      },
+      {
+        "source_id": "ad-limit_209",
+        "detail": "Placement approval for ad_42 in scope_760."
+      },
+      {
+        "source_id": "scope_760",
+        "detail": "California scope with max spend of 80.0 USD."
+      },
+      {
+        "source_id": "scope_761",
+        "detail": "Texas scope with max spend of 35.0 USD."
+      }
+    ],
+    "rationale": "Funding is allocated to the approved creative variants and markets supported by performance data and active limits. Specifically, ad_41 receives its maximum spend in California (scope_760) due to superior cost-per-outcome efficiency, while ad_42 is funded in Texas (scope_761) up to its limit. The remaining budget is left unallocated as dictated by market caps."
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "case_id": "case_536",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-23",
+  "timestamp": "2026-12-12T19:35:14.132138+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 34982,
+  "output_tokens": 2340,
+  "total_tokens": 37322,
+  "latency_ms": 6534.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 16898,
+      "output_tokens": 1315,
+      "latency_ms": 3756.9,
+      "validation_errors": [
+        "comparisons_json[1] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 18084,
+      "output_tokens": 1025,
+      "latency_ms": 2777.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 6,
+    "valid_source_ids": [
+      "ab-test_536",
+      "ad-limit_849",
+      "ad-limit_850",
+      "ad_107",
+      "ad_108",
+      "ad_109",
+      "ad_110",
+      "ad_111",
+      "ad_112",
+      "ad_177",
+      "ad_178",
+      "ad_191",
+      "ad_204",
+      "ad_205",
+      "case_536",
+      "delivery_2309",
+      "delivery_2310",
+      "delivery_2311",
+      "outcome-report_4855",
+      "outcome-report_5244",
+      "outcome-report_5245",
+      "scope_1333",
+      "scope_1334",
+      "secondary-report_2326",
+      "secondary-report_2327",
+      "secondary-report_2328",
+      "video-segment_585",
+      "video-segment_586",
+      "video-segment_587",
+      "video-segment_588",
+      "video-segment_589",
+      "video-segment_590"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_204",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 34,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 46,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_178",
+        "scope": {
+          "scope_id": "scope_1334"
+        },
+        "spend_usd": 342.36,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_205",
+        "element": "video closing",
+        "reference": "00:21.9–00:23.4",
+        "proposed_change": "Increase visual emphasis on the 'Get started today' CTA button overlay.",
+        "reason": "Segment analysis shows higher engagement (0.61 clicks/100 playbacks) in this window compared to the current baseline, suggesting this specific framing drives the primary outcome.",
+        "source_id": "video-segment_586"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_536",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA presentation",
+          "visual framing"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination"
+        ],
+        "finding": "ad_205 outperformed ad_204 with a cost per outcome of 7.87 USD vs 10.65 USD."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_205 creative",
+          "B: ad_205 with increased CTA visual emphasis"
+        ],
+        "varied": [
+          "CTA visual prominence"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Compare conversion rate of the CTA button visual emphasis against the control."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_536",
+        "detail": "Performance comparison between ad_204 and ad_205."
+      },
+      {
+        "source_id": "video-segment_586",
+        "detail": "High engagement segment identified for ad_205."
+      }
+    ],
+    "rationale": "Ad_205 is the clear winner with a lower cost per outcome of 7.87 USD. We are allocating the full budget to ad_205 to maximize test-mode checkout completions. A follow-up test is proposed to optimize the CTA visual prominence, which is feasible within the current budget constraints."
+  }
+}

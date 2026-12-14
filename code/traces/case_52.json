@@ -1,0 +1,216 @@
+{
+  "case_id": "case_52",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "timestamp": "2026-12-12T19:05:10.036452+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 7248,
+  "output_tokens": 1438,
+  "total_tokens": 8686,
+  "latency_ms": 3497.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7248,
+      "output_tokens": 1438,
+      "latency_ms": 3497.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_52",
+      "ad-limit_703",
+      "ad-limit_704",
+      "ad_167",
+      "ad_188",
+      "ad_71",
+      "ad_72",
+      "ad_73",
+      "ad_74",
+      "case_52",
+      "delivery_621",
+      "delivery_622",
+      "delivery_623",
+      "delivery_624",
+      "outcome-report_1298",
+      "outcome-report_1300",
+      "outcome-report_1302",
+      "outcome-report_1304",
+      "scope_191",
+      "scope_192",
+      "scope_193",
+      "secondary-report_714",
+      "secondary-report_715",
+      "secondary-report_716",
+      "secondary-report_717"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "spend_usd": 211.32,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "spend_usd": 352.23,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_192"
+        },
+        "spend_usd": 299.37,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_193"
+        },
+        "spend_usd": 140.91,
+        "qualifying_outcomes": 57,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "storefront artwork render",
+        "reference": "Top 76% of image height",
+        "proposed_change": "Render only the top 76% of the common storefront photo with the supplied Nashik caption and CTA unchanged, excluding any artwork showing another store address.",
+        "reason": "Comply with signed storefront artwork clearance rules for the Nashik booking.",
+        "source_id": "ad-limit_703"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_52",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Caption opening sentence"
+        ],
+        "held_fixed": [
+          "Design controls",
+          "Offer and CTA",
+          "Media and original body copy",
+          "Market",
+          "Channel",
+          "Delivery dates"
+        ],
+        "finding": "Arm 01 (ad_71) achieved a lower cost per outcome ($7.34 vs $8.80) in scope_191 while maintaining valid campaign code rates below 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_52",
+        "detail": "Campaign case request and objective parameters."
+      },
+      {
+        "source_id": "scope_191",
+        "detail": "Nashik eligible target scope."
+      },
+      {
+        "source_id": "ad-limit_703",
+        "detail": "Nashik storefront artwork clearance and top 76% render constraint."
+      },
+      {
+        "source_id": "ab-test_52",
+        "detail": "Nashik receipt pilot performance summary across arms."
+      }
+    ],
+    "rationale": "Allocated the full USD 150 budget to ad_71 in scope_191 based on confirmed primary cost-per-outcome performance. Reconciled assignment audits showing ad_71 successfully met the secondary invalid code rate threshold (<10%). Enforced the signed storefront artwork clearance restricting the display to the top 76% of the common storefront photo with the Nashik caption."
+  }
+}

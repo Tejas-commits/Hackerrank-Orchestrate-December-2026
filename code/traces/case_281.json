@@ -1,0 +1,193 @@
+{
+  "case_id": "case_281",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "timestamp": "2026-12-12T19:17:14.859583+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8840,
+  "output_tokens": 1408,
+  "total_tokens": 10248,
+  "latency_ms": 3586.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8840,
+      "output_tokens": 1408,
+      "latency_ms": 3586.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_100",
+      "ad_135",
+      "ad_136",
+      "ad_137",
+      "ad_138",
+      "ad_185",
+      "ad_186",
+      "ad_206",
+      "ad_207",
+      "case_281",
+      "delivery_1028",
+      "delivery_1029",
+      "delivery_1030",
+      "outcome-report_2123",
+      "outcome-report_2125",
+      "outcome-report_2127",
+      "scope_469",
+      "scope_470",
+      "secondary-report_1097",
+      "secondary-report_1098",
+      "secondary-report_1099"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "spend_usd": 440.28,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "spend_usd": 522.84,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_470"
+        },
+        "spend_usd": 220.16,
+        "qualifying_outcomes": 8,
+        "opening_cuts": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 27.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "element": "copy and opening hooks",
+        "reference": "media/cursor/review-agent-work-faster-1594766782215046.mp4 (00:00–00:02)",
+        "proposed_change": "Update ad_135 copy and hook to explicitly mention running the starter tests before submission, aligning with successful variants like ad_136.",
+        "reason": "ad_135 has a settled count of zero qualifying outcomes on scope_469, meeting the condition for a follow-up creative test.",
+        "source_id": "ad_135"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_135 (original launch copy)",
+          "B: ad_185 (revised starter test copy)"
+        ],
+        "varied": [
+          "ad copy and call to action"
+        ],
+        "held_fixed": [
+          "scope_469",
+          "video asset media path"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 63,
+        "fits_budget": true,
+        "decision_rule": "If arm B achieves a positive conversion rate while meeting secondary test failure limits, replace ad_135."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_281",
+        "detail": "Client request regarding ad_135 cohort settled count of zero and follow-up creative test recommendation."
+      },
+      {
+        "source_id": "scope_469",
+        "detail": "Eligible delivery scope in US Northeast for YouTube in-feed desktop."
+      },
+      {
+        "source_id": "ad-limit_100",
+        "detail": "Current approved ceiling for ad_136 on scope_469 restricting allocation to USD 62."
+      },
+      {
+        "source_id": "ad_135",
+        "detail": "Underperforming ad variant with zero qualifying outcomes on scope_469."
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Performing ad variant with 44 qualifying outcomes at USD 11.88 cost per outcome."
+      }
+    ],
+    "rationale": "Following the disappointing launch and confirmed zero qualifying outcomes for ad_135 on scope_469, we commit USD 62 to the passing variant ad_136 while keeping USD 63 unallocated. Because ad_135 has a settled count of zero, we propose a follow-up creative test comparing ad_135 against ad_185 within our available test budget."
+  }
+}

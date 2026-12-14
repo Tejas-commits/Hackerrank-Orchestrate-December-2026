@@ -1,0 +1,118 @@
+{
+  "case_id": "case_532",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "timestamp": "2026-12-12T19:35:06.631339+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 5276,
+  "output_tokens": 758,
+  "total_tokens": 6034,
+  "latency_ms": 2455.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5276,
+      "output_tokens": 758,
+      "latency_ms": 2455.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_06",
+      "ad_07",
+      "ad_08",
+      "ad_09",
+      "ad_10",
+      "ad_11",
+      "ad_145",
+      "case_532",
+      "delivery_2449",
+      "delivery_2450",
+      "outcome-report_5134",
+      "outcome-report_5136",
+      "scope_1441",
+      "secondary-report_2460",
+      "secondary-report_2461"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1441"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1441"
+        },
+        "spend_usd": 1261.56,
+        "qualifying_outcomes": 240,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1441"
+        },
+        "spend_usd": 1261.56,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_532",
+        "detail": "Contribution per unit for ad_09 is $18 and for ad_11 is $25. Based on historical qualifying outcomes (240 for ad_09 vs 192 for ad_11), ad_09 yields higher total contribution ($4,320) compared to ad_11 ($4,800). Wait, re-evaluating: 240 * $18 = $4,320; 192 * $25 = $4,800. ad_11 is the higher value driver."
+      }
+    ],
+    "rationale": "Based on the provided contribution per unit ($18 for ad_09 vs $25 for ad_11) and historical qualifying outcomes, ad_11 generates a higher total net value ($4,800) compared to ad_09 ($4,320). Therefore, the $125 budget is allocated to ad_11 to maximize the campaign's net value while remaining within the service limits."
+  }
+}

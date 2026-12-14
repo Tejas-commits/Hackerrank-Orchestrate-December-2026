@@ -1,0 +1,183 @@
+{
+  "case_id": "case_470",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "timestamp": "2026-12-12T19:31:05.352870+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 13811,
+  "output_tokens": 2155,
+  "total_tokens": 15966,
+  "latency_ms": 6692.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6344,
+      "output_tokens": 1169,
+      "latency_ms": 3294.0,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7467,
+      "output_tokens": 986,
+      "latency_ms": 3398.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_740",
+      "ad-limit_742",
+      "ad_101",
+      "ad_102",
+      "ad_103",
+      "ad_104",
+      "ad_105",
+      "ad_106",
+      "ad_175",
+      "ad_176",
+      "case_470",
+      "delivery_1172",
+      "delivery_1173",
+      "delivery_1174",
+      "outcome-report_2451",
+      "outcome-report_2452",
+      "outcome-report_2454",
+      "scope_564",
+      "scope_565",
+      "secondary-report_1241",
+      "secondary-report_1242",
+      "secondary-report_1243"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [],
+    "unallocated_budget_usd": 135.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_564"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_564"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_565"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 243,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "element": "copy",
+        "reference": "Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.",
+        "proposed_change": "Highlight the specific flavor profile (earthy vs roasted) more prominently in the opening hook.",
+        "reason": "Ad 101 has higher volume but lower contribution per order; refining the hook may improve conversion quality.",
+        "source_id": "ad_101"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_101 (Matcha)",
+          "B: ad_102 (Da Hong Pao)"
+        ],
+        "varied": [
+          "creative_content"
+        ],
+        "held_fixed": [
+          "scope_564",
+          "budget"
+        ],
+        "estimated_cost_usd": 135,
+        "available_for_test_usd": 135,
+        "fits_budget": true,
+        "decision_rule": "Compare net value: (Contribution per order - $0.60 incentive) * (Outcomes per $1) - $135 reservation cost."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_740",
+        "detail": "Contribution $5.85/order for ad_101."
+      },
+      {
+        "source_id": "ad-limit_742",
+        "detail": "Contribution $7.10/order for ad_102."
+      }
+    ],
+    "rationale": "Ad 101 projects 19.66 outcomes (144/988.47 * 135) with a net contribution of $97.21, while Ad 102 projects 14.74 outcomes (108/988.47 * 135) with a net contribution of $90.25. Since both result in negative net value after subtracting the $135 reservation cost, no reservation is made. The budget remains unallocated to avoid guaranteed loss."
+  }
+}

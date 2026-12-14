@@ -1,0 +1,174 @@
+{
+  "case_id": "case_390",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "timestamp": "2026-12-12T19:23:15.233426+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 39861,
+  "output_tokens": 2385,
+  "total_tokens": 42246,
+  "latency_ms": 9146.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 12752,
+      "output_tokens": 694,
+      "latency_ms": 2717.3,
+      "validation_errors": [
+        "evidence_refs_json[1] invalid or future source_id='outcome-report_2331'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 13487,
+      "output_tokens": 863,
+      "latency_ms": 2845.8,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 3,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 13622,
+      "output_tokens": 828,
+      "latency_ms": 3583.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_107",
+      "ad_117",
+      "ad_118",
+      "ad_119",
+      "ad_120",
+      "ad_121",
+      "ad_122",
+      "ad_181",
+      "ad_200",
+      "ad_201",
+      "case_390",
+      "delivery_1119",
+      "delivery_1120",
+      "outcome-report_2332",
+      "outcome-report_2333",
+      "scope_529",
+      "secondary-report_1188",
+      "secondary-report_1189"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_529"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 75,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_529"
+        },
+        "spend_usd": 82.11,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_529"
+        },
+        "spend_usd": 82.11,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "element": "video opening",
+        "reference": "00:00–00:10",
+        "proposed_change": "Shift focus from the airport meeting to the product demo of the Soundgear Clips fit.",
+        "reason": "Ad 117 is currently pending outcome data; optimizing the opening to highlight product utility earlier may improve conversion rates to meet the 9-outcome threshold.",
+        "source_id": "ad_117"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_118 (current)",
+          "B: ad_117 (optimized)"
+        ],
+        "varied": [
+          "video opening"
+        ],
+        "held_fixed": [
+          "scope_529",
+          "budget"
+        ],
+        "estimated_cost_usd": 75,
+        "available_for_test_usd": 75,
+        "fits_budget": true,
+        "decision_rule": "If ad_117 achieves 9+ outcomes with return rate <= 10%, it will be considered for scale."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_107",
+        "detail": "Ad 118 is capped at $75 spend for scope 529."
+      },
+      {
+        "source_id": "scope_529",
+        "detail": "Scope 529 is the only eligible delivery area for this campaign."
+      }
+    ],
+    "rationale": "Ad 118 has successfully met the 9-outcome threshold and is currently capped at $75, so we have allocated the remaining capacity to it. The remaining $75 is reserved for testing an optimized version of ad 117, which currently lacks sufficient outcome data, to determine if it can meet the performance criteria."
+  }
+}

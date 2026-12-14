@@ -1,0 +1,160 @@
+{
+  "case_id": "case_101",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "timestamp": "2026-12-12T19:08:04.517089+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6375,
+  "output_tokens": 1040,
+  "total_tokens": 7415,
+  "latency_ms": 2840.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6375,
+      "output_tokens": 1040,
+      "latency_ms": 2840.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_650",
+      "ad-limit_653",
+      "ad_101",
+      "ad_102",
+      "ad_103",
+      "ad_104",
+      "ad_105",
+      "ad_106",
+      "ad_175",
+      "ad_176",
+      "case_101",
+      "delivery_2005",
+      "delivery_2006",
+      "delivery_2007",
+      "outcome-report_4213",
+      "outcome-report_4215",
+      "outcome-report_4217",
+      "scope_1113",
+      "scope_1114",
+      "secondary-report_2068",
+      "secondary-report_2069",
+      "secondary-report_2070"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1113"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1113"
+        },
+        "spend_usd": 709.17,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1113"
+        },
+        "spend_usd": 709.17,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_106",
+        "scope": {
+          "scope_id": "scope_1114"
+        },
+        "spend_usd": 842.17,
+        "qualifying_outcomes": 203,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_101",
+        "detail": "Campaign request specifies selecting image placements and visual elements for CHAGEE based on store pickup availability and cancellation review."
+      },
+      {
+        "source_id": "ad-limit_650",
+        "detail": "Participating shops can safely show the Da Hong Pao with Cap only (ad_102); matcha hero or two served drinks are outside the placement."
+      },
+      {
+        "source_id": "ad-limit_653",
+        "detail": "Ad 101 cross-check confirms only the Da Hong Pao with Cap single served cup is permitted by shop availability rules."
+      },
+      {
+        "source_id": "scope_1113",
+        "detail": "Eligible Los Angeles scope for mobile iOS feed placement with a max spend of USD 135."
+      }
+    ],
+    "rationale": "Based on store pickup availability and active placement limits, ad_102 (Da Hong Pao Milk Tea with Cap) is the correct image to deploy today, as participating shops can only support the single served cocoa-topped cup. Ad_101 features matcha and two drinks which are currently outside store placement rules. The budget of USD 135 is fully allocated to ad_102 in scope_1113 while keeping cancellation rates well within the 8% limit."
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "case_id": "case_275",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "timestamp": "2026-12-12T19:17:14.336965+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 13587,
+  "output_tokens": 2882,
+  "total_tokens": 16469,
+  "latency_ms": 7539.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6125,
+      "output_tokens": 1365,
+      "latency_ms": 3858.8,
+      "validation_errors": [
+        "evidence_refs_json[0] missing non-empty 'detail'.",
+        "evidence_refs_json[1] missing non-empty 'detail'.",
+        "evidence_refs_json[2] missing non-empty 'detail'.",
+        "evidence_refs_json[3] missing non-empty 'detail'.",
+        "evidence_refs_json[4] missing non-empty 'detail'.",
+        "evidence_refs_json[5] missing non-empty 'detail'.",
+        "evidence_refs_json[6] missing non-empty 'detail'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7462,
+      "output_tokens": 1517,
+      "latency_ms": 3680.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80",
+      "case_275",
+      "delivery_719",
+      "delivery_720",
+      "delivery_721",
+      "outcome-report_1494",
+      "outcome-report_1496",
+      "outcome-report_1498",
+      "scope_257",
+      "scope_258",
+      "secondary-report_816",
+      "secondary-report_817",
+      "secondary-report_818"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "spend_usd": 120,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 33.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "spend_usd": 120,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 13.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_258"
+        },
+        "spend_usd": 115,
+        "qualifying_outcomes": 25,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "image visual setting and copy framing",
+        "reference": "ad_78 and ad_77",
+        "proposed_change": "Depict a small-fleet owner actively loading or using the van in a real-world urban work setting, and incorporate a clear incentive or duration hook (such as referencing government grant eligibility or a flexible test drive period inspired by Ford Pro UK).",
+        "reason": "Peer creative from Ford Pro UK (ad_78 and ad_77) successfully connects the vehicle to professional utility and tangible value propositions like grants or extended test drives, whereas Renault's studio shots (ad_75) underperform on dealer no-show rates.",
+        "source_id": "ad_78"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Studio-shot Renault Kangoo van ad (ad_76)",
+          "B: New real-world urban work setting ad incorporating grant/incentive framing inspired by Ford Pro UK"
+        ],
+        "varied": [
+          "Visual background (studio gradient vs. real-world urban delivery setting)",
+          "Copy framing (standard test drive booking vs. grant eligibility / extended utility hook)"
+        ],
+        "held_fixed": [
+          "Greater London scope (scope_257)",
+          "Call to action",
+          "Target audience of small-fleet owners"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 25,
+        "fits_budget": false,
+        "decision_rule": "If arm B achieves a lower cost per attended test drive and satisfies the dealer no-show rate limit below 18%, roll out the new creative format across Greater London."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_275",
+        "detail": "Case context requesting a brief for a new still-image ad in Greater London and spend allocation."
+      },
+      {
+        "source_id": "scope_257",
+        "detail": "Greater London scope defining the eligible audience and maximum spend limit of USD 130."
+      },
+      {
+        "source_id": "scope_258",
+        "detail": "West Midlands scope which is currently marked as ineligible."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Underperforming Renault studio ad variant failing the dealer no-show rate limit."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Top-performing compliant Renault ad variant meeting all primary and secondary success criteria in Greater London."
+      },
+      {
+        "source_id": "ad_77",
+        "detail": "Peer ad from Ford Pro UK demonstrating effective incentive and duration messaging."
+      },
+      {
+        "source_id": "ad_78",
+        "detail": "Peer ad from Ford Pro UK demonstrating real-world urban work setting and grant messaging."
+      }
+    ],
+    "rationale": "We allocate the maximum allowed USD 130 to the top-performing and compliant ad variant ad_76 in Greater London (scope_257), leaving USD 25 unallocated due to scope spend caps. To improve future performance and address high no-show rates seen in studio variants like ad_75, we propose a new creative brief borrowing real-world utility cues and grant messaging from Ford Pro UK's peer ads."
+  }
+}

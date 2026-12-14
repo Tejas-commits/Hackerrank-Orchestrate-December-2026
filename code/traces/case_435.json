@@ -1,0 +1,208 @@
+{
+  "case_id": "case_435",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "timestamp": "2026-12-12T19:27:09.813383+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 10190,
+  "output_tokens": 1398,
+  "total_tokens": 11588,
+  "latency_ms": 4652.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10190,
+      "output_tokens": 1398,
+      "latency_ms": 4652.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 6,
+    "valid_source_ids": [
+      "ab-test_435",
+      "ad-limit_945",
+      "ad-limit_946",
+      "ad_170",
+      "ad_220",
+      "ad_221",
+      "ad_81",
+      "ad_82",
+      "ad_83",
+      "ad_84",
+      "case_435",
+      "delivery_2249",
+      "delivery_2250",
+      "delivery_2251",
+      "outcome-report_4731",
+      "outcome-report_5276",
+      "outcome-report_5277",
+      "scope_1289",
+      "scope_1290",
+      "secondary-report_2275",
+      "secondary-report_2276",
+      "secondary-report_2277",
+      "video-segment_621",
+      "video-segment_622",
+      "video-segment_623",
+      "video-segment_624",
+      "video-segment_625",
+      "video-segment_626"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_221",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 82,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_83",
+        "scope": {
+          "scope_id": "scope_1290"
+        },
+        "spend_usd": 520.26,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "element": "video opening",
+        "reference": "00:03–00:05",
+        "proposed_change": "Shorten the opening shot of the smartphone app screen to 1.5 seconds to accelerate the transition to the husband's kitchen scene.",
+        "reason": "Video segment analysis shows higher CTA click-through rates in the later kitchen-counter segments (00:06.7–00:10.5) compared to the initial app screen, suggesting faster pacing may improve engagement.",
+        "source_id": "video-segment_625"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_435",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "creative narrative (family table vs. kitchen-counter)"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination"
+        ],
+        "finding": "The kitchen-counter creative (ad_220) outperformed the family table version (ad_221) with a lower cost per outcome ($6.04 vs $8.10) while maintaining a substitution rate within limits."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_220 (standard pacing)",
+          "B: ad_220 with accelerated 00:03–00:05 opening"
+        ],
+        "varied": [
+          "video pacing"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "estimated_cost_usd": 160,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "If cost per outcome remains stable or improves, adopt accelerated pacing for all future grocery basket campaigns."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_435",
+        "detail": "Completed A/B test comparing ad_221 and ad_220 in Atlanta."
+      },
+      {
+        "source_id": "video-segment_625",
+        "detail": "Segment analysis showing high CTA click-through rate for ad_220."
+      }
+    ],
+    "rationale": "Ad_220 is the clear winner for the Atlanta grocery account, delivering a significantly lower cost per outcome than ad_221. We are allocating the full $160 budget to ad_220 to maximize first-basket conversions. A follow-up test on video pacing is proposed to further optimize engagement, though it currently lacks available testing budget."
+  }
+}

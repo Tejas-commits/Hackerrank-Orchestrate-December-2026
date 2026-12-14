@@ -1,0 +1,169 @@
+{
+  "case_id": "case_266",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-14",
+  "timestamp": "2026-12-12T19:17:04.184816+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6055,
+  "output_tokens": 1077,
+  "total_tokens": 7132,
+  "latency_ms": 2938.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6055,
+      "output_tokens": 1077,
+      "latency_ms": 2938.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_240",
+      "ad-limit_241",
+      "ad_160",
+      "ad_161",
+      "ad_54",
+      "ad_55",
+      "ad_56",
+      "ad_57",
+      "case_266",
+      "delivery_1560",
+      "delivery_1561",
+      "delivery_1562",
+      "outcome-report_3283",
+      "outcome-report_3285",
+      "outcome-report_3287",
+      "scope_810",
+      "scope_811",
+      "secondary-report_1629",
+      "secondary-report_1630",
+      "secondary-report_1631"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_810"
+        },
+        "allocation_usd": 65
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_811"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_810"
+        },
+        "spend_usd": 365.16,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.02,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_810"
+        },
+        "spend_usd": 365.16,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 15.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_811"
+        },
+        "spend_usd": 388,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 24.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_266",
+        "detail": "Campaign request and budget instructions."
+      },
+      {
+        "source_id": "scope_810",
+        "detail": "US Northeast scope allocation and limit."
+      },
+      {
+        "source_id": "scope_811",
+        "detail": "US West Coast scope allocation and limit."
+      },
+      {
+        "source_id": "ad-limit_240",
+        "detail": "Placement approval for ad_54 in scope_810."
+      },
+      {
+        "source_id": "ad-limit_241",
+        "detail": "Placement approval for ad_55 in scope_810."
+      }
+    ],
+    "rationale": "Ad variant ad_54 significantly outperforms ad_55 in the Northeast scope (scope_810) with a lower cost per attended qualified demo ($7.02 vs $13.04) while meeting the secondary no-show rate limit. We allocate the maximum approved spend of USD 65 to ad_54 in scope_810 and USD 35 to ad_55 in the West Coast scope (scope_811) per baseline allocations and active placement rules, leaving USD 30 unallocated."
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "case_id": "case_157",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-16",
+  "timestamp": "2026-12-12T19:11:07.131774+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 4957,
+  "output_tokens": 1055,
+  "total_tokens": 6012,
+  "latency_ms": 2588.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 4957,
+      "output_tokens": 1055,
+      "latency_ms": 2588.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_100",
+      "ad_174",
+      "ad_97",
+      "ad_98",
+      "ad_99",
+      "case_157",
+      "delivery_2044",
+      "delivery_2045",
+      "delivery_2046",
+      "outcome-report_4295",
+      "outcome-report_4297",
+      "outcome-report_4299",
+      "scope_1141",
+      "scope_1142",
+      "secondary-report_2101",
+      "secondary-report_2102",
+      "secondary-report_2103"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1141"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1141"
+        },
+        "spend_usd": 513.18,
+        "qualifying_outcomes": 114,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1141"
+        },
+        "spend_usd": 513.18,
+        "qualifying_outcomes": 114,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_1142"
+        },
+        "spend_usd": 625.02,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "ad copy",
+        "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "proposed_change": "Update wording to explicitly emphasize first app order browsing and drop availability prior to install.",
+        "reason": "Placement approval requires shipped creative to use first app order browsing wording and visual to reduce low-intent installs.",
+        "source_id": "case_157"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_157",
+        "detail": "Placement review requires shipped creative to use first app order browsing wording and visual."
+      },
+      {
+        "source_id": "scope_1141",
+        "detail": "Eligible scope in Colorado, US for mobile Instagram feed targeting first-time PUMA app shoppers."
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Eligible campaign ad variant meeting secondary uninstall limits and matching baseline allocation."
+      }
+    ],
+    "rationale": "Funded the eligible baseline ad ad_97 in scope_1141 for USD 130, satisfying the maximum allocatable budget without any unallocated residue. Ad_97 meets all primary cost-per-outcome and secondary uninstall limit criteria while complying with regional constraints. Creative recommendations have been aligned with placement review guidelines to ensure first-order browsing wording is emphasized."
+  }
+}

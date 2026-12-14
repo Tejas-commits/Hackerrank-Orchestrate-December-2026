@@ -1,0 +1,190 @@
+{
+  "case_id": "case_521",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "timestamp": "2026-12-12T19:33:32.559510+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 13067,
+  "output_tokens": 2096,
+  "total_tokens": 15163,
+  "latency_ms": 11384.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6013,
+      "output_tokens": 1089,
+      "latency_ms": 4594.5,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7054,
+      "output_tokens": 1007,
+      "latency_ms": 6790.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80",
+      "case_521",
+      "delivery_1224",
+      "delivery_1225",
+      "delivery_1226",
+      "outcome-report_2562",
+      "outcome-report_2564",
+      "outcome-report_2566",
+      "scope_598",
+      "scope_599",
+      "secondary-report_1293",
+      "secondary-report_1294",
+      "secondary-report_1295"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_598"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_598"
+        },
+        "spend_usd": 484.15,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_598"
+        },
+        "spend_usd": 484.15,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_599"
+        },
+        "spend_usd": 605.15,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "element": "cta",
+        "reference": "Book Now",
+        "proposed_change": "Update CTA to 'Learn More' to match the higher-performing ad_75 funnel conversion rate.",
+        "reason": "Ad_76 has a superior no-show rate (16%) but higher cost-per-outcome; aligning the CTA may improve click-through efficiency while maintaining the lower no-show rate.",
+        "source_id": "ad_76"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_75 (Current high-performer)",
+          "B: ad_76 (Lower no-show rate)"
+        ],
+        "varied": [
+          "cta"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "budget"
+        ],
+        "estimated_cost_usd": 155,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Test if aligning ad_76's CTA with ad_75 improves cost-per-outcome while preserving the 16% no-show rate."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_521",
+        "detail": "Client objective is cost-per-outcome optimization with a strict 18% dealer no-show rate cap."
+      },
+      {
+        "source_id": "scope_598",
+        "detail": "Only eligible scope for current budget allocation."
+      }
+    ],
+    "rationale": "Ad_75 remains the most efficient performer for cost-per-outcome ($4.40) while meeting the 18% no-show rate limit, justifying the full allocation of the remaining $155. A future test is proposed to optimize ad_76's CTA, as its 16% no-show rate is superior to ad_75's 18%, potentially offering a better long-term balance if cost-per-outcome can be improved."
+  }
+}

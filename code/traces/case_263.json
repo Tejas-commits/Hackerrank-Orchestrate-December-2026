@@ -1,0 +1,154 @@
+{
+  "case_id": "case_263",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "timestamp": "2026-12-12T19:16:14.129720+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 4035,
+  "output_tokens": 951,
+  "total_tokens": 4986,
+  "latency_ms": 2822.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 4035,
+      "output_tokens": 951,
+      "latency_ms": 2822.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_99",
+      "ad_162",
+      "ad_163",
+      "ad_58",
+      "ad_59",
+      "ad_60",
+      "ad_61",
+      "ad_62",
+      "case_263",
+      "delivery_1013",
+      "delivery_1014",
+      "delivery_1015",
+      "outcome-report_2089",
+      "outcome-report_2090",
+      "outcome-report_2093",
+      "scope_459",
+      "scope_460",
+      "secondary-report_1082",
+      "secondary-report_1083",
+      "secondary-report_1084"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_459"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_459"
+        },
+        "spend_usd": 265.16,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_459"
+        },
+        "spend_usd": 314.84,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_460"
+        },
+        "spend_usd": 132.56,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 16.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_263",
+        "detail": "Client asks whether to revise the next creative after a disappointing launch for first verified two-channel cross-posts under campaign_13."
+      },
+      {
+        "source_id": "ad-limit_99",
+        "detail": "Approved ceiling of USD 67 for ad_61 under scope_459."
+      },
+      {
+        "source_id": "scope_459",
+        "detail": "Eligible US Eastern scope for small teams with a launch post saved."
+      }
+    ],
+    "rationale": "We allocate USD 67 to ad_61 under scope_459 based on the verified ad limit, leaving USD 68 unallocated from the total USD 135 budget. Since ad_58's current cohort does not have a settled count of zero dashboard display count placeholder notwithstanding, we do not recommend a follow-up creative test for ad_58. The remaining budget is held pending final settlement and outcome verification."
+  }
+}

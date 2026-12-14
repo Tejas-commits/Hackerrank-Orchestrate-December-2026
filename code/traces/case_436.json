@@ -1,0 +1,123 @@
+{
+  "case_id": "case_436",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "timestamp": "2026-12-12T19:27:10.410578+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 5699,
+  "output_tokens": 734,
+  "total_tokens": 6433,
+  "latency_ms": 3712.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5699,
+      "output_tokens": 734,
+      "latency_ms": 3712.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_341",
+      "ad-limit_343",
+      "ad_166",
+      "ad_67",
+      "ad_68",
+      "ad_69",
+      "ad_70",
+      "case_436",
+      "delivery_1720",
+      "delivery_1721",
+      "outcome-report_3615",
+      "outcome-report_3617",
+      "scope_919",
+      "scope_920",
+      "secondary-report_1789",
+      "secondary-report_1790"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_920"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 73,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_919"
+        },
+        "spend_usd": 1344.72,
+        "qualifying_outcomes": 234,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_920"
+        },
+        "spend_usd": 1344.72,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_341",
+        "detail": "Scope 919 (Greater London) is currently restricted to 0 spend for ad_67 until 2026-12-21."
+      },
+      {
+        "source_id": "ad-limit_343",
+        "detail": "Scope 920 (West Midlands) has approved local backup capacity of 72 USD."
+      }
+    ],
+    "rationale": "The campaign is constrained by local fulfillment availability, with Greater London (scope_919) currently at zero capacity until the next release on 2026-12-21. We have allocated the remaining 72 USD of approved backup capacity to the West Midlands (scope_920) to support fulfilled multipack orders. The remaining 73 USD is held unallocated due to the lack of eligible, active capacity in the current fulfillment window."
+  }
+}

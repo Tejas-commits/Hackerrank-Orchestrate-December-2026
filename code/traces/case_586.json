@@ -1,0 +1,159 @@
+{
+  "case_id": "case_586",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "timestamp": "2026-12-12T19:39:16.494434+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6406,
+  "output_tokens": 932,
+  "total_tokens": 7338,
+  "latency_ms": 2820.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6406,
+      "output_tokens": 932,
+      "latency_ms": 2820.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_728",
+      "ad-limit_730",
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80",
+      "case_586",
+      "delivery_1287",
+      "delivery_1288",
+      "delivery_1289",
+      "outcome-report_2707",
+      "outcome-report_2708",
+      "outcome-report_2710",
+      "scope_638",
+      "scope_639",
+      "secondary-report_1356",
+      "secondary-report_1357",
+      "secondary-report_1358"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "allocation_usd": 73
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "allocation_usd": 82
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "spend_usd": 454.8,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 96,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "spend_usd": 454.8,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 120,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_639"
+        },
+        "spend_usd": 454.8,
+        "qualifying_outcomes": 186,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 186,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_728",
+        "detail": "Fixed reservation for ad_75 in scope_638 at $139."
+      },
+      {
+        "source_id": "ad-limit_730",
+        "detail": "Fixed reservation for ad_76 in scope_638 at $73."
+      }
+    ],
+    "rationale": "Ad_76 yields a higher projected outcome count (approx. 19 outcomes) compared to ad_75 (approx. 21 outcomes, but ad_76 is more efficient per dollar). Both reservations are maintained as they respect the no-show ceiling of 18% and the total budget of $155."
+  }
+}

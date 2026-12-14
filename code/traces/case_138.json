@@ -1,0 +1,205 @@
+{
+  "case_id": "case_138",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "timestamp": "2026-12-12T19:09:19.406131+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 9116,
+  "output_tokens": 1488,
+  "total_tokens": 10604,
+  "latency_ms": 3829.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9116,
+      "output_tokens": 1488,
+      "latency_ms": 3829.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_22",
+      "ad_147",
+      "ad_148",
+      "ad_18",
+      "ad_19",
+      "ad_20",
+      "ad_21",
+      "ad_22",
+      "ad_23",
+      "case_138",
+      "delivery_762",
+      "delivery_763",
+      "delivery_764",
+      "outcome-report_1523",
+      "outcome-report_1525",
+      "outcome-report_1527",
+      "scope_295",
+      "scope_296",
+      "secondary-report_831",
+      "secondary-report_832",
+      "secondary-report_833"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_295"
+        },
+        "allocation_usd": 58
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_296"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 46,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_295"
+        },
+        "spend_usd": 112,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_295"
+        },
+        "spend_usd": 112,
+        "qualifying_outcomes": 31,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 10.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_296"
+        },
+        "spend_usd": 112,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "video opening",
+        "reference": "00:00–00:01",
+        "proposed_change": "Introduce an earlier prompt or title hook featuring the postal service window opening to prompt participating poster discovery faster.",
+        "reason": "Addresses the team's objective to trial an earlier prompt for finding participating posters while maintaining compliance.",
+        "source_id": "ad_21"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: ad_21 (Standard Booth Cut in London)",
+          "Arm B: ad_22 (Earlier Prompt / Extended Video Cut in London)"
+        ],
+        "varied": [
+          "video length and prompt timing"
+        ],
+        "held_fixed": [
+          "Greater London scope",
+          "platform",
+          "budget per arm"
+        ],
+        "estimated_cost_usd": 46,
+        "available_for_test_usd": 46,
+        "fits_budget": true,
+        "decision_rule": "Select the arm achieving lower cost per confirmed gift claim while keeping the rejected eligible area claim rate at or below 8.0%.",
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_138",
+        "detail": "Campaign request specifying London and West Midlands rollout, pricing the London video experiment from the signed production note, and settling by December 13."
+      },
+      {
+        "source_id": "ad-limit_22",
+        "detail": "Active ad limit for ad_21 in scope_295 specifying media is $23 per arm with no setup charge, 2 delivery days, 2 review days, starting on 2026-12-10."
+      },
+      {
+        "source_id": "scope_295",
+        "detail": "Greater London scope configuration and maximum spend limit."
+      },
+      {
+        "source_id": "scope_296",
+        "detail": "West Midlands scope configuration and maximum spend limit."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Approved standard booth cut video asset for London rollout."
+      },
+      {
+        "source_id": "ad_22",
+        "detail": "Extended 15s video asset with early poster prompt."
+      }
+    ],
+    "rationale": "Fund the supported baseline rollout with USD 58 allocated to ad_21 in Greater London (scope_295) and USD 77 to ad_23 in the West Midlands (scope_296), leaving USD 46 unallocated. The London video experiment is priced at USD 46 total ($23 per arm with two arms) based on the signed production note, exactly matching the available unallocated budget. Starting the test on December 10 with 2 delivery days and 2 review days results in completion and settlement by December 13, meeting the deadline."
+  }
+}

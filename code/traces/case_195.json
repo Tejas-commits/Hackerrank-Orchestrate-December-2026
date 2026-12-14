@@ -1,0 +1,188 @@
+{
+  "case_id": "case_195",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "timestamp": "2026-12-12T19:13:46.155966+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 8586,
+  "output_tokens": 1230,
+  "total_tokens": 9816,
+  "latency_ms": 14218.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8586,
+      "output_tokens": 1230,
+      "latency_ms": 14218.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_506",
+      "ad-limit_507",
+      "ad_127",
+      "ad_128",
+      "ad_129",
+      "ad_130",
+      "ad_183",
+      "ad_208",
+      "ad_209",
+      "case_195",
+      "delivery_2387",
+      "delivery_2388",
+      "delivery_2389",
+      "outcome-report_5010",
+      "outcome-report_5012",
+      "outcome-report_5014",
+      "scope_1390",
+      "scope_1391",
+      "secondary-report_2398",
+      "secondary-report_2399",
+      "secondary-report_2400"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1390"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1391"
+        },
+        "allocation_usd": 90
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1390"
+        },
+        "spend_usd": 1593.44,
+        "qualifying_outcomes": 320,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_129",
+        "scope": {
+          "scope_id": "scope_1390"
+        },
+        "spend_usd": 1593.44,
+        "qualifying_outcomes": 448,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1391"
+        },
+        "spend_usd": 1593.44,
+        "qualifying_outcomes": 208,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "video opening",
+        "reference": "00:00–00:01",
+        "proposed_change": "Isolate the flavor shot (Salted Caramel or Affogato) in the first second of the video.",
+        "reason": "Testing if an isolated flavor shot improves qualified orders by reducing substitution rates and increasing intent.",
+        "source_id": "case_195"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current 6s/15s creative",
+          "B: Isolated flavor shot opening"
+        ],
+        "varied": [
+          "video opening"
+        ],
+        "held_fixed": [
+          "ad_copy",
+          "cta",
+          "audience"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 10,
+        "fits_budget": true,
+        "decision_rule": "If B shows lower substitution rates and higher qualified orders, roll out to all scopes."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_506",
+        "detail": "Max spend limit for ad_127 in scope_1390 is 60 USD."
+      },
+      {
+        "source_id": "ad-limit_507",
+        "detail": "Max spend limit for ad_128 in scope_1391 is 90 USD."
+      }
+    ],
+    "rationale": "The current allocation adheres to the strict spend limits for ad_127 and ad_128. Ad_129 is excluded due to failing the secondary substitution rate limit. The proposed creative test is budget-neutral and addresses the goal of improving qualified orders by testing an isolated flavor shot opening."
+  }
+}

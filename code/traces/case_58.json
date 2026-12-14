@@ -1,0 +1,180 @@
+{
+  "case_id": "case_58",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "timestamp": "2026-12-12T19:05:12.928270+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5695,
+  "output_tokens": 1236,
+  "total_tokens": 6931,
+  "latency_ms": 3094.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5695,
+      "output_tokens": 1236,
+      "latency_ms": 3094.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_58",
+      "ad_131",
+      "ad_132",
+      "ad_133",
+      "ad_134",
+      "ad_184",
+      "case_58",
+      "delivery_697",
+      "delivery_698",
+      "delivery_699",
+      "delivery_700",
+      "outcome-report_1450",
+      "outcome-report_1456",
+      "outcome-report_5213",
+      "outcome-report_5215",
+      "scope_241",
+      "scope_242",
+      "scope_243",
+      "secondary-report_795",
+      "secondary-report_796",
+      "secondary-report_797",
+      "secondary-report_798"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_242"
+        },
+        "spend_usd": 523.5,
+        "qualifying_outcomes": 135,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_58",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The caption adds 'Create a draft in the sandbox, then publish your first test campaign.' before the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "Arm 01 (ad_131) has a confirmed primary cost per outcome of USD 11.20 with a confirmed failure rate of 8.89%. Arm 02 (ad_184) has a pending primary outcome status because outcomes and primary metrics are still settling, while its failure rate is confirmed at 8.77%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_58",
+        "detail": "Client instructions regarding Texas LinkedIn sandbox ad campaign 28."
+      },
+      {
+        "source_id": "scope_241",
+        "detail": "Eligible Texas target scope for LinkedIn campaign."
+      },
+      {
+        "source_id": "ab-test_58",
+        "detail": "A/B test comparing ad_131 and ad_184 in Texas."
+      },
+      {
+        "source_id": "ad_131",
+        "detail": "Incumbent ad variant with confirmed positive performance."
+      },
+      {
+        "source_id": "ad_184",
+        "detail": "Challenger ad variant with pending outcome status."
+      }
+    ],
+    "rationale": "We allocate the entire USD 120 budget to the verified incumbent ad variant (ad_131) in Texas (scope_241) because the challenger ad variant (ad_184) still has pending primary outcome status in ab-test_58. Ad_131 successfully meets the secondary publish failure rate limit and has confirmed primary outcomes. We must wait for ad_184's outcomes to fully settle before reallocating funds to it."
+  }
+}

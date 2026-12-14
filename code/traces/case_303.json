@@ -1,0 +1,175 @@
+{
+  "case_id": "case_303",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "timestamp": "2026-12-12T19:18:14.452855+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6784,
+  "output_tokens": 1276,
+  "total_tokens": 8060,
+  "latency_ms": 3213.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6784,
+      "output_tokens": 1276,
+      "latency_ms": 3213.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_668",
+      "ad-limit_671",
+      "ad_153",
+      "ad_32",
+      "ad_33",
+      "ad_34",
+      "ad_35",
+      "ad_36",
+      "case_303",
+      "delivery_2160",
+      "delivery_2161",
+      "delivery_2162",
+      "outcome-report_4538",
+      "outcome-report_4540",
+      "outcome-report_4542",
+      "scope_1225",
+      "scope_1226",
+      "secondary-report_2200",
+      "secondary-report_2201",
+      "secondary-report_2202"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "spend_usd": 495.46,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "spend_usd": 495.46,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_1226"
+        },
+        "spend_usd": 603.47,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "element": "gallery card sequence",
+        "reference": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg through 08.jpg",
+        "proposed_change": "Start on the card showing several case colors first (e.g., card 01 or 02 showing color choices), and keep the later dark-red in-hand frame (card 03) for the fit detail.",
+        "reason": "Swipe inventory placement sign-off explicitly requires starting on the card showing several case colors and keeping a later dark-red in-hand frame. Stand-alone tiles like ad_34 are restricted and cannot be used.",
+        "source_id": "ad-limit_668"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_303",
+        "detail": "Client request regarding color choices vs fit detail for DailyObjects Stack Leatherette in Mumbai."
+      },
+      {
+        "source_id": "scope_1225",
+        "detail": "Mumbai target scope with an eligible budget of USD 150."
+      },
+      {
+        "source_id": "scope_1226",
+        "detail": "Delhi NCR target scope which is ineligible for allocation."
+      },
+      {
+        "source_id": "ad-limit_668",
+        "detail": "Placement limit note confirming swipe inventory booking requires the full gallery starting with multiple case colors and retaining the dark-red in-hand frame."
+      },
+      {
+        "source_id": "ad_33",
+        "detail": "Eligible multi-card gallery ad variant complying with placement sign-off."
+      },
+      {
+        "source_id": "ad_34",
+        "detail": "Stand-alone tile ad variant blocked by placement sign-off rules."
+      }
+    ],
+    "rationale": "Allocate the full USD 150 budget to ad_33 in the Mumbai scope (scope_1225) as required by baseline allocations and eligibility rules. Per ad-limit_668, swipe inventory must use the existing full gallery (ad_33), starting on the card showing several case colors and keeping the later dark-red in-hand frame, while stand-alone tiles like ad_34 cannot be used."
+  }
+}

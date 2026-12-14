@@ -1,0 +1,213 @@
+{
+  "case_id": "case_505",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-15",
+  "timestamp": "2026-12-12T19:33:16.318362+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 42850,
+  "output_tokens": 2949,
+  "total_tokens": 45799,
+  "latency_ms": 11211.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 13608,
+      "output_tokens": 948,
+      "latency_ms": 3326.4,
+      "validation_errors": [
+        "evidence_refs_json[1] invalid or future source_id='outcome-report_3786'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 14526,
+      "output_tokens": 955,
+      "latency_ms": 4074.9,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 3,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 14716,
+      "output_tokens": 1046,
+      "latency_ms": 3810.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_396",
+      "ad-limit_397",
+      "ad_117",
+      "ad_118",
+      "ad_119",
+      "ad_120",
+      "ad_121",
+      "ad_122",
+      "ad_181",
+      "ad_200",
+      "ad_201",
+      "case_505",
+      "delivery_1800",
+      "delivery_1801",
+      "delivery_1802",
+      "outcome-report_3781",
+      "outcome-report_3783",
+      "outcome-report_3785",
+      "scope_975",
+      "scope_976",
+      "secondary-report_1869",
+      "secondary-report_1870",
+      "secondary-report_1871"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_976"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 40,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "spend_usd": 587.07,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_975"
+        },
+        "spend_usd": 587.07,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_976"
+        },
+        "spend_usd": 623.7,
+        "qualifying_outcomes": 81,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "element": "video opening",
+        "reference": "00:00–00:10",
+        "proposed_change": "Test a direct product-in-use opening instead of the sister-meeting sequence to see if it lowers cost per outcome.",
+        "reason": "Ad_117 is the top performer; testing a more product-focused opening could further optimize the primary metric.",
+        "source_id": "ad_117"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_117 (Sisters Getaway)",
+          "B: ad_118 (Sisters Training)"
+        ],
+        "varied": [
+          "creative narrative"
+        ],
+        "held_fixed": [
+          "scope_975",
+          "audience"
+        ],
+        "estimated_cost_usd": 40,
+        "available_for_test_usd": 40,
+        "fits_budget": true,
+        "decision_rule": "Test creative narrative impact on cost_per_outcome in scope_975."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_505",
+        "detail": "Performance data indicates ad_117 is the most efficient creative for retained Soundgear Clips orders in scope_975."
+      },
+      {
+        "source_id": "scope_975",
+        "detail": "Scope 975 supports ad_117 and ad_118 with a max spend of 75 USD."
+      },
+      {
+        "source_id": "scope_976",
+        "detail": "Scope 976 supports ad_118 with a max spend of 35 USD."
+      }
+    ],
+    "rationale": "Ad_117 is prioritized in scope_975 due to its superior cost-per-outcome efficiency. Ad_118 is allocated to its limit in scope_976. The remaining 40 USD is reserved for a proposed A/B test between ad_117 and ad_118 to further optimize creative performance."
+  }
+}

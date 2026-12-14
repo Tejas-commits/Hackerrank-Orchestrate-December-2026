@@ -1,0 +1,189 @@
+{
+  "case_id": "case_196",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "timestamp": "2026-12-12T19:13:07.722121+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 9138,
+  "output_tokens": 1317,
+  "total_tokens": 10455,
+  "latency_ms": 3256.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9138,
+      "output_tokens": 1317,
+      "latency_ms": 3256.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_196",
+      "ad_170",
+      "ad_220",
+      "ad_221",
+      "ad_81",
+      "ad_82",
+      "ad_83",
+      "ad_84",
+      "case_196",
+      "delivery_631",
+      "delivery_632",
+      "delivery_633",
+      "outcome-report_1318",
+      "outcome-report_1320",
+      "outcome-report_1322",
+      "scope_198",
+      "scope_199",
+      "secondary-report_724",
+      "secondary-report_725",
+      "secondary-report_726"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_170",
+        "scope": {
+          "scope_id": "scope_198"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_170",
+        "scope": {
+          "scope_id": "scope_198"
+        },
+        "spend_usd": 673.5,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_198"
+        },
+        "spend_usd": 673.5,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_199"
+        },
+        "spend_usd": 572.52,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_170",
+        "element": "ad copy",
+        "reference": "Check grocery delivery for your ZIP code before building a basket.",
+        "proposed_change": "Retain the winning opening line 'Check grocery delivery for your ZIP code before building a basket.' across the Atlanta scope for all future flights.",
+        "reason": "The A/B test confirms the treatment copy lowers the cost per fulfilled first grocery order to USD 5.10 compared to USD 8.63 for the control, while meeting secondary substitution limits.",
+        "source_id": "ab-test_196"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_196",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy opening line"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "The treatment copy (ad_170) achieved a lower cost per outcome of USD 5.10 with 132 qualifying outcomes compared to USD 8.63 with 78 outcomes for control (ad_81), while successfully meeting the substitution rate limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_196",
+        "detail": "Review A/B report for fulfilled first grocery orders and apply the proposed creative edit in Atlanta before the next flight."
+      },
+      {
+        "source_id": "ab-test_196",
+        "detail": "A/B test comparing control ad_81 and treatment ad_170 in Atlanta showing superior performance for ad_170."
+      },
+      {
+        "source_id": "scope_198",
+        "detail": "Atlanta scope for new Amazon Grocery customers on Instagram feed."
+      },
+      {
+        "source_id": "ad_170",
+        "detail": "Winning ad variant featuring the proposed opening caption edit."
+      }
+    ],
+    "rationale": "The A/B test report confirms that the proposed creative edit (ad_170) significantly outperforms the control (ad_81) in Atlanta with a lower cost per fulfilled first grocery order (USD 5.10 vs USD 8.63) while safely meeting the substitution rate limit. The team can successfully apply this creative edit in Atlanta for the upcoming flight within the allocated budget."
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "case_id": "case_331",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "timestamp": "2026-12-12T19:20:07.939459+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 7887,
+  "output_tokens": 1241,
+  "total_tokens": 9128,
+  "latency_ms": 3252.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7887,
+      "output_tokens": 1241,
+      "latency_ms": 3252.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_171",
+      "ad_172",
+      "ad_189",
+      "ad_190",
+      "ad_216",
+      "ad_217",
+      "ad_85",
+      "ad_86",
+      "ad_87",
+      "ad_88",
+      "ad_89",
+      "ad_90",
+      "ad_91",
+      "case_331",
+      "delivery_2184",
+      "delivery_2185",
+      "delivery_2186",
+      "outcome-report_4588",
+      "outcome-report_4590",
+      "outcome-report_4592",
+      "scope_1243",
+      "scope_1244",
+      "secondary-report_2221",
+      "secondary-report_2222",
+      "secondary-report_2223"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "spend_usd": 778.61,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "spend_usd": 778.61,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1244"
+        },
+        "spend_usd": 917.0,
+        "qualifying_outcomes": 217,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "offer phrasing and trust badges",
+        "reference": "ad_91",
+        "proposed_change": "Incorporate explicit value thresholds, cash-on-delivery, and free delivery trust badges inspired by peer ad_91 from Meesho.",
+        "reason": "Peer ad ad_91 successfully engages shoppers by highlighting concrete discount percentages alongside key trust factors like free delivery and easy returns.",
+        "source_id": "ad_91"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_85 baseline copy",
+          "B: ad_85 with Meesho-inspired trust badges and discount framing from ad_91"
+        ],
+        "varied": [
+          "value proposition framing and trust elements"
+        ],
+        "held_fixed": [
+          "audience scope",
+          "visual asset",
+          "placement"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Test engagement target lift on first paid delivered eligible app orders under scope_1243."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_331",
+        "detail": "Review requested using delivery reference and peer ad inspiration."
+      },
+      {
+        "source_id": "scope_1243",
+        "detail": "Eligible scope in Hyderabad for first-time app shoppers."
+      },
+      {
+        "source_id": "ad_91",
+        "detail": "Peer ad from Meesho highlighting first-order discounts, free delivery, and cash-on-delivery."
+      }
+    ],
+    "rationale": "Allocated the full USD 120 budget to ad_85 under scope_1243, which maintains a confirmed cost per outcome of USD 5.30 and a delivery failure rate of 6.25% (well below the 10% limit). Pune scope_1244 remains ineligible. Proposed a creative test inspired by peer ad_91 to incorporate trust badges and clear value framing."
+  }
+}

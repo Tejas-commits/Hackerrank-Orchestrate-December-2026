@@ -1,0 +1,158 @@
+{
+  "case_id": "case_67",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "timestamp": "2026-12-12T19:06:09.135994+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 12592,
+  "output_tokens": 1875,
+  "total_tokens": 14467,
+  "latency_ms": 4737.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5810,
+      "output_tokens": 979,
+      "latency_ms": 2693.3,
+      "validation_errors": [
+        "evidence_refs_json[2] invalid or future source_id='outcome-report_1692'.",
+        "evidence_refs_json[3] invalid or future source_id='outcome-report_1694'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6782,
+      "output_tokens": 896,
+      "latency_ms": 2044.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_123",
+      "ad_124",
+      "ad_125",
+      "ad_126",
+      "ad_182",
+      "case_67",
+      "delivery_843",
+      "delivery_844",
+      "delivery_845",
+      "outcome-report_1695",
+      "outcome-report_1696",
+      "outcome-report_1698",
+      "scope_349",
+      "scope_350",
+      "secondary-report_912",
+      "secondary-report_913",
+      "secondary-report_914"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "spend_usd": 958.08,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "net_value",
+          "value": 2401.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "spend_usd": 958.08,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 3745.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_350"
+        },
+        "spend_usd": 958.08,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "net_value",
+          "value": 7441.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_67",
+        "detail": "Client inquiry regarding the discrepancy between initial Coastal Collection orders placed and final fulfilled/returned results."
+      },
+      {
+        "source_id": "scope_349",
+        "detail": "Eligible target scope in New York, US, supporting mobile iOS Instagram feed placements."
+      }
+    ],
+    "rationale": "Initial orders placed versus final fulfilled net value results diverge due to post-purchase returns, cancellations, and fulfillment gating. Ad variant ad_124 demonstrates superior net value and qualifying outcomes within scope_349 while comfortably meeting the coastal collection return rate limit of <=8%. Consequently, the remaining $155 budget is allocated entirely to ad_124 to maximize net contribution."
+  }
+}

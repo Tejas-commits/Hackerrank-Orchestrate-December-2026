@@ -1,0 +1,168 @@
+{
+  "case_id": "case_37",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-15",
+  "timestamp": "2026-12-12T19:05:02.110186+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5289,
+  "output_tokens": 1069,
+  "total_tokens": 6358,
+  "latency_ms": 2841.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5289,
+      "output_tokens": 1069,
+      "latency_ms": 2841.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_131",
+      "ad-limit_132",
+      "ad_100",
+      "ad_174",
+      "ad_97",
+      "ad_98",
+      "ad_99",
+      "case_37",
+      "delivery_1314",
+      "delivery_1315",
+      "delivery_1316",
+      "outcome-report_2768",
+      "outcome-report_2770",
+      "outcome-report_2772",
+      "scope_655",
+      "scope_656",
+      "secondary-report_1383",
+      "secondary-report_1384",
+      "secondary-report_1385"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_655"
+        },
+        "allocation_usd": 65
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_656"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_655"
+        },
+        "spend_usd": 1045,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_655"
+        },
+        "spend_usd": 1045,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_656"
+        },
+        "spend_usd": 1110.34,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 20.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_37",
+        "detail": "Case context and question regarding app order campaign attribution."
+      },
+      {
+        "source_id": "scope_655",
+        "detail": "Colorado mobile scope with max spend limit of USD 65."
+      },
+      {
+        "source_id": "scope_656",
+        "detail": "Texas mobile scope with max spend limit of USD 35."
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Best-performing creative variant delivering superior cost per fulfilled first app order."
+      },
+      {
+        "source_id": "ad-limit_131",
+        "detail": "Placement approval for variant ad_98 in scope_655."
+      }
+    ],
+    "rationale": "Funding is directed entirely to creative variant ad_98, which significantly outperforms ad_97 in cost per fulfilled first app order ($6.79 vs. $11.88) while remaining well within secondary uninstall limits. Allocations fully saturate the approved max spend caps of USD 65 in Colorado (scope_655) and USD 35 in Texas (scope_656), leaving USD 30 unallocated from the total USD 130 budget."
+  }
+}

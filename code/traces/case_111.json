@@ -1,0 +1,157 @@
+{
+  "case_id": "case_111",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "timestamp": "2026-12-12T19:08:08.245270+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 9992,
+  "output_tokens": 970,
+  "total_tokens": 10962,
+  "latency_ms": 2652.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9992,
+      "output_tokens": 970,
+      "latency_ms": 2652.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_139",
+      "ad_140",
+      "ad_141",
+      "ad_142",
+      "ad_187",
+      "ad_202",
+      "ad_203",
+      "case_111",
+      "delivery_877",
+      "delivery_878",
+      "delivery_879",
+      "outcome-report_1774",
+      "outcome-report_1776",
+      "outcome-report_1778",
+      "scope_370",
+      "scope_371",
+      "secondary-report_946",
+      "secondary-report_947",
+      "secondary-report_948"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_370"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_370"
+        },
+        "spend_usd": 440.05,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_370"
+        },
+        "spend_usd": 440.05,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_371"
+        },
+        "spend_usd": 550.05,
+        "qualifying_outcomes": 135,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_111",
+        "detail": "Campaign optimization for first verified assigned workflows with a workflow verification failure rate cap of 12%."
+      },
+      {
+        "source_id": "scope_370",
+        "detail": "Active eligible scope in US Northeast for mobile iOS users."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Ad variant ad_139 in scope_370 exceeds the verification failure rate limit at 13%."
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Ad variant ad_140 in scope_370 meets the verification failure rate limit at 10% and is allocated the full $130 budget."
+      }
+    ],
+    "rationale": "Ad variant ad_139 fails the secondary constraint with a 13% workflow verification failure rate (exceeding the 12% limit), making ad_140 the only eligible variant to receive the $130 budget allocation in scope_370."
+  }
+}

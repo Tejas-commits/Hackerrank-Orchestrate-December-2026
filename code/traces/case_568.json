@@ -1,0 +1,123 @@
+{
+  "case_id": "case_568",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "timestamp": "2026-12-12T19:37:17.869172+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 5370,
+  "output_tokens": 680,
+  "total_tokens": 6050,
+  "latency_ms": 2039.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5370,
+      "output_tokens": 680,
+      "latency_ms": 2039.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_122",
+      "ad_06",
+      "ad_07",
+      "ad_08",
+      "ad_09",
+      "ad_10",
+      "ad_11",
+      "ad_145",
+      "case_568",
+      "delivery_1270",
+      "delivery_1271",
+      "outcome-report_2667",
+      "outcome-report_2669",
+      "scope_627",
+      "secondary-report_1339",
+      "secondary-report_1340"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_627"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_627"
+        },
+        "spend_usd": 95.06,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 21,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_627"
+        },
+        "spend_usd": 95.06,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 12,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_122",
+        "detail": "Ad 11 is capped at $62 spend, preventing further allocation."
+      },
+      {
+        "source_id": "case_568",
+        "detail": "Primary objective is max confirmed outcomes; ad_09 is the top performer."
+      }
+    ],
+    "rationale": "Ad 09 is the clear top performer with 21 confirmed outcomes and a strong fulfillment rate, while Ad 11 is restricted by a $62 spend limit. I have allocated the remaining $125 to Ad 09 to maximize net fulfilled units before the holiday deadline. No further testing is proposed as the current performance data is sufficient to meet the campaign objective."
+  }
+}

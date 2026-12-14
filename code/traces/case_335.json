@@ -1,0 +1,128 @@
+{
+  "case_id": "case_335",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "timestamp": "2026-12-12T19:21:04.373455+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6374,
+  "output_tokens": 762,
+  "total_tokens": 7136,
+  "latency_ms": 2588.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6374,
+      "output_tokens": 762,
+      "latency_ms": 2588.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_283",
+      "ad-limit_285",
+      "ad_153",
+      "ad_32",
+      "ad_33",
+      "ad_34",
+      "ad_35",
+      "ad_36",
+      "case_335",
+      "delivery_1619",
+      "delivery_1620",
+      "outcome-report_3406",
+      "outcome-report_3408",
+      "scope_852",
+      "scope_853",
+      "secondary-report_1688",
+      "secondary-report_1689"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_853"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 75,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_852"
+        },
+        "spend_usd": 530.74,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 5.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_853"
+        },
+        "spend_usd": 530.74,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_335",
+        "detail": "Campaign request to determine additional spend for retained eligible Stack Leatherette case orders before the operating cutoff."
+      },
+      {
+        "source_id": "ad-limit_283",
+        "detail": "Local operations approval restricts ad_33 spend in scope_852 to USD 0.0 before the next release on 2026-05-17."
+      },
+      {
+        "source_id": "ad-limit_285",
+        "detail": "Approved local backup capacity allows USD 75.0 spend for ad_34 in scope_853."
+      }
+    ],
+    "rationale": "USD 75 can be allocated to ad_34 in Delhi NCR (scope_853) based on approved local backup capacity. Mumbai (scope_852) has a local operations limit restricting ad_33 spend to USD 0 until May 17, 2026, leaving the remaining USD 75 unallocated."
+  }
+}

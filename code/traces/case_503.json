@@ -1,0 +1,180 @@
+{
+  "case_id": "case_503",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "timestamp": "2026-12-12T19:33:04.699043+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 9139,
+  "output_tokens": 1161,
+  "total_tokens": 10300,
+  "latency_ms": 3482.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9139,
+      "output_tokens": 1161,
+      "latency_ms": 3482.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_503",
+      "ad_135",
+      "ad_136",
+      "ad_137",
+      "ad_138",
+      "ad_185",
+      "ad_186",
+      "ad_206",
+      "ad_207",
+      "case_503",
+      "delivery_704",
+      "delivery_705",
+      "delivery_706",
+      "outcome-report_1464",
+      "outcome-report_1466",
+      "outcome-report_1468",
+      "scope_246",
+      "scope_247",
+      "secondary-report_802",
+      "secondary-report_803",
+      "secondary-report_804"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_186",
+        "scope": {
+          "scope_id": "scope_246"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_246"
+        },
+        "spend_usd": 324.68,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_186",
+        "scope": {
+          "scope_id": "scope_246"
+        },
+        "spend_usd": 324.68,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 11.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_247"
+        },
+        "spend_usd": 276,
+        "qualifying_outcomes": 124,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 11.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_186",
+        "element": "ad copy",
+        "reference": "Run the starter tests before submitting your first agent-change review.",
+        "proposed_change": "Retain the instructional opening line across all high-performing creative assets.",
+        "reason": "The addition of the instructional line significantly improved conversion efficiency by setting clear expectations for the user journey, reducing friction in the review process.",
+        "source_id": "ab-test_503"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_503",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad copy opening line",
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "media asset",
+          "total arm spend"
+        ],
+        "finding": "Adding the instructional line 'Run the starter tests before submitting your first agent-change review' reduced cost per outcome from 6.76 USD to 3.12 USD."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_503",
+        "detail": "Confirmed that the instructional copy edit in ad_186 outperformed the control ad_135."
+      },
+      {
+        "source_id": "scope_246",
+        "detail": "Target region for current campaign allocation."
+      }
+    ],
+    "rationale": "The campaign performance data confirms that the instructional copy edit in ad_186 significantly improved cost-per-outcome efficiency compared to the control. We are allocating the full budget to ad_186 in the Northeast scope to maximize qualifying outcomes while maintaining secondary metric compliance. Future creative iterations should prioritize this instructional framing to maintain performance gains."
+  }
+}

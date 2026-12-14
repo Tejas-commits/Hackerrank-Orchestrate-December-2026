@@ -1,0 +1,178 @@
+{
+  "case_id": "case_198",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "timestamp": "2026-12-12T19:13:09.292010+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 9417,
+  "output_tokens": 1107,
+  "total_tokens": 10524,
+  "latency_ms": 2986.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9417,
+      "output_tokens": 1107,
+      "latency_ms": 2986.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_170",
+      "ad_220",
+      "ad_221",
+      "ad_81",
+      "ad_82",
+      "ad_83",
+      "ad_84",
+      "case_198",
+      "delivery_2079",
+      "delivery_2080",
+      "delivery_2081",
+      "delivery_2082",
+      "outcome-report_4368",
+      "outcome-report_4370",
+      "outcome-report_4372",
+      "scope_1166",
+      "scope_1167",
+      "scope_1168",
+      "secondary-report_2131",
+      "secondary-report_2132",
+      "secondary-report_2133"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1167"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1166"
+        },
+        "spend_usd": 1185.9,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1167"
+        },
+        "spend_usd": 1255.65,
+        "qualifying_outcomes": 315,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1167"
+        },
+        "spend_usd": 1255.65,
+        "qualifying_outcomes": 255,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1168"
+        },
+        "spend_usd": 1478.85,
+        "qualifying_outcomes": 465,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_198",
+        "detail": "Review past campaign report delivery_2082 as a benchmark for first grocery orders."
+      },
+      {
+        "source_id": "delivery_2082",
+        "detail": "Reference extract used to evaluate past campaign performance and baseline suitability."
+      },
+      {
+        "source_id": "scope_1167",
+        "detail": "Eligible Atlanta scope for Facebook feed mobile iOS where ad_81 achieves a compliant cost per outcome."
+      }
+    ],
+    "rationale": "Past campaign data from delivery_2082 serves as a usable benchmark indicating historical funnel engagement, though unfulfillable or ineligible scopes remain blocked. Following baseline rules, the entire USD 160 budget is allocated to ad_81 within the eligible Atlanta iOS scope (scope_1167), where it successfully meets the primary cost-per-outcome and substitution rate criteria."
+  }
+}

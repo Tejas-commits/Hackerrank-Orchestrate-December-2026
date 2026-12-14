@@ -1,0 +1,179 @@
+{
+  "case_id": "case_237",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "timestamp": "2026-12-12T19:15:10.017958+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10005,
+  "output_tokens": 1150,
+  "total_tokens": 11155,
+  "latency_ms": 2955.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10005,
+      "output_tokens": 1150,
+      "latency_ms": 2955.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 7,
+    "valid_source_ids": [
+      "ad-limit_674",
+      "ad-limit_677",
+      "ad_147",
+      "ad_148",
+      "ad_18",
+      "ad_19",
+      "ad_20",
+      "ad_21",
+      "ad_22",
+      "ad_23",
+      "case_237",
+      "delivery_2100",
+      "delivery_2101",
+      "delivery_2102",
+      "outcome-report_4412",
+      "outcome-report_4414",
+      "outcome-report_4416",
+      "scope_1181",
+      "scope_1182",
+      "secondary-report_2149",
+      "secondary-report_2150",
+      "secondary-report_2151",
+      "video-segment_452",
+      "video-segment_453",
+      "video-segment_454",
+      "video-segment_455",
+      "video-segment_456",
+      "video-segment_476",
+      "video-segment_477"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1181"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1181"
+        },
+        "spend_usd": 554.64,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1181"
+        },
+        "spend_usd": 554.64,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.14,
+          "unit": "USD",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_18",
+        "scope": {
+          "scope_id": "scope_1182"
+        },
+        "spend_usd": 612.72,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "element": "opening visual and on-screen text",
+        "reference": "00:00–00:01",
+        "proposed_change": "Retain the silent graphic cut format showing the gift promise and search line immediately in the first second.",
+        "reason": "Production notes and ad limits specifically require the silent graphic cut version (ad_23) rather than live performer openings for this placement.",
+        "source_id": "ad-limit_674"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_237",
+        "detail": "Campaign request to verify placement notes, bookable version, and on-screen wording for London Cadbury Secret Santa."
+      },
+      {
+        "source_id": "ad-limit_674",
+        "detail": "Active ad limit for scope_1181 specifying the use of the silent graphic cut version (ad_23)."
+      },
+      {
+        "source_id": "ad-limit_677",
+        "detail": "Cross-check limit for ad_21 indicating live performer opening is outside this booking."
+      },
+      {
+        "source_id": "scope_1181",
+        "detail": "Eligible Greater London Instagram Reels scope with USD 135 max spend."
+      }
+    ],
+    "rationale": "Based on the signed production notes and active ad limits for scope_1181, the bookable version is ad_23 (the silent graphic cut), while the live performer opening (ad_21) is excluded. Accordingly, the full USD 135 budget is allocated to ad_23, retaining the gift promise and search line wording in the opening seconds."
+  }
+}

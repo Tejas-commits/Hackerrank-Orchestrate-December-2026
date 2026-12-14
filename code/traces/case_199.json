@@ -1,0 +1,155 @@
+{
+  "case_id": "case_199",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "timestamp": "2026-12-12T19:13:10.268404+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8987,
+  "output_tokens": 960,
+  "total_tokens": 9947,
+  "latency_ms": 2543.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8987,
+      "output_tokens": 960,
+      "latency_ms": 2543.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_159",
+      "ad_50",
+      "ad_51",
+      "ad_52",
+      "ad_53",
+      "case_199",
+      "delivery_952",
+      "delivery_953",
+      "delivery_954",
+      "outcome-report_1947",
+      "outcome-report_1948",
+      "outcome-report_1950",
+      "scope_419",
+      "scope_420",
+      "secondary-report_1021",
+      "secondary-report_1022",
+      "secondary-report_1023"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_419"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_419"
+        },
+        "spend_usd": 909.5,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "net_value",
+          "value": 3250.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_419"
+        },
+        "spend_usd": 909.5,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "net_value",
+          "value": 4290.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_420"
+        },
+        "spend_usd": 909.5,
+        "qualifying_outcomes": 310,
+        "primary": {
+          "name": "net_value",
+          "value": 7150.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": "5.49",
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_199",
+        "detail": "Client question addressing discrepancy between cart additions, initial orders placed, and final retained qualifying outcomes."
+      },
+      {
+        "source_id": "scope_419",
+        "detail": "Eligible US Northeast scope for campaign placement."
+      },
+      {
+        "source_id": "delivery_952",
+        "detail": "Funnel diagnostics for ad_50 showing initial playset orders placed."
+      },
+      {
+        "source_id": "delivery_953",
+        "detail": "Funnel diagnostics for ad_51 showing initial playset orders placed."
+      }
+    ],
+    "rationale": "The discrepancy between carts, orders placed, and final results stems from checkout drop-offs, cancellations, and returns during the return window. Focusing solely on paid, fulfilled orders retained through the return window, ad_51 outperforms ad_50 in net value and qualifying outcomes within the eligible scope (scope_419). Therefore, the entire remaining $125 budget is allocated to ad_51."
+  }
+}

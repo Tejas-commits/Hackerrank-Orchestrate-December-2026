@@ -1,0 +1,178 @@
+{
+  "case_id": "case_150",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "timestamp": "2026-12-12T19:11:04.854244+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 19799,
+  "output_tokens": 2096,
+  "total_tokens": 21895,
+  "latency_ms": 5475.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9401,
+      "output_tokens": 1048,
+      "latency_ms": 2633.5,
+      "validation_errors": [
+        "decision_metrics ('ad_51', 'scope_724') primary.value=4286, expected 2286."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10398,
+      "output_tokens": 1048,
+      "latency_ms": 2841.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_184",
+      "ad-limit_185",
+      "ad_159",
+      "ad_50",
+      "ad_51",
+      "ad_52",
+      "ad_53",
+      "case_150",
+      "delivery_1414",
+      "delivery_1415",
+      "delivery_1416",
+      "outcome-report_2977",
+      "outcome-report_2979",
+      "outcome-report_2981",
+      "scope_723",
+      "scope_724",
+      "secondary-report_1483",
+      "secondary-report_1484",
+      "secondary-report_1485"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_723"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_724"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_723"
+        },
+        "spend_usd": 589.2,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "net_value",
+          "value": 4194.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_723"
+        },
+        "spend_usd": 589.2,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "net_value",
+          "value": 2946.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_724"
+        },
+        "spend_usd": 626,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 2286,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_150",
+        "detail": "Campaign context and parameters for Barnes & Noble Calico Critters playsets."
+      },
+      {
+        "source_id": "scope_723",
+        "detail": "Northeast tablet Instagram feed scope approved for ad_50 and ad_51."
+      },
+      {
+        "source_id": "scope_724",
+        "detail": "Midwest mobile Android scope approved for ad_51."
+      },
+      {
+        "source_id": "ad-limit_184",
+        "detail": "Placement approval for ad_50 in scope_723."
+      },
+      {
+        "source_id": "ad-limit_185",
+        "detail": "Placement approval for ad_51 in scope_723."
+      }
+    ],
+    "rationale": "We fund ad_50 in scope_723 up to its maximum spend limit of USD 62 as it delivers superior net contribution value, and ad_51 in scope_724 up to its USD 35 limit, satisfying all delivery and secondary metric limits. The remaining USD 28 is kept unallocated to match the exact budget constraints."
+  }
+}

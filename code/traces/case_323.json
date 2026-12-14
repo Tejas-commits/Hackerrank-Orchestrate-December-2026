@@ -1,0 +1,159 @@
+{
+  "case_id": "case_323",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "timestamp": "2026-12-12T19:20:04.480503+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6397,
+  "output_tokens": 1039,
+  "total_tokens": 7436,
+  "latency_ms": 2820.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6397,
+      "output_tokens": 1039,
+      "latency_ms": 2820.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_01",
+      "ad_02",
+      "ad_03",
+      "ad_04",
+      "ad_05",
+      "ad_143",
+      "ad_144",
+      "ad_212",
+      "ad_213",
+      "case_323",
+      "delivery_1061",
+      "delivery_1062",
+      "delivery_1063",
+      "outcome-report_2199",
+      "outcome-report_2202",
+      "outcome-report_5211",
+      "scope_490",
+      "scope_491",
+      "secondary-report_1130",
+      "secondary-report_1131",
+      "secondary-report_1132"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_490"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_490"
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_490"
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_491"
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": "3.99",
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_323",
+        "detail": "IKEA has $120 remaining budget for eligible New York City anchoring kit requests under scope_490."
+      },
+      {
+        "source_id": "scope_490",
+        "detail": "New York City scope targeting eligible dresser owners on Facebook feed with an eligible max spend of $120.0."
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Ad variant ad_01 achieved superior performance in NYC (scope_490) with a confirmed cost per outcome of $4.14 and a rejection rate of 9.3%."
+      },
+      {
+        "source_id": "delivery_1061",
+        "detail": "Fulfillment log tracking confirmed kit requests starting from report outcomes for ad_01 under scope_490."
+      }
+    ],
+    "rationale": "Ad variant ad_01 should receive the remaining $120 budget for eligible New York City requests under scope_490, as it demonstrated superior performance with a confirmed cost per outcome of $4.14 and an eligible kit rejection rate of 9.3% (well below the 12% limit). Ad variant ad_05 under the same scope yielded a higher cost per outcome of $6.58. Scope_491 is ineligible for allocation."
+  }
+}

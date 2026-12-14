@@ -1,0 +1,191 @@
+{
+  "case_id": "case_337",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "timestamp": "2026-12-12T19:20:13.609163+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6760,
+  "output_tokens": 1380,
+  "total_tokens": 8140,
+  "latency_ms": 3459.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6760,
+      "output_tokens": 1380,
+      "latency_ms": 3459.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_337",
+      "ad_149",
+      "ad_150",
+      "ad_210",
+      "ad_211",
+      "ad_24",
+      "ad_25",
+      "ad_26",
+      "ad_27",
+      "case_337",
+      "delivery_549",
+      "delivery_550",
+      "delivery_551",
+      "outcome-report_1154",
+      "outcome-report_1156",
+      "outcome-report_1158",
+      "scope_144",
+      "scope_145",
+      "secondary-report_639",
+      "secondary-report_640",
+      "secondary-report_641"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_149",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_149",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "spend_usd": 525.42,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "spend_usd": 525.42,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_145"
+        },
+        "spend_usd": 446.58,
+        "qualifying_outcomes": 186,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_149",
+        "element": "ad copy opening line",
+        "reference": "Find out who owns each API before your next platform review.",
+        "proposed_change": "Retain the opening hook 'Find out who owns each API before your next platform review.' and expand this framework to the Canadian market or other relevant platform engineering segments.",
+        "reason": "A/B test ab-test_337 proved that adding this opening line to the control ad reduced cost per unique confirmed download from USD 7.30 (ad_24) down to USD 3.37 (ad_149), while keeping failed guide delivery well within the 8% limit.",
+        "source_id": "ab-test_337"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_337",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy ('Find out who owns each API before your next platform review.')"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Adding the opening hook improved qualifying outcomes from 72 to 156 and lowered cost per confirmed download from USD 7.30 to USD 3.37, while maintaining a compliant failed guide delivery rate of 7.26%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_337",
+        "detail": "Campaign case context for Postman platform engineering guide downloads."
+      },
+      {
+        "source_id": "ab-test_337",
+        "detail": "A/B test comparing control ad_24 and treatment ad_149 in US scope_144."
+      },
+      {
+        "source_id": "scope_144",
+        "detail": "Eligible US mobile LinkedIn feed scope for platform engineering leads."
+      },
+      {
+        "source_id": "ad_149",
+        "detail": "Winning ad variant featuring the successful copy opening."
+      }
+    ],
+    "rationale": "We allocate the full USD 140 budget to the winning creative variant ad_149 in US scope_144, leveraging the proven copy edit from A/B test ab-test_337 which successfully reduced cost per confirmed outcome to USD 3.37. The secondary failed guide delivery rate remains compliant at 7.26%. We can claim a major improvement in unique intended downloads from this specific opening hook and recommend repeating it across eligible target segments."
+  }
+}

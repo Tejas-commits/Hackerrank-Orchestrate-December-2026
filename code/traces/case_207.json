@@ -1,0 +1,164 @@
+{
+  "case_id": "case_207",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "timestamp": "2026-12-12T19:13:15.387549+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 4986,
+  "output_tokens": 1192,
+  "total_tokens": 6178,
+  "latency_ms": 3242.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 4986,
+      "output_tokens": 1192,
+      "latency_ms": 3242.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_514",
+      "ad-limit_515",
+      "ad_131",
+      "ad_132",
+      "ad_133",
+      "ad_134",
+      "ad_184",
+      "case_207",
+      "delivery_2393",
+      "delivery_2394",
+      "outcome-report_5022",
+      "outcome-report_5024",
+      "scope_1394",
+      "scope_1395",
+      "secondary-report_2404",
+      "secondary-report_2405"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1394"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1395"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1394"
+        },
+        "spend_usd": 733.8,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1395"
+        },
+        "spend_usd": 733.8,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "element": "ad_copy",
+        "reference": "3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads",
+        "proposed_change": "Move the draft-to-publish step instruction ahead of the high-level benefit message in the secondary variant copy.",
+        "reason": "Addresses the client's question regarding whether the draft-to-publish step should appear before the high-level benefit.",
+        "source_id": "ad_132"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current copy structure with high-level benefit first (ad_132)",
+          "B: Proposed copy structure with draft-to-publish step before the high-level benefit"
+        ],
+        "varied": [
+          "Copy structure ordering of the draft-to-publish step relative to the high-level benefit"
+        ],
+        "held_fixed": [
+          "Visual media asset",
+          "Call to action",
+          "Target audience scope"
+        ],
+        "estimated_cost_usd": 40,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Adopt variant B if cost per verified first campaign published decreases and failure rate remains under 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_207",
+        "detail": "Client has $120 left to support verified first sandbox campaigns published under active ad limits."
+      },
+      {
+        "source_id": "ad-limit_514",
+        "detail": "Current signed spend clearance of $70.0 for ad_131 on scope_1394."
+      },
+      {
+        "source_id": "ad-limit_515",
+        "detail": "Current signed spend clearance of $50.0 for ad_132 on scope_1395."
+      }
+    ],
+    "rationale": "The remaining $120 budget is fully allocated to verified first sandbox campaigns using baseline limits ($70 to ad_131 on scope_1394 and $50 to ad_132 on scope_1395), resulting in zero unallocated budget. A test is proposed to evaluate whether placing the draft-to-publish step before the high-level benefit improves performance on the second variant. Since testing allowance requires unallocated funds and none remain in this final allocation window, the test is currently pending approval and budget availability."
+  }
+}

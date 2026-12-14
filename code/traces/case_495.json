@@ -1,0 +1,169 @@
+{
+  "case_id": "case_495",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "timestamp": "2026-12-12T19:31:25.880130+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 10843,
+  "output_tokens": 1799,
+  "total_tokens": 12642,
+  "latency_ms": 5887.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4948,
+      "output_tokens": 989,
+      "latency_ms": 2688.7,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5895,
+      "output_tokens": 810,
+      "latency_ms": 3198.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_590",
+      "ad-limit_591",
+      "ad_131",
+      "ad_132",
+      "ad_133",
+      "ad_134",
+      "ad_184",
+      "case_495",
+      "delivery_2441",
+      "delivery_2442",
+      "outcome-report_5118",
+      "outcome-report_5120",
+      "scope_1433",
+      "scope_1434",
+      "secondary-report_2452",
+      "secondary-report_2453"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1433"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1434"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1433"
+        },
+        "spend_usd": 546,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1434"
+        },
+        "spend_usd": 546,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "copy structure",
+        "reference": "draft-to-publish step vs high-level benefit",
+        "proposed_change": "Reorder copy to present the high-level benefit before the draft-to-publish instructional step.",
+        "reason": "Testing if benefit-first messaging improves conversion rates compared to process-first messaging.",
+        "source_id": "case_495"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Process-first (current)",
+          "B: Benefit-first (proposed)"
+        ],
+        "varied": [
+          "copy structure"
+        ],
+        "held_fixed": [
+          "media",
+          "cta"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Compare conversion rates of sandbox campaign publishing between the two copy structures."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_590",
+        "detail": "Current spend clearance for scope_1433."
+      },
+      {
+        "source_id": "ad-limit_591",
+        "detail": "Current spend clearance for scope_1434."
+      }
+    ],
+    "rationale": "The current budget of $120 is fully allocated to existing ad variants based on their respective spend caps of $70 and $50. Since no unallocated budget remains, the proposed copy structure test is designed as a zero-cost creative optimization to be implemented when capacity allows. This approach ensures we maintain current performance while preparing to test benefit-first messaging."
+  }
+}

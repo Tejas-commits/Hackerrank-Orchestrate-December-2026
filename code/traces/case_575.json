@@ -1,0 +1,161 @@
+{
+  "case_id": "case_575",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "timestamp": "2026-12-12T19:37:26.252039+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6879,
+  "output_tokens": 1023,
+  "total_tokens": 7902,
+  "latency_ms": 2996.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6879,
+      "output_tokens": 1023,
+      "latency_ms": 2996.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_450",
+      "ad-limit_451",
+      "ad_153",
+      "ad_32",
+      "ad_33",
+      "ad_34",
+      "ad_35",
+      "ad_36",
+      "case_575",
+      "delivery_1877",
+      "delivery_1878",
+      "delivery_1879",
+      "outcome-report_3946",
+      "outcome-report_3948",
+      "outcome-report_3950",
+      "scope_1029",
+      "scope_1030",
+      "secondary-report_1946",
+      "secondary-report_1947",
+      "secondary-report_1948"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1030"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 40,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "spend_usd": 521.36,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1029"
+        },
+        "spend_usd": 521.36,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1030"
+        },
+        "spend_usd": 553.92,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_575",
+        "detail": "Performance data indicates ad_34 significantly outperforms ad_33 in cost per retained eligible order while maintaining return rates within the 10% limit."
+      },
+      {
+        "source_id": "scope_1029",
+        "detail": "Maximum spend capacity of 75 USD fully utilized for the high-performing ad_34."
+      },
+      {
+        "source_id": "scope_1030",
+        "detail": "Maximum spend capacity of 35 USD fully utilized for the high-performing ad_34."
+      }
+    ],
+    "rationale": "Ad_34 is the clear winner for retained eligible orders, delivering a lower cost per outcome compared to ad_33 while remaining well within the 10% return rate threshold. We have allocated the full available capacity for both Mumbai (scope_1029) and Delhi NCR (scope_1030) to ad_34 to maximize performance. The remaining budget is held unallocated as no further eligible capacity exists in these segments."
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "case_id": "case_91",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "timestamp": "2026-12-12T19:07:14.223437+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 3988,
+  "output_tokens": 1513,
+  "total_tokens": 5501,
+  "latency_ms": 3792.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 3988,
+      "output_tokens": 1513,
+      "latency_ms": 3792.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_49",
+      "ad_162",
+      "ad_163",
+      "ad_58",
+      "ad_59",
+      "ad_60",
+      "ad_61",
+      "ad_62",
+      "case_91",
+      "delivery_789",
+      "delivery_790",
+      "delivery_791",
+      "outcome-report_1577",
+      "outcome-report_1579",
+      "outcome-report_1581",
+      "scope_313",
+      "scope_314",
+      "secondary-report_858",
+      "secondary-report_859",
+      "secondary-report_860"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "allocation_usd": 83
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "allocation_usd": 64
+      }
+    ],
+    "unallocated_budget_usd": 27,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "spend_usd": 109,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "spend_usd": 109,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 14.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "spend_usd": 109,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "element": "copy and checklist framing",
+        "reference": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+        "proposed_change": "Incorporate the safety clarification elements from ad_62 ('Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.') into the checklist variant to reduce the publication failure rate below the 12% secondary threshold.",
+        "reason": "ad_61 achieves a lower cost per outcome ($3.30) in scope_313 but fails the secondary failure rate limit (14.75%), whereas ad_58 meets the limit (9.43%) but costs more ($4.19). A text-only test combining checklist efficiency with destination verification framing will resolve this tradeoff.",
+        "source_id": "ad_61"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_58 (Schedule a test post\nOpen on the calendar)",
+          "B: ad_61 with added two-channel destination verification copy"
+        ],
+        "varied": [
+          "Workspace prompt text and checklist elements"
+        ],
+        "held_fixed": [
+          "Targeting (US Eastern)",
+          "Placement channel",
+          "CTA button"
+        ],
+        "estimated_cost_usd": 48.0,
+        "available_for_test_usd": 27.0,
+        "fits_budget": false,
+        "decision_rule": "Switch rollout preference to the text-variant arm if it achieves a primary cost per outcome under $4.00 while maintaining a publication failure rate at or below 12.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_49",
+        "detail": "Signed placement clearance for scope_313 capping ad_58 at $83."
+      },
+      {
+        "source_id": "scope_313",
+        "detail": "US Eastern scope with max spend cap of $101.0."
+      },
+      {
+        "source_id": "scope_314",
+        "detail": "US Pacific scope with max spend cap of $64.0, allocated to ad_61."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Compliant baseline ad variant in scope_313 meeting secondary failure rate limits."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "High performing primary metric in scope_313 and scope_314 but exceeds secondary failure limit in US Eastern."
+      }
+    ],
+    "rationale": "Allocations fund the approved rollout placements in US Eastern (ad_58 at $83) and US Pacific (ad_61 at $64) up to their applicable caps, leaving $27 unallocated. Because the required $24 per arm ($48 total) exceeds the $27 available balance, the proposed US Eastern text-only A/B test does not fit the remaining budget and cannot be fully funded without additional budget reallocation."
+  }
+}

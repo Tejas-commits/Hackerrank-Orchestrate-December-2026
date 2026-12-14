@@ -1,0 +1,182 @@
+{
+  "case_id": "case_625",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "timestamp": "2026-12-12T19:43:08.520709+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6388,
+  "output_tokens": 1211,
+  "total_tokens": 7599,
+  "latency_ms": 3954.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6388,
+      "output_tokens": 1211,
+      "latency_ms": 3954.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_692",
+      "ad-limit_695",
+      "ad_168",
+      "ad_169",
+      "ad_75",
+      "ad_76",
+      "ad_77",
+      "ad_78",
+      "ad_79",
+      "ad_80",
+      "case_625",
+      "delivery_2366",
+      "delivery_2367",
+      "delivery_2368",
+      "outcome-report_4968",
+      "outcome-report_4970",
+      "outcome-report_4972",
+      "scope_1375",
+      "scope_1376",
+      "secondary-report_2377",
+      "secondary-report_2378",
+      "secondary-report_2379"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "allocation_usd": 128
+      }
+    ],
+    "unallocated_budget_usd": 27,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "spend_usd": 376.3,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "spend_usd": 376.3,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_169",
+        "scope": {
+          "scope_id": "scope_1376"
+        },
+        "spend_usd": 425.55,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "element": "artwork",
+        "reference": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+        "proposed_change": "Ensure the E-Tech Electric trim is explicitly labeled in the visual overlay.",
+        "reason": "Per ad-limit_692, the artwork must show the specific E-Tech Electric trim to qualify for the dealer-calendar placement.",
+        "source_id": "ad-limit_692"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_76 artwork",
+          "B: Updated artwork with explicit E-Tech Electric trim badge"
+        ],
+        "varied": [
+          "visual trim labeling"
+        ],
+        "held_fixed": [
+          "copy",
+          "cta",
+          "scope"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 27,
+        "fits_budget": true,
+        "decision_rule": "Test to confirm if explicit trim labeling improves conversion rate while maintaining compliance."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_692",
+        "detail": "Requires E-Tech Electric trim to be visible in artwork for dealer-calendar placement."
+      },
+      {
+        "source_id": "ad-limit_695",
+        "detail": "Confirms ad_75 is ineligible due to lack of trim visibility in artwork."
+      }
+    ],
+    "rationale": "Ad_76 is the only eligible unit for the Greater London dealer-calendar placement as it features the required E-Tech Electric trim in the artwork, whereas ad_75 fails the trim visibility requirement. I have allocated the maximum allowable USD 128 to ad_76 and reserved the remaining budget for future testing of trim-labeling efficacy. The campaign will proceed with ad_76 to ensure compliance with dealer-calendar standards."
+  }
+}

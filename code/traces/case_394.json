@@ -1,0 +1,289 @@
+{
+  "case_id": "case_394",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "timestamp": "2026-12-12T19:23:21.729076+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 13131,
+  "output_tokens": 1915,
+  "total_tokens": 15046,
+  "latency_ms": 6307.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 13131,
+      "output_tokens": 1915,
+      "latency_ms": 6307.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 6,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 6,
+    "valid_source_ids": [
+      "ab-test_394",
+      "ad-limit_777",
+      "ad-limit_778",
+      "ad_12",
+      "ad_13",
+      "ad_14",
+      "ad_146",
+      "ad_15",
+      "ad_16",
+      "ad_17",
+      "ad_192",
+      "ad_193",
+      "case_394",
+      "delivery_1687",
+      "delivery_1688",
+      "delivery_1689",
+      "delivery_1690",
+      "delivery_1691",
+      "delivery_1692",
+      "outcome-report_3546",
+      "outcome-report_3548",
+      "outcome-report_3554",
+      "outcome-report_3556",
+      "outcome-report_5220",
+      "outcome-report_5221",
+      "scope_895",
+      "scope_896",
+      "scope_897",
+      "secondary-report_1756",
+      "secondary-report_1757",
+      "secondary-report_1758",
+      "secondary-report_1759",
+      "secondary-report_1760",
+      "secondary-report_1761",
+      "video-segment_513",
+      "video-segment_514",
+      "video-segment_515",
+      "video-segment_516",
+      "video-segment_517",
+      "video-segment_518"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_896"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_895"
+        },
+        "spend_usd": 312.12,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_895"
+        },
+        "spend_usd": 312.12,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_192",
+        "scope": {
+          "scope_id": "scope_896"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 21.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_896"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 38,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_897"
+        },
+        "spend_usd": 589.56,
+        "qualifying_outcomes": 124,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_897"
+        },
+        "spend_usd": 832.32,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.37,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "video opening",
+        "reference": "00:00–00:02",
+        "proposed_change": "Replace the current opening with a direct visual of the pickup-time selector UI.",
+        "reason": "The current opening (00:00-00:02) has the lowest engagement rate; focusing on the utility of the pickup selector may improve conversion.",
+        "source_id": "video-segment_513"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_394",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA",
+          "Presentation"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Destination"
+        ],
+        "finding": "Ad 193 (Arm 01) outperformed Ad 192 (Arm 02) in cost per outcome ($15.62 vs $21.19) while maintaining acceptable uninstall rates."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad 193",
+          "B: Ad 193 with UI-focused opening"
+        ],
+        "varied": [
+          "Video opening"
+        ],
+        "held_fixed": [
+          "CTA",
+          "Audience",
+          "Placement",
+          "Offer"
+        ],
+        "estimated_cost_usd": 130,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Test if UI-focused opening improves click-through rate to app install."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_394",
+        "detail": "Comparison of ad 193 and 192 in Seattle Instagram feed."
+      },
+      {
+        "source_id": "video-segment_513",
+        "detail": "Performance data for the opening segment of ad 193."
+      }
+    ],
+    "rationale": "Ad 193 is the clear winner in the Seattle Instagram placement, delivering a lower cost per outcome compared to ad 192. We are allocating the full remaining budget to ad 193 to maximize performance. A follow-up test is proposed to optimize the video opening, though it currently exceeds the available budget."
+  }
+}

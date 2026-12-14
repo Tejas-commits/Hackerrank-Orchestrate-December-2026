@@ -1,0 +1,212 @@
+{
+  "case_id": "case_241",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "timestamp": "2026-12-12T19:15:13.089331+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 7116,
+  "output_tokens": 1468,
+  "total_tokens": 8584,
+  "latency_ms": 3616.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7116,
+      "output_tokens": 1468,
+      "latency_ms": 3616.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_241",
+      "ad-limit_879",
+      "ad-limit_880",
+      "ad_149",
+      "ad_150",
+      "ad_210",
+      "ad_211",
+      "ad_24",
+      "ad_25",
+      "ad_26",
+      "ad_27",
+      "case_241",
+      "delivery_2107",
+      "delivery_2108",
+      "delivery_2109",
+      "outcome-report_4431",
+      "outcome-report_5254",
+      "outcome-report_5255",
+      "scope_1186",
+      "scope_1187",
+      "secondary-report_2155",
+      "secondary-report_2156",
+      "secondary-report_2157"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 92,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_211",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_26",
+        "scope": {
+          "scope_id": "scope_1187"
+        },
+        "spend_usd": 602.98,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "element": "headline copy",
+        "reference": "Download the assigned Postman guide to managing API sprawl.",
+        "proposed_change": "Test an explicit benefit-driven headline focusing on API architecture review speed.",
+        "reason": "To evaluate if messaging centered on review turnaround improves engagement compared to the current generic prompt.",
+        "source_id": "ad_210"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_241",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Thumbnail cover and advertised PDF edition/destination"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort"
+        ],
+        "finding": "Arm 02 (ad_210) achieved a lower cost per confirmed outcome ($6.07 vs $8.21) while maintaining a safe failed delivery rate of 5.88%."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_210 with current headline copy",
+          "B: ad_210 with benefit-driven headline copy"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "Thumbnail cover",
+          "audience",
+          "placement",
+          "destination",
+          "CTA"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Select the copy variant yielding the lower cost per unique confirmed guide download within the active USD 140 budget."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_241",
+        "detail": "Campaign context and request details for Postman US engineering audience."
+      },
+      {
+        "source_id": "scope_1186",
+        "detail": "Eligible US engineering managers scope with USD 140 max spend."
+      },
+      {
+        "source_id": "ab-test_241",
+        "detail": "Completed A/B test comparing ad_211 and ad_210."
+      },
+      {
+        "source_id": "ad_210",
+        "detail": "Winning ad variant utilized for the US guide placement."
+      },
+      {
+        "source_id": "ad-limit_879",
+        "detail": "Trafficking handoff rules specifying the general engineering PDF."
+      }
+    ],
+    "rationale": "Allocate the full USD 140 budget to ad_210 on scope_1186, as the completed test (ab-test_241) demonstrated superior cost efficiency ($6.07 per outcome) while adhering to safety limits. Both trial variants utilized the general engineering PDF per trafficking handoff instructions. A follow-up A/B test is proposed to evaluate headline copy variations on the rollout-ready creative."
+  }
+}

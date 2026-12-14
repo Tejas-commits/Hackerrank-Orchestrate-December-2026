@@ -1,0 +1,185 @@
+{
+  "case_id": "case_267",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-21",
+  "timestamp": "2026-12-12T19:17:04.971379+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5122,
+  "output_tokens": 1252,
+  "total_tokens": 6374,
+  "latency_ms": 3117.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5122,
+      "output_tokens": 1252,
+      "latency_ms": 3117.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_157",
+      "ad_158",
+      "ad_46",
+      "ad_47",
+      "ad_48",
+      "ad_49",
+      "case_267",
+      "delivery_2119",
+      "delivery_2120",
+      "delivery_2121",
+      "outcome-report_4451",
+      "outcome-report_4453",
+      "outcome-report_4455",
+      "scope_1194",
+      "scope_1195",
+      "secondary-report_2167",
+      "secondary-report_2168",
+      "secondary-report_2169"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "spend_usd": 174.39,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "spend_usd": 174.39,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_49",
+        "scope": {
+          "scope_id": "scope_1195"
+        },
+        "spend_usd": 197.22,
+        "qualifying_outcomes": 63,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "ad_copy",
+        "reference": "Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.",
+        "proposed_change": "Ensure explicit messaging on cost and capacity sizing guide availability is prominently displayed to satisfy placement approval criteria.",
+        "reason": "Placement approval requires the shipped creative to use cost and capacity sizing guide message.",
+        "source_id": "case_267"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_46",
+          "B: ad_47"
+        ],
+        "varied": [
+          "ad_copy and messaging regarding cost and capacity sizing guide"
+        ],
+        "held_fixed": [
+          "scope_1194",
+          "budget_usd"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Select the variant that achieves the lower cost per unique confirmed AI factory guide download while meeting the failed guide delivery rate limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_267",
+        "detail": "Placement approval requires the shipped creative to use cost and capacity sizing guide message and credit the first confirmed delivery of the assigned AI factory guide."
+      },
+      {
+        "source_id": "scope_1194",
+        "detail": "Active eligible scope in the US Northeast for mobile iOS users."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Eligible baseline ad variant with confirmed performance metrics."
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "Ad variant featuring cost and capacity considerations in copy."
+      }
+    ],
+    "rationale": "We allocate the full USD 120 budget to ad_46 on scope_1194, maintaining compliance with eligibility limits and secondary delivery thresholds. Ad_47 is recommended for copy alignment with the cost and capacity sizing guide placement requirement. Since unallocated budget is zero, the proposed test does not fit within the current remaining testing allowance."
+  }
+}

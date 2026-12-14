@@ -1,0 +1,128 @@
+{
+  "case_id": "case_139",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "timestamp": "2026-12-12T19:10:04.010863+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10059,
+  "output_tokens": 771,
+  "total_tokens": 10830,
+  "latency_ms": 2474.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10059,
+      "output_tokens": 771,
+      "latency_ms": 2474.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_85",
+      "ad_156",
+      "ad_194",
+      "ad_195",
+      "ad_41",
+      "ad_42",
+      "ad_43",
+      "ad_44",
+      "ad_45",
+      "case_139",
+      "delivery_901",
+      "delivery_902",
+      "outcome-report_1831",
+      "outcome-report_1832",
+      "scope_386",
+      "secondary-report_970",
+      "secondary-report_971"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_386"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 80,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_386"
+        },
+        "spend_usd": 72.82,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_386"
+        },
+        "spend_usd": 72.82,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_139",
+        "detail": "Client requests committing the remaining budget with a requirement of at least 9 confirmed outcomes before funding an unproven option."
+      },
+      {
+        "source_id": "ad-limit_85",
+        "detail": "Current approved ceiling for ad_42 delivery line in scope_386 is restricted to $80.00."
+      },
+      {
+        "source_id": "scope_386",
+        "detail": "Target scope in California for Fold8 shoppers with max spend limit of $160.00."
+      }
+    ],
+    "rationale": "Ad variant ad_41 has pending outcomes and does not satisfy the requirement of at least 9 confirmed outcomes, whereas ad_42 has a confirmed cost per outcome of $6.62 with 11 qualifying outcomes and meets all return rate limits. Due to the active spend ceiling limit of $80.00 on ad_42 per ad-limit_85, further funding cannot be allocated to ad_42 today, leaving the remaining $80.00 unallocated."
+  }
+}

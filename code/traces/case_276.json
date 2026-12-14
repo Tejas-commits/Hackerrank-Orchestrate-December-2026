@@ -1,0 +1,190 @@
+{
+  "case_id": "case_276",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-21",
+  "timestamp": "2026-12-12T19:17:11.269674+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5122,
+  "output_tokens": 1293,
+  "total_tokens": 6415,
+  "latency_ms": 3218.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5122,
+      "output_tokens": 1293,
+      "latency_ms": 3218.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_157",
+      "ad_158",
+      "ad_46",
+      "ad_47",
+      "ad_48",
+      "ad_49",
+      "case_276",
+      "delivery_2133",
+      "delivery_2134",
+      "delivery_2135",
+      "outcome-report_4480",
+      "outcome-report_4482",
+      "outcome-report_4484",
+      "scope_1204",
+      "scope_1205",
+      "secondary-report_2179",
+      "secondary-report_2180",
+      "secondary-report_2181"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1204"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1204"
+        },
+        "spend_usd": 400.56,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1204"
+        },
+        "spend_usd": 400.56,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_49",
+        "scope": {
+          "scope_id": "scope_1205"
+        },
+        "spend_usd": 453,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "no_primary",
+          "value": 3.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "ad copy and visual focus",
+        "reference": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+        "proposed_change": "Update the sizing guide ad copy or visual framing to explicitly highlight the target audience of engineering teams and infrastructure architects.",
+        "reason": "Address the campaign question regarding whether the sizing guide should show its audience more explicitly to improve relevance and engagement.",
+        "source_id": "case_276"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_47 (current sizing guide ad)",
+          "B: ad_47 with explicit audience-targeted framing"
+        ],
+        "varied": [
+          "audience explicit messaging on sizing guide"
+        ],
+        "held_fixed": [
+          "scope_1204",
+          "budget",
+          "placement"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "If the audience-targeted sizing guide variant achieves a lower cost per unique confirmed guide download while keeping the failed delivery rate under 8%, roll out the updated framing."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_276",
+        "detail": "Campaign context specifying placement review, AI factory build requirement, and sizing guide audience question."
+      },
+      {
+        "source_id": "scope_1204",
+        "detail": "Eligible scope in Northeast US matching the campaign criteria."
+      },
+      {
+        "source_id": "scope_1205",
+        "detail": "Ineligible scope on West Coast."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Confirmed eligible ad variant utilizing AI factory build messaging."
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "Confirmed eligible sizing guide ad variant."
+      }
+    ],
+    "rationale": "Fund ad_46 for scope_1204 with the USD 120 budget as it meets all placement review requirements and successfully targets the Northeast US audience with AI factory build messaging. Ad_47 is maintained as an alternative baseline candidate while proposing a creative test to make its audience targeting more explicit."
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "case_id": "case_555",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-15",
+  "timestamp": "2026-12-12T19:37:10.430946+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 13396,
+  "output_tokens": 1686,
+  "total_tokens": 15082,
+  "latency_ms": 5643.6,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6256,
+      "output_tokens": 853,
+      "latency_ms": 2751.8,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference.",
+        "evidence_refs_json[1] invalid or future source_id='outcome-report_2637'."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7140,
+      "output_tokens": 833,
+      "latency_ms": 2891.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 1,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_120",
+      "ad_164",
+      "ad_165",
+      "ad_63",
+      "ad_64",
+      "ad_65",
+      "ad_66",
+      "case_555",
+      "delivery_1257",
+      "delivery_1258",
+      "outcome-report_2638",
+      "outcome-report_2639",
+      "scope_619",
+      "secondary-report_1326",
+      "secondary-report_1327"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_619"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 70,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_619"
+        },
+        "spend_usd": 110.92,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_619"
+        },
+        "spend_usd": 110.92,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_66",
+        "element": "ad_copy",
+        "reference": "Introducing the new way to play - Battle Royale!🏈 Snake Drafts. BIG Same-Day Prizes!",
+        "proposed_change": "Update copy to emphasize 'Eligible adults' and 'First app session' to align with the proven messaging of ad_64.",
+        "reason": "Ad_64 is the only variant with confirmed outcomes; aligning the Battle Royale creative copy with the proven messaging may improve conversion.",
+        "source_id": "ad_66"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_64 (Proven)",
+          "B: ad_66 (Battle Royale)"
+        ],
+        "varied": [
+          "Copy Messaging"
+        ],
+        "held_fixed": [
+          "Scope",
+          "Platform",
+          "Media"
+        ],
+        "estimated_cost_usd": 70,
+        "available_for_test_usd": 70,
+        "fits_budget": true,
+        "decision_rule": "Test ad_66 against ad_64 if ad_64 reaches its spend limit and we require further scale."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_120",
+        "detail": "Ad ad_64 is capped at $70 spend per current delivery limits."
+      },
+      {
+        "source_id": "scope_619",
+        "detail": "Scope 619 is eligible for $140 total spend."
+      }
+    ],
+    "rationale": "Ad ad_64 is the only variant with confirmed outcomes (12) and meets the requirement of at least 10 outcomes before further funding. We have allocated the remaining $70 capacity for ad_64 per the active ad limit, leaving $70 unallocated for potential testing of ad_66 with updated copy to improve conversion."
+  }
+}

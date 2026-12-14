@@ -1,0 +1,158 @@
+{
+  "case_id": "case_103",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "timestamp": "2026-12-12T19:08:03.538816+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 5973,
+  "output_tokens": 1058,
+  "total_tokens": 7031,
+  "latency_ms": 2464.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5973,
+      "output_tokens": 1058,
+      "latency_ms": 2464.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_644",
+      "ad-limit_647",
+      "ad_160",
+      "ad_161",
+      "ad_54",
+      "ad_55",
+      "ad_56",
+      "ad_57",
+      "case_103",
+      "delivery_2008",
+      "delivery_2009",
+      "delivery_2010",
+      "outcome-report_4219",
+      "outcome-report_4221",
+      "outcome-report_4223",
+      "scope_1115",
+      "scope_1116",
+      "secondary-report_2071",
+      "secondary-report_2072",
+      "secondary-report_2073"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "allocation_usd": 108
+      }
+    ],
+    "unallocated_budget_usd": 22,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "spend_usd": 315.6,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "spend_usd": 315.6,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_161",
+        "scope": {
+          "scope_id": "scope_1116"
+        },
+        "spend_usd": 340.74,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_103",
+        "detail": "Finance requested reserving the Northeast Ramp follow-up slot under scope_1115."
+      },
+      {
+        "source_id": "scope_1115",
+        "detail": "Target scope for the US Northeast audience on LinkedIn."
+      },
+      {
+        "source_id": "ad-limit_644",
+        "detail": "Ad ad_55 meets the provider-monitoring follow-up criteria, requires 'Request a demo' CTA, and has a max spend limit of USD 108."
+      },
+      {
+        "source_id": "ad-limit_647",
+        "detail": "Ad ad_54 fails the required destination sign-off rule (CTA is 'Learn More' instead of 'Request a demo')."
+      }
+    ],
+    "rationale": "To fulfill the finance team's request for the Northeast Ramp follow-up slot (scope_1115), ad_55 is the only eligible creative because its artwork explicitly traces AI spend by provider and model and features the required 'Request a demo' CTA per ad-limit_644. Ad_54 fails the destination sign-off requirement since its CTA is 'Learn More' as noted in ad-limit_647. Therefore, USD 108 is allocated to ad_55, leaving USD 22 unallocated from the USD 130 budget."
+  }
+}

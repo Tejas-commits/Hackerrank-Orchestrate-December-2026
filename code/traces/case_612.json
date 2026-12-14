@@ -1,0 +1,220 @@
+{
+  "case_id": "case_612",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "timestamp": "2026-12-12T19:41:26.471404+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 20255,
+  "output_tokens": 2537,
+  "total_tokens": 22792,
+  "latency_ms": 6695.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9490,
+      "output_tokens": 1408,
+      "latency_ms": 3561.0,
+      "validation_errors": [
+        "comparisons_json[1] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10765,
+      "output_tokens": 1129,
+      "latency_ms": 3134.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 6,
+    "valid_source_ids": [
+      "ab-test_612",
+      "ad-limit_801",
+      "ad-limit_802",
+      "ad_151",
+      "ad_152",
+      "ad_196",
+      "ad_197",
+      "ad_28",
+      "ad_29",
+      "ad_30",
+      "ad_31",
+      "case_612",
+      "delivery_2360",
+      "delivery_2361",
+      "delivery_2362",
+      "outcome-report_4960",
+      "outcome-report_5228",
+      "outcome-report_5229",
+      "scope_1371",
+      "scope_1372",
+      "secondary-report_2371",
+      "secondary-report_2372",
+      "secondary-report_2373",
+      "video-segment_537",
+      "video-segment_538",
+      "video-segment_539",
+      "video-segment_540",
+      "video-segment_541",
+      "video-segment_542"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_196",
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 31.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 23.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_1372"
+        },
+        "spend_usd": 327.6,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_197",
+        "element": "video closing",
+        "reference": "00:10.3–00:11.6",
+        "proposed_change": "Increase visual weight of the '4 lines' text in the final CTA card.",
+        "reason": "The final segment shows high engagement, but clarifying the four-line requirement could further reduce friction for non-qualifying households.",
+        "source_id": "video-segment_539"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_612",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates",
+          "offer",
+          "destination"
+        ],
+        "finding": "Ad 197 (Shop Now) outperformed Ad 196 (Learn More) with a lower cost per outcome ($23.07 vs $31.57) and lower transfer failure rate (6.45% vs 7.35%)."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_197 CTA card",
+          "B: Modified CTA card with bolded '4-line' qualifier"
+        ],
+        "varied": [
+          "CTA visual emphasis"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "copy"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "If the modified CTA increases click-through rate without increasing the transfer failure rate, adopt the new design."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_612",
+        "detail": "Comparison of ad_197 and ad_196 performance in Dallas–Fort Worth."
+      },
+      {
+        "source_id": "video-segment_539",
+        "detail": "High-performing closing segment of ad_197."
+      }
+    ],
+    "rationale": "Ad 197 is the clear winner for the Dallas–Fort Worth placement, delivering a significantly lower cost per outcome and meeting all secondary metrics. We are allocating the full remaining budget to ad_197 to maximize efficiency. A follow-up test is proposed to refine the CTA visual hierarchy, which is feasible within the current budget constraints."
+  }
+}

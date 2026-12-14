@@ -1,0 +1,217 @@
+{
+  "case_id": "case_455",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-19",
+  "timestamp": "2026-12-12T19:29:04.926982+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 18339,
+  "output_tokens": 2464,
+  "total_tokens": 20803,
+  "latency_ms": 6721.8,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 8557,
+      "output_tokens": 1351,
+      "latency_ms": 3692.6,
+      "validation_errors": [
+        "comparisons_json[1] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9782,
+      "output_tokens": 1113,
+      "latency_ms": 3029.2,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_455",
+      "ad-limit_921",
+      "ad-limit_922",
+      "ad_171",
+      "ad_172",
+      "ad_189",
+      "ad_190",
+      "ad_216",
+      "ad_217",
+      "ad_85",
+      "ad_86",
+      "ad_87",
+      "ad_88",
+      "ad_89",
+      "ad_90",
+      "ad_91",
+      "case_455",
+      "delivery_2265",
+      "delivery_2266",
+      "delivery_2267",
+      "outcome-report_4763",
+      "outcome-report_5268",
+      "outcome-report_5269",
+      "scope_1301",
+      "scope_1302",
+      "secondary-report_2290",
+      "secondary-report_2291",
+      "secondary-report_2292"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_216",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "spend_usd": 509.04,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_217",
+        "scope": {
+          "scope_id": "scope_1301"
+        },
+        "spend_usd": 509.04,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_90",
+        "scope": {
+          "scope_id": "scope_1302"
+        },
+        "spend_usd": 446.16,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.37,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_216",
+        "element": "ad_copy",
+        "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "proposed_change": "Rewrite copy to incorporate regional Telugu phrasing while maintaining the core offer structure.",
+        "reason": "Current English copy is underperforming relative to regional expectations; testing localized copy is required to improve conversion efficiency.",
+        "source_id": "ad-limit_921"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_455",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy_language"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination"
+        ],
+        "finding": "Ad 216 (English) achieved a lower cost per outcome (5.47 USD) compared to Ad 217 (7.38 USD)."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current English copy",
+          "B: Optimized Telugu copy"
+        ],
+        "varied": [
+          "ad_copy_language"
+        ],
+        "held_fixed": [
+          "image",
+          "cta",
+          "audience",
+          "placement"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test localized Telugu copy against the current English baseline to determine if regional language preference improves conversion efficiency."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_455",
+        "detail": "Comparison of ad_216 and ad_217 performance in Hyderabad."
+      },
+      {
+        "source_id": "ad-limit_921",
+        "detail": "Requirement for Telugu body copy in Hyderabad inventory."
+      }
+    ],
+    "rationale": "Ad 216 is the clear winner in Hyderabad with a lower cost per outcome of 5.47 USD compared to 7.38 USD for Ad 217. I have allocated the full 120 USD budget to Ad 216 to maximize performance. A follow-up test is proposed to evaluate the impact of localizing the copy into Telugu, as current performance metrics suggest a need for better regional alignment."
+  }
+}

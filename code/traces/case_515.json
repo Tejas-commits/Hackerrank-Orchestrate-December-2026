@@ -1,0 +1,175 @@
+{
+  "case_id": "case_515",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-19",
+  "timestamp": "2026-12-12T19:33:17.097954+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 13147,
+  "output_tokens": 1970,
+  "total_tokens": 15117,
+  "latency_ms": 6002.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6064,
+      "output_tokens": 1074,
+      "latency_ms": 3262.3,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7083,
+      "output_tokens": 896,
+      "latency_ms": 2739.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_598",
+      "ad-limit_599",
+      "ad_167",
+      "ad_188",
+      "ad_71",
+      "ad_72",
+      "ad_73",
+      "ad_74",
+      "case_515",
+      "delivery_2445",
+      "delivery_2446",
+      "outcome-report_5126",
+      "outcome-report_5128",
+      "scope_1437",
+      "scope_1438",
+      "secondary-report_2456",
+      "secondary-report_2457"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1437"
+        },
+        "allocation_usd": 85
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1438"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1437"
+        },
+        "spend_usd": 531.88,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1438"
+        },
+        "spend_usd": 531.88,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "headline",
+        "reference": "All of Amul. All in one place.",
+        "proposed_change": "Move the specific parlour name (e.g., 'Vidya Nagar Parlour') to the very first line of the ad copy.",
+        "reason": "Testing if front-loading the specific location name reduces user confusion and location-based errors.",
+        "source_id": "case_515"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad copy with location mentioned in body",
+          "B: New ad copy with location name as the primary headline"
+        ],
+        "varied": [
+          "headline placement"
+        ],
+        "held_fixed": [
+          "visual assets",
+          "CTA",
+          "target audience"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Compare invalid_campaign_code_rate between arms to determine if location clarity reduces errors."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_598",
+        "detail": "Current spend clearance for scope_1437."
+      },
+      {
+        "source_id": "ad-limit_599",
+        "detail": "Current spend clearance for scope_1438."
+      },
+      {
+        "source_id": "case_515",
+        "detail": "Client request regarding budget allocation and location error testing."
+      }
+    ],
+    "rationale": "The total budget of $150 is fully allocated to the existing high-performing placements in Parbhani and Nashik, adhering to the current signed spend limits of $85 and $65 respectively. A creative test is proposed to address location errors by front-loading the parlour name in the headline, which can be executed as a zero-cost copy iteration. We recommend monitoring the invalid campaign code rate as the primary indicator of success for this proposed creative shift."
+  }
+}

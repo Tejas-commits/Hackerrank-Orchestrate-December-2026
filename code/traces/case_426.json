@@ -1,0 +1,188 @@
+{
+  "case_id": "case_426",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "timestamp": "2026-12-12T19:25:26.286846+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 9107,
+  "output_tokens": 1046,
+  "total_tokens": 10153,
+  "latency_ms": 4584.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9107,
+      "output_tokens": 1046,
+      "latency_ms": 4584.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_25",
+      "ad_147",
+      "ad_148",
+      "ad_18",
+      "ad_19",
+      "ad_20",
+      "ad_21",
+      "ad_22",
+      "ad_23",
+      "case_426",
+      "delivery_765",
+      "delivery_766",
+      "delivery_767",
+      "outcome-report_1529",
+      "outcome-report_1531",
+      "outcome-report_1533",
+      "scope_297",
+      "scope_298",
+      "secondary-report_834",
+      "secondary-report_835",
+      "secondary-report_836"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_297"
+        },
+        "allocation_usd": 58
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_298"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 46,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_297"
+        },
+        "spend_usd": 112,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_297"
+        },
+        "spend_usd": 112,
+        "qualifying_outcomes": 31,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 10.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_298"
+        },
+        "spend_usd": 112,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "video opening",
+        "reference": "00:00–00:01",
+        "proposed_change": "Move the poster instruction/QR code call-to-action to the 00:00–00:01 segment.",
+        "reason": "To increase clarity and urgency for the Secret Santa review on December 13, moving the instruction earlier ensures viewers see the call-to-action immediately upon opening.",
+        "source_id": "ad_21"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current booth cut",
+          "B: Revised booth cut with early poster instruction"
+        ],
+        "varied": [
+          "video opening sequence"
+        ],
+        "held_fixed": [
+          "CTA",
+          "branding",
+          "offer"
+        ],
+        "estimated_cost_usd": 46,
+        "available_for_test_usd": 46,
+        "fits_budget": true,
+        "decision_rule": "If Arm B achieves a lower cost per outcome and meets the secondary limit of <= 8% rejection rate, adopt for the remainder of the campaign."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_25",
+        "detail": "Confirms London talent clearance for new overlay begins 2026-12-11, allowing for the proposed test to be ready for the 2026-12-13 review."
+      },
+      {
+        "source_id": "case_426",
+        "detail": "Defines the Secret Santa review date and the requirement for confirmed eligible gift claims."
+      }
+    ],
+    "rationale": "We have allocated the maximum eligible budget to the current high-performing placements in London and the West Midlands. To meet the December 13 review deadline, we are proposing an A/B test of the video opening to prioritize poster instructions, which fits within the remaining unallocated budget. This test will be ready for deployment following the talent clearance on December 11."
+  }
+}

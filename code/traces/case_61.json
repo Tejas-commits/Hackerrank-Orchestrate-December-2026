@@ -1,0 +1,161 @@
+{
+  "case_id": "case_61",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-17",
+  "timestamp": "2026-12-12T19:06:04.805157+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6742,
+  "output_tokens": 1079,
+  "total_tokens": 7821,
+  "latency_ms": 2826.9,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6742,
+      "output_tokens": 1079,
+      "latency_ms": 2826.9,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_164",
+      "ad_165",
+      "ad_63",
+      "ad_64",
+      "ad_65",
+      "ad_66",
+      "case_61",
+      "delivery_1968",
+      "delivery_1969",
+      "delivery_1970",
+      "outcome-report_4136",
+      "outcome-report_4138",
+      "outcome-report_4140",
+      "scope_1087",
+      "scope_1088",
+      "secondary-report_2035",
+      "secondary-report_2036",
+      "secondary-report_2037"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "spend_usd": 635.16,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "spend_usd": 635.16,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_1088"
+        },
+        "spend_usd": 773.58,
+        "qualifying_outcomes": 114,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "element": "ad copy",
+        "reference": "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+        "proposed_change": "Rewrite copy to more plainly explain the first session experience for football season.",
+        "reason": "Placement approval requires shipped creative to use football-season first-app-session explainer to improve verified opens.",
+        "source_id": "case_61"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_61",
+        "detail": "Placement review requires funding an eligible ad in scope_1087 with football-season first-app-session explainer copy."
+      },
+      {
+        "source_id": "scope_1087",
+        "detail": "Eligible scope for USD 140 budget allocation."
+      },
+      {
+        "source_id": "scope_1088",
+        "detail": "Ineligible scope (eligible: false), blocking ad_164."
+      }
+    ],
+    "rationale": "Under the placement review for scope_1087, ad_63 is eligible and meets all constraints with a confirmed cost per outcome of $8.14 and a rejection rate well below the 5% limit. Ad_164 is excluded due to scope_1088 being ineligible. To address the prompt regarding the first session explainer, ad_63's copy is recommended for revision to more plainly explain the initial app session."
+  }
+}

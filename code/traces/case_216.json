@@ -1,0 +1,218 @@
+{
+  "case_id": "case_216",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "timestamp": "2026-12-12T19:14:08.588591+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 12031,
+  "output_tokens": 1531,
+  "total_tokens": 13562,
+  "latency_ms": 3904.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 12031,
+      "output_tokens": 1531,
+      "latency_ms": 3904.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 1,
+    "video_segments_count": 6,
+    "valid_source_ids": [
+      "ab-test_216",
+      "ad-limit_783",
+      "ad-limit_784",
+      "ad_156",
+      "ad_194",
+      "ad_195",
+      "ad_41",
+      "ad_42",
+      "ad_43",
+      "ad_44",
+      "ad_45",
+      "case_216",
+      "delivery_2083",
+      "delivery_2084",
+      "delivery_2085",
+      "outcome-report_4381",
+      "outcome-report_5222",
+      "outcome-report_5223",
+      "scope_1169",
+      "scope_1170",
+      "secondary-report_2134",
+      "secondary-report_2135",
+      "secondary-report_2136",
+      "video-segment_519",
+      "video-segment_520",
+      "video-segment_521",
+      "video-segment_522",
+      "video-segment_523",
+      "video-segment_524"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_194",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_45",
+        "scope": {
+          "scope_id": "scope_1170"
+        },
+        "spend_usd": 898.47,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_195",
+        "element": "video opening",
+        "reference": "00:00-00:01",
+        "proposed_change": "Isolate and test an alternate initial framing focusing on the Quick Share compatibility dialogue without altering the woman's introductory question.",
+        "reason": "Arm 02 (ad_195) successfully achieved a lower cost per outcome ($8.34 vs $11.24) and lower return rate (6.56%) compared to ad_194, indicating stronger resonance with phone switchers in California.",
+        "source_id": "video-segment_522"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_216",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Video edit / presentation presentation treatment for switchers"
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience",
+          "placement",
+          "delivery dates",
+          "qualifying cohort",
+          "offer and destination"
+        ],
+        "finding": "Arm 02 (ad_195) delivered 93 qualifying outcomes at a cost per outcome of $8.34 and a return rate of 6.56%, outperforming Arm 01 (ad_194) which recorded 69 outcomes at $11.24."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_195 standard rollout-ready creative",
+          "B: ad_195 with fine-tuned opening transition segment"
+        ],
+        "varied": [
+          "Opening teaser cut"
+        ],
+        "held_fixed": [
+          "Audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Proceed with renewal on ad_195 while isolating the opening cut for subsequent optimization."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_216",
+        "detail": "Campaign context and renewal instructions for California Fold8 switchers."
+      },
+      {
+        "source_id": "ab-test_216",
+        "detail": "A/B test summary comparing ad_194 and ad_195."
+      },
+      {
+        "source_id": "ad-limit_783",
+        "detail": "Trafficking handoff and limit guidelines for ad_195."
+      },
+      {
+        "source_id": "video-segment_522",
+        "detail": "Playback window analysis for delivery_2083."
+      }
+    ],
+    "rationale": "Renew the top-performing edit ad_195 for scope_1169 at the full $160 budget limit, as it outperformed ad_194 with a lower cost per outcome ($8.34) and return rate (6.56%). Keep all approved audience, placement, and offer parameters fixed, and propose an isolated follow-up A/B test on the rollout-ready creative's opening segment."
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "case_id": "case_265",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "timestamp": "2026-12-12T19:16:16.587998+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6888,
+  "output_tokens": 1190,
+  "total_tokens": 8078,
+  "latency_ms": 2858.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6888,
+      "output_tokens": 1190,
+      "latency_ms": 2858.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_238",
+      "ad-limit_239",
+      "ad_153",
+      "ad_32",
+      "ad_33",
+      "ad_34",
+      "ad_35",
+      "ad_36",
+      "case_265",
+      "delivery_1557",
+      "delivery_1558",
+      "delivery_1559",
+      "outcome-report_3276",
+      "outcome-report_3278",
+      "outcome-report_3280",
+      "scope_808",
+      "scope_809",
+      "secondary-report_1626",
+      "secondary-report_1627",
+      "secondary-report_1628"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_808"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_809"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 40,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_808"
+        },
+        "spend_usd": 554.58,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_808"
+        },
+        "spend_usd": 554.58,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_809"
+        },
+        "spend_usd": 589.23,
+        "qualifying_outcomes": 99,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_265",
+        "detail": "Campaign case context and budget parameters for Stack Leatherette case orders."
+      },
+      {
+        "source_id": "scope_808",
+        "detail": "Mumbai scope with approved placement max spend of USD 75."
+      },
+      {
+        "source_id": "scope_809",
+        "detail": "Delhi NCR scope with approved placement max spend of USD 35."
+      },
+      {
+        "source_id": "ad-limit_238",
+        "detail": "Placement approval for ad_34 in scope_808."
+      },
+      {
+        "source_id": "ad-limit_239",
+        "detail": "Placement approval for ad_33 in scope_808."
+      },
+      {
+        "source_id": "delivery_1558",
+        "detail": "Delivery records for ad_33 confirming stronger primary performance in Mumbai."
+      },
+      {
+        "source_id": "delivery_1557",
+        "detail": "Delivery records for ad_34 in Mumbai."
+      },
+      {
+        "source_id": "delivery_1559",
+        "detail": "Delivery records for ad_34 in Delhi NCR."
+      }
+    ],
+    "rationale": "Fund ad_33 in Mumbai (scope_808) up to its USD 75 maximum limit as it delivers a superior cost per retained eligible case order of USD 3.08 compared to ad_34's USD 4.40. Fund ad_34 in Delhi NCR (scope_809) at its USD 35 maximum limit. The remaining USD 40 is kept unallocated as per baseline allocations and scope spending constraints."
+  }
+}

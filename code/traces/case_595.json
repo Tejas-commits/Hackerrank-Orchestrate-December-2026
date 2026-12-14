@@ -1,0 +1,189 @@
+{
+  "case_id": "case_595",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "timestamp": "2026-12-12T19:39:26.261522+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 13332,
+  "output_tokens": 2144,
+  "total_tokens": 15476,
+  "latency_ms": 6185.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6116,
+      "output_tokens": 1182,
+      "latency_ms": 3336.5,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7216,
+      "output_tokens": 962,
+      "latency_ms": 2848.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 3,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_167",
+      "ad_188",
+      "ad_71",
+      "ad_72",
+      "ad_73",
+      "ad_74",
+      "case_595",
+      "delivery_2339",
+      "delivery_2340",
+      "delivery_2341",
+      "outcome-report_4912",
+      "outcome-report_4914",
+      "outcome-report_4916",
+      "scope_1355",
+      "scope_1356",
+      "scope_1357",
+      "secondary-report_2353",
+      "secondary-report_2354",
+      "secondary-report_2355"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "spend_usd": 249.36,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1356"
+        },
+        "spend_usd": 249.36,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_73",
+        "scope": {
+          "scope_id": "scope_1357"
+        },
+        "spend_usd": 288.9,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "ad_copy",
+        "reference": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+        "proposed_change": "Update copy to explicitly state 'Panchvati, Nashik Parlour' and ensure the visual asset matches the Panchvati storefront.",
+        "reason": "Current creative references incorrect locations (CIDCO/Sambhajinagar) despite the copy mentioning Panchvati, causing location errors.",
+        "source_id": "ad_71"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current copy/creative",
+          "B: Corrected Panchvati-specific copy and storefront imagery"
+        ],
+        "varied": [
+          "location-specific copy",
+          "storefront imagery"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test if location-specific creative reduces invalid campaign code rates by aligning user expectations with the correct parlour."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_595",
+        "detail": "Requirement for Panchvati, Nashik parlour wording and storefront creative."
+      },
+      {
+        "source_id": "scope_1355",
+        "detail": "Eligible scope for Nashik Android users."
+      }
+    ],
+    "rationale": "We are maintaining the allocation for ad_71 in scope_1355 as it is the only eligible Nashik-based ad. The current creative contains location mismatches, so I have proposed a creative update to align the copy and imagery with the Panchvati parlour to reduce location errors and improve the invalid campaign code rate."
+  }
+}

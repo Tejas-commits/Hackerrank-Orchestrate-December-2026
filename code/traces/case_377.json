@@ -1,0 +1,203 @@
+{
+  "case_id": "case_377",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "timestamp": "2026-12-12T19:22:16.754606+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 22118,
+  "output_tokens": 2291,
+  "total_tokens": 24409,
+  "latency_ms": 6000.2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10410,
+      "output_tokens": 1274,
+      "latency_ms": 3094.4,
+      "validation_errors": [
+        "decision_metrics ('ad_12', 'scope_1267') primary.status=None, expected 'confirmed'.",
+        "decision_metrics ('ad_12', 'scope_1267') primary.value=None, expected 3.47.",
+        "decision_metrics ('ad_12', 'scope_1267') secondary.status=None, expected 'confirmed'.",
+        "decision_metrics ('ad_12', 'scope_1267') secondary.meets_limit=None, expected True.",
+        "decision_metrics ('ad_12', 'scope_1267') secondary.value=None, expected 7.87."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 11708,
+      "output_tokens": 1017,
+      "latency_ms": 2905.8,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_12",
+      "ad_13",
+      "ad_14",
+      "ad_146",
+      "ad_15",
+      "ad_16",
+      "ad_17",
+      "ad_192",
+      "ad_193",
+      "case_377",
+      "delivery_2215",
+      "delivery_2216",
+      "delivery_2217",
+      "outcome-report_4655",
+      "outcome-report_4657",
+      "outcome-report_4659",
+      "scope_1266",
+      "scope_1267",
+      "secondary-report_2245",
+      "secondary-report_2246",
+      "secondary-report_2247"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "spend_usd": 1414.72,
+        "qualifying_outcomes": 256,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "spend_usd": 1414.72,
+        "qualifying_outcomes": 320,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1267"
+        },
+        "spend_usd": 1666.08,
+        "qualifying_outcomes": 480,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "breakfast bundle offer and callout",
+        "reference": "ad_17",
+        "proposed_change": "Introduce a clear breakfast and beverage bundle hook inspired by Dunkin's $6 meal deal structure to anchor price value right at the opening.",
+        "reason": "Dunkin's peer creative (ad_17) effectively uses bundled meal pricing to drive clear engagement targets and immediate intent.",
+        "source_id": "ad_17"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard Starbucks Rewards scheduled pickup video (ad_13)",
+          "B: Dunkin-inspired bundle value proposition creative"
+        ],
+        "varied": [
+          "Value framing and breakfast bundle offer structure"
+        ],
+        "held_fixed": [
+          "Seattle audience (scope_1266)",
+          "Placement channel and budgeting"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "If arm B achieves a cost per first fulfilled order below $4.00, roll out the bundle format."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_377",
+        "detail": "Campaign request specifies evaluating Dunkin for engagement targets and client spend for first fulfilled orders."
+      },
+      {
+        "source_id": "scope_1266",
+        "detail": "Seattle scope is eligible and targeted for the campaign budget."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Baseline allocation fully assigned to ad_13 in Seattle with proven primary performance."
+      },
+      {
+        "source_id": "ad_17",
+        "detail": "Dunkin peer creative serving as inspiration for bundle pricing structure."
+      }
+    ],
+    "rationale": "Allocated the entire $130 budget to ad_13 in Seattle (scope_1266) as it successfully meets primary efficiency and secondary limit requirements. Boston (scope_1267) remains ineligible per campaign constraints. A proposed test draws inspiration from Dunkin's bundle strategy (ad_17) to establish future engagement benchmarks."
+  }
+}

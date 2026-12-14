@@ -1,0 +1,210 @@
+{
+  "case_id": "case_539",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "timestamp": "2026-12-12T19:35:17.367835+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 14791,
+  "output_tokens": 2259,
+  "total_tokens": 17050,
+  "latency_ms": 6294.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6825,
+      "output_tokens": 1255,
+      "latency_ms": 3707.5,
+      "validation_errors": [
+        "comparisons_json[1] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 7966,
+      "output_tokens": 1004,
+      "latency_ms": 2586.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_539",
+      "ad_01",
+      "ad_02",
+      "ad_03",
+      "ad_04",
+      "ad_05",
+      "ad_143",
+      "ad_144",
+      "ad_212",
+      "ad_213",
+      "case_539",
+      "delivery_523",
+      "delivery_524",
+      "delivery_525",
+      "outcome-report_1102",
+      "outcome-report_1104",
+      "outcome-report_1106",
+      "scope_127",
+      "scope_128",
+      "secondary-report_612",
+      "secondary-report_613",
+      "secondary-report_614"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_143",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "spend_usd": 668.01,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_143",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "spend_usd": 668.01,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 11.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_128"
+        },
+        "spend_usd": 567.84,
+        "qualifying_outcomes": 217,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_144",
+        "element": "CTA",
+        "reference": "Learn More",
+        "proposed_change": "Change CTA to 'See Details'",
+        "reason": "Testing if a more specific CTA improves conversion quality or click-through intent for the high-performing ad variant.",
+        "source_id": "ad_144"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_539",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "media asset",
+          "CTA"
+        ],
+        "finding": "Adding the instructional opening line 'Check your dresser model before requesting the free anchoring kit' reduced cost per outcome by over 50%."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_143 (Learn More)",
+          "B: ad_144 (See Details)"
+        ],
+        "varied": [
+          "CTA label"
+        ],
+        "held_fixed": [
+          "ad copy",
+          "media asset",
+          "audience"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "If budget becomes available, test CTA specificity to see if it further reduces rejection rates."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_539",
+        "detail": "The treatment (ad_143) outperformed the control (ad_01) by adding a pre-qualification instruction to the copy."
+      },
+      {
+        "source_id": "scope_127",
+        "detail": "Eligible scope for NYC targeting."
+      }
+    ],
+    "rationale": "The campaign successfully improved performance by adding a pre-qualification instruction to the ad copy, which significantly lowered the cost per outcome. We are allocating the full budget to the winning variant (ad_143) in the eligible scope. Future testing of CTA labels is proposed to further optimize conversion quality."
+  }
+}

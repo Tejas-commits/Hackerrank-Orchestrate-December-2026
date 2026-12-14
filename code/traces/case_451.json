@@ -1,0 +1,187 @@
+{
+  "case_id": "case_451",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "timestamp": "2026-12-12T19:29:05.704873+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 19149,
+  "output_tokens": 2325,
+  "total_tokens": 21474,
+  "latency_ms": 8648.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9031,
+      "output_tokens": 1168,
+      "latency_ms": 4291.9,
+      "validation_errors": [
+        "comparisons_json[0] fits_budget=False should be True (avail=0.0, cost=0.0)."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 10118,
+      "output_tokens": 1157,
+      "latency_ms": 4356.6,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_159",
+      "ad_50",
+      "ad_51",
+      "ad_52",
+      "ad_53",
+      "case_451",
+      "delivery_2256",
+      "delivery_2257",
+      "delivery_2258",
+      "outcome-report_4741",
+      "outcome-report_4743",
+      "outcome-report_4745",
+      "scope_1294",
+      "scope_1295",
+      "secondary-report_2281",
+      "secondary-report_2282",
+      "secondary-report_2283"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "spend_usd": 719.12,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "net_value",
+          "value": 1568.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "spend_usd": 719.12,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "net_value",
+          "value": 1568.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_53",
+        "scope": {
+          "scope_id": "scope_1295"
+        },
+        "spend_usd": 794.32,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "net_value",
+          "value": 2741.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "element": "video opening",
+        "reference": "00:00–00:02",
+        "proposed_change": "Add a text overlay: 'Order by [Date] for guaranteed holiday delivery'.",
+        "reason": "Adding a delivery promise callout addresses late gift shopper anxiety and leverages the high performance of the Country Home creative.",
+        "source_id": "ad_51"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_51 (Country Home)",
+          "B: ad_51 with delivery promise overlay"
+        ],
+        "varied": [
+          "on-screen text overlay"
+        ],
+        "held_fixed": [
+          "ad copy",
+          "targeting",
+          "placement"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "decision_rule": "Test if delivery promise reduces late gift delivery rate while maintaining net value."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1294",
+        "detail": "Eligible scope for Northeast tablet users."
+      },
+      {
+        "source_id": "delivery_2257",
+        "detail": "Performance data for ad_51 showing lower late delivery rate (4.92%) compared to ad_50."
+      }
+    ],
+    "rationale": "Ad_51 is the optimal choice for the Northeast scope due to its superior late gift delivery rate (4.92%) compared to ad_50. I have allocated the full budget to ad_51 and proposed a creative test to add a delivery promise overlay to further mitigate late-shopper risk."
+  }
+}

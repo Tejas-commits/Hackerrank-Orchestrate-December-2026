@@ -1,0 +1,159 @@
+{
+  "case_id": "case_361",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "timestamp": "2026-12-12T19:21:17.416359+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 7711,
+  "output_tokens": 940,
+  "total_tokens": 8651,
+  "latency_ms": 2432.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7711,
+      "output_tokens": 940,
+      "latency_ms": 2432.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_171",
+      "ad_172",
+      "ad_189",
+      "ad_190",
+      "ad_216",
+      "ad_217",
+      "ad_85",
+      "ad_86",
+      "ad_87",
+      "ad_88",
+      "ad_89",
+      "ad_90",
+      "ad_91",
+      "case_361",
+      "delivery_1095",
+      "delivery_1096",
+      "delivery_1097",
+      "outcome-report_2276",
+      "outcome-report_2278",
+      "outcome-report_2280",
+      "scope_513",
+      "scope_514",
+      "secondary-report_1164",
+      "secondary-report_1165",
+      "secondary-report_1166"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_513"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_513"
+        },
+        "spend_usd": 708.62,
+        "qualifying_outcomes": 187,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_513"
+        },
+        "spend_usd": 708.62,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_514"
+        },
+        "spend_usd": 885.72,
+        "qualifying_outcomes": 253,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_361",
+        "detail": "Client is optimizing for first paid delivered eligible app orders within scope_513, capping the delivery failure rate at 10%."
+      },
+      {
+        "source_id": "scope_513",
+        "detail": "Eligible scope in Hyderabad with max spend USD 120.0."
+      },
+      {
+        "source_id": "scope_514",
+        "detail": "Ineligible scope in Pune (eligible = false, max allocatable spend = 0)."
+      }
+    ],
+    "rationale": "Ad variant ad_85 in scope_513 achieves the superior cost per outcome ($3.79 vs $5.37 for ad_86) while fully satisfying the secondary delivery failure rate limit of 10%. Scope_514 is ineligible for allocation. Therefore, the entire $120 budget is allocated to ad_85 in scope_513."
+  }
+}

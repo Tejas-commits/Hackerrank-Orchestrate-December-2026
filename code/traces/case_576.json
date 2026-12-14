@@ -1,0 +1,164 @@
+{
+  "case_id": "case_576",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-08",
+  "timestamp": "2026-12-12T19:39:04.206950+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 8390,
+  "output_tokens": 1741,
+  "total_tokens": 10131,
+  "latency_ms": 6181.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3749,
+      "output_tokens": 885,
+      "latency_ms": 3005.4,
+      "validation_errors": [
+        "comparisons_json proposes a creative/copy/framing/opening test, so creative_recommendations_json must not be empty; include the concrete creative/copy recommendation with exact reference."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4641,
+      "output_tokens": 856,
+      "latency_ms": 3176.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_453",
+      "ad-limit_455",
+      "ad_162",
+      "ad_163",
+      "ad_58",
+      "ad_59",
+      "ad_60",
+      "ad_61",
+      "ad_62",
+      "case_576",
+      "delivery_1880",
+      "delivery_1881",
+      "outcome-report_3953",
+      "outcome-report_3955",
+      "scope_1031",
+      "scope_1032",
+      "secondary-report_1949",
+      "secondary-report_1950"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1032"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1031"
+        },
+        "spend_usd": 465.85,
+        "qualifying_outcomes": 95,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1032"
+        },
+        "spend_usd": 465.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_62",
+        "element": "ad_copy",
+        "reference": "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels.",
+        "proposed_change": "Test simplified value proposition focusing on the 'check' action to improve conversion.",
+        "reason": "Current ad_61 copy is performing at 7.17 USD per outcome; ad_62 offers a more direct benefit statement.",
+        "source_id": "ad_62"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_61 (current copy)",
+          "B: ad_62 (simplified value proposition)"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "scope_1032",
+          "cta"
+        ],
+        "estimated_cost_usd": 68,
+        "available_for_test_usd": 68,
+        "fits_budget": true,
+        "decision_rule": "If B reduces cost_per_outcome below 7.17 USD while maintaining failure rate < 12%, adopt for US Pacific."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_453",
+        "detail": "Scope 1031 is restricted to 0 USD until 2026-04-12."
+      },
+      {
+        "source_id": "ad-limit_455",
+        "detail": "Scope 1032 has 67 USD approved capacity."
+      }
+    ],
+    "rationale": "Scope 1031 is currently ineligible for spend due to operational limits, so all baseline allocation is directed to the approved capacity in Scope 1032. I have proposed an A/B test comparing the current ad_61 copy against ad_62 to optimize the cost per outcome in the Pacific region, utilizing the remaining unallocated budget."
+  }
+}

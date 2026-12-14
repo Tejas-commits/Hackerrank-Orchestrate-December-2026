@@ -1,0 +1,184 @@
+{
+  "case_id": "case_222",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "timestamp": "2026-12-12T19:14:11.154546+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 9458,
+  "output_tokens": 1286,
+  "total_tokens": 10744,
+  "latency_ms": 3023.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9458,
+      "output_tokens": 1286,
+      "latency_ms": 3023.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_222",
+      "ad_159",
+      "ad_50",
+      "ad_51",
+      "ad_52",
+      "ad_53",
+      "case_222",
+      "delivery_590",
+      "delivery_591",
+      "delivery_592",
+      "outcome-report_1236",
+      "outcome-report_1238",
+      "outcome-report_1240",
+      "scope_171",
+      "scope_172",
+      "secondary-report_681",
+      "secondary-report_682",
+      "secondary-report_684"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_171"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_159",
+        "scope": {
+          "scope_id": "scope_171"
+        },
+        "spend_usd": 742.62,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "net_value",
+          "value": 2845.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_171"
+        },
+        "spend_usd": 742.62,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "net_value",
+          "value": 1441.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_172"
+        },
+        "spend_usd": 631.26,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "net_value",
+          "value": 3736.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_159",
+        "element": "ad copy opening",
+        "reference": "Check when the Cozy Cottage playset can arrive before ordering.",
+        "proposed_change": "Retain the delivery-focused opening line but defer full rollout pending confirmed secondary metric clearance.",
+        "reason": "The treatment ad_159 achieved higher net contribution and lower cost per outcome, but its late gift delivery rate status remains pending.",
+        "source_id": "ab-test_222"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_222",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy: 'Check when the Cozy Cottage playset can arrive before ordering.'"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "finding": "Arm 02 (ad_159) generated 138 qualifying outcomes at $5.38 per outcome compared to 84 outcomes at $8.84 for Arm 01 (ad_50), but its secondary late gift delivery rate is still pending verification."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_222",
+        "detail": "Client requested review of A/B report for net contribution and whether the proposed creative edit can be applied before the next flight."
+      },
+      {
+        "source_id": "ab-test_222",
+        "detail": "A/B test comparing control ad_50 and treatment ad_159 in Northeast scope_171."
+      },
+      {
+        "source_id": "scope_171",
+        "detail": "Eligible scope in Northeast with max spend USD 125.0."
+      }
+    ],
+    "rationale": "The team cannot fully apply the proposed creative edit (ad_159) in Northeast before the next flight because its late gift delivery rate secondary metric is still pending. Therefore, baseline allocation is maintained on the verified compliant control ad (ad_50) for scope_171. Once secondary delivery metrics settle, the team can review full eligibility."
+  }
+}

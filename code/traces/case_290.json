@@ -1,0 +1,129 @@
+{
+  "case_id": "case_290",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-06",
+  "timestamp": "2026-12-12T19:18:04.290009+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8040,
+  "output_tokens": 764,
+  "total_tokens": 8804,
+  "latency_ms": 2422.3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8040,
+      "output_tokens": 764,
+      "latency_ms": 2422.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_253",
+      "ad-limit_255",
+      "ad_127",
+      "ad_128",
+      "ad_129",
+      "ad_130",
+      "ad_183",
+      "ad_208",
+      "ad_209",
+      "case_290",
+      "delivery_1582",
+      "delivery_1583",
+      "outcome-report_3329",
+      "outcome-report_3331",
+      "scope_824",
+      "scope_825",
+      "secondary-report_1651",
+      "secondary-report_1652"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_825"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 80,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_824"
+        },
+        "spend_usd": 1167.48,
+        "qualifying_outcomes": 216,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_825"
+        },
+        "spend_usd": 1167.48,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_290",
+        "detail": "Case context and question regarding spend allocation for retained orders containing a featured Creme Bar before operating cutoff."
+      },
+      {
+        "source_id": "ad-limit_253",
+        "detail": "Scope 824 spend limit set to 0.0 USD due to participating retailer stock operations approval."
+      },
+      {
+        "source_id": "ad-limit_255",
+        "detail": "Scope 825 spend limit set to 80.0 USD approved backup capacity."
+      }
+    ],
+    "rationale": "Based on active ad limits and local retailer stock availability for the featured Creme Bar flavors, scope_824 (ad_127) is restricted to 0.0 USD spend due to operational stock constraints. Scope_825 (ad_128) is allocated 80.0 USD according to approved backup capacity, leaving 80.0 USD unallocated from the total 160.0 USD budget."
+  }
+}

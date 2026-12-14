@@ -1,0 +1,191 @@
+{
+  "case_id": "case_123",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "timestamp": "2026-12-12T19:09:05.056509+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6515,
+  "output_tokens": 1399,
+  "total_tokens": 7914,
+  "latency_ms": 3487.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6515,
+      "output_tokens": 1399,
+      "latency_ms": 3487.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_123",
+      "ad_101",
+      "ad_102",
+      "ad_103",
+      "ad_104",
+      "ad_105",
+      "ad_106",
+      "ad_175",
+      "ad_176",
+      "case_123",
+      "delivery_660",
+      "delivery_661",
+      "delivery_662",
+      "outcome-report_1376",
+      "outcome-report_1378",
+      "outcome-report_1380",
+      "scope_217",
+      "scope_218",
+      "secondary-report_755",
+      "secondary-report_756",
+      "secondary-report_757"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_176",
+        "scope": {
+          "scope_id": "scope_217"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_217"
+        },
+        "spend_usd": 606.06,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_176",
+        "scope": {
+          "scope_id": "scope_217"
+        },
+        "spend_usd": 606.06,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_218"
+        },
+        "spend_usd": 515.16,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_176",
+        "element": "ad copy opening and CTA",
+        "reference": "Caption opening line: \"Picking up one tiramisu tea? Check which drinks your shop has available.\" + CTA button \"Learn More\"",
+        "proposed_change": "Maintain the winning creative edit featuring the availability check opening and \"Learn More\" CTA.",
+        "reason": "Successfully lowered the cost per fulfilled paid featured-drink order from USD 7.77 (ad_102 control) to USD 3.74 (ad_176 treatment) while maintaining cancellation rates below the 8% limit.",
+        "source_id": "ab-test_123"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_123",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added opening line to existing ad copy: 'Picking up one tiramisu tea? Check which drinks your shop has available.'",
+          "CTA changed from no label to 'Learn More'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "Total arm spend"
+        ],
+        "finding": "The single creative edit in Arm B (ad_176) significantly improved performance, reducing cost per fulfilled featured-drink order from USD 7.77 to USD 3.74 while keeping the paid pickup cancellation rate at 7.5% (meeting the <=8% limit)."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_123",
+        "detail": "Campaign context and parameters for CHAGEE tiramisu teas."
+      },
+      {
+        "source_id": "ab-test_123",
+        "detail": "A/B test results comparing control ad_102 and treatment ad_176 in Los Angeles."
+      },
+      {
+        "source_id": "scope_217",
+        "detail": "Los Angeles scope where ad_176 is deployed."
+      },
+      {
+        "source_id": "ad_176",
+        "detail": "Winning ad variant with the specific copy edit and CTA."
+      }
+    ],
+    "rationale": "Based on the analyzed A/B test (ab-test_123), we can claim that adding the availability check opening line and 'Learn More' CTA (ad_176) successfully halved the cost per fulfilled paid featured-drink order in Los Angeles (scope_217) from USD 7.77 to USD 3.74 while satisfying the secondary cancellation limit. The entire remaining campaign budget of USD 135 is allocated to ad_176 in scope_217."
+  }
+}

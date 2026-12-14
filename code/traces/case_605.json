@@ -1,0 +1,160 @@
+{
+  "case_id": "case_605",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "timestamp": "2026-12-12T19:41:08.732699+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 6201,
+  "output_tokens": 1008,
+  "total_tokens": 7209,
+  "latency_ms": 2674.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6201,
+      "output_tokens": 1008,
+      "latency_ms": 2674.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_466",
+      "ad-limit_467",
+      "ad_166",
+      "ad_67",
+      "ad_68",
+      "ad_69",
+      "ad_70",
+      "case_605",
+      "delivery_1917",
+      "delivery_1918",
+      "delivery_1919",
+      "outcome-report_4030",
+      "outcome-report_4032",
+      "outcome-report_4034",
+      "scope_1053",
+      "scope_1054",
+      "secondary-report_1986",
+      "secondary-report_1987",
+      "secondary-report_1988"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1053"
+        },
+        "allocation_usd": 72
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1054"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 38,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1053"
+        },
+        "spend_usd": 1060.36,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1053"
+        },
+        "spend_usd": 1060.36,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1054"
+        },
+        "spend_usd": 1126.58,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_605",
+        "detail": "Performance data indicates ad_68 significantly outperforms ad_67 in cost per fulfilled multipack order."
+      },
+      {
+        "source_id": "outcome-report_4032",
+        "detail": "Confirmed 224 fulfilled outcomes for ad_68 in scope_1053."
+      },
+      {
+        "source_id": "outcome-report_4034",
+        "detail": "Confirmed 98 fulfilled outcomes for ad_68 in scope_1054."
+      }
+    ],
+    "rationale": "Ad_68 is the clear performer for fulfilled multipack orders, achieving a lower cost per outcome compared to ad_67 while remaining well within the 8% cancellation rate limit. We are maintaining the baseline allocations for ad_68 in both Greater London and the West Midlands to maximize fulfillment before the holiday deadline. The remaining budget is held to ensure we do not exceed scope-specific spend caps."
+  }
+}

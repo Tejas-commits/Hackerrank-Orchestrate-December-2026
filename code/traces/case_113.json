@@ -1,0 +1,196 @@
+{
+  "case_id": "case_113",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "timestamp": "2026-12-12T19:08:10.990089+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 3990,
+  "output_tokens": 1414,
+  "total_tokens": 5404,
+  "latency_ms": 3675.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 3990,
+      "output_tokens": 1414,
+      "latency_ms": 3675.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_46",
+      "ad_162",
+      "ad_163",
+      "ad_58",
+      "ad_59",
+      "ad_60",
+      "ad_61",
+      "ad_62",
+      "case_113",
+      "delivery_786",
+      "delivery_787",
+      "delivery_788",
+      "outcome-report_1571",
+      "outcome-report_1573",
+      "outcome-report_1575",
+      "scope_311",
+      "scope_312",
+      "secondary-report_855",
+      "secondary-report_856",
+      "secondary-report_857"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_311"
+        },
+        "allocation_usd": 45
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_312"
+        },
+        "allocation_usd": 64
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_311"
+        },
+        "spend_usd": 109,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_311"
+        },
+        "spend_usd": 109,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 14.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_312"
+        },
+        "spend_usd": 109,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "element": "ad_copy",
+        "reference": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+        "proposed_change": "Refine the checklist and preview copy to emphasize simultaneous channel destination confirmation.",
+        "reason": "Ad_61 achieves a lower cost per outcome but currently exceeds the 12% secondary failure rate limit in US Eastern; a copy refinement can help reduce the publication failure rate while maintaining conversion efficiency.",
+        "source_id": "secondary-report_856"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_58 (Schedule a test post / Open on the calendar)",
+          "B: ad_61 (Schedule a test post / Open on the scheduled post preview / Scheduling checklist)"
+        ],
+        "varied": [
+          "ad_copy messaging and inclusion of scheduling checklist"
+        ],
+        "held_fixed": [
+          "target audience",
+          "geographic scope",
+          "CTA"
+        ],
+        "estimated_cost_usd": 48,
+        "available_for_test_usd": 65,
+        "fits_budget": true,
+        "decision_rule": "Switch rollout preference or validate copy adjustment if arm B achieves a two_channel_publication_failure_rate <= 12% while maintaining superior cost per outcome.",
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_46",
+        "detail": "Signed placement clearance caps US Eastern ad_58 allocation at $45."
+      },
+      {
+        "source_id": "scope_311",
+        "detail": "US Eastern scope max spend cap is $101."
+      },
+      {
+        "source_id": "scope_312",
+        "detail": "US Pacific scope max spend cap is $64."
+      },
+      {
+        "source_id": "secondary-report_856",
+        "detail": "Ad_61 in US Eastern exceeds the secondary failure rate limit of 12% with 14.75% failure rate."
+      }
+    ],
+    "rationale": "Allocations fund approved rollout placements in US Eastern (ad_58 up to $45 cap) and US Pacific (ad_61 up to $64 cap), fully respecting active ad limits and scope spend caps. The remaining $65 unallocated budget fully supports the proposed $48 text-only A/B test in US Eastern (meeting the $24 per arm minimum and budget criteria). Creative recommendations target the copy adjustment for ad_61 to address its secondary failure rate violation while leveraging its stronger cost-per-outcome performance."
+  }
+}

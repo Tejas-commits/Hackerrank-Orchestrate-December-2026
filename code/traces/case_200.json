@@ -1,0 +1,176 @@
+{
+  "case_id": "case_200",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "timestamp": "2026-12-12T19:13:11.609869+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 9125,
+  "output_tokens": 1167,
+  "total_tokens": 10292,
+  "latency_ms": 2875.1,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 9125,
+      "output_tokens": 1167,
+      "latency_ms": 2875.1,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_200",
+      "ad_170",
+      "ad_220",
+      "ad_221",
+      "ad_81",
+      "ad_82",
+      "ad_83",
+      "ad_84",
+      "case_200",
+      "delivery_634",
+      "delivery_635",
+      "delivery_636",
+      "outcome-report_1324",
+      "outcome-report_1326",
+      "outcome-report_1328",
+      "scope_200",
+      "scope_201",
+      "secondary-report_727",
+      "secondary-report_728",
+      "secondary-report_730"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_200"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_170",
+        "scope": {
+          "scope_id": "scope_200"
+        },
+        "spend_usd": 790.32,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_200"
+        },
+        "spend_usd": 790.32,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_201"
+        },
+        "spend_usd": 671.82,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_200",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy opening line"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Arm A (ad_81) achieved a confirmed cost per outcome of USD 10.13 with a confirmed substitution rate of 8.85% (meeting the limit). Arm B (ad_170) achieved a lower cost per outcome of USD 5.99, but its secondary substitution rate metric remains pending as of the decision deadline."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_200",
+        "detail": "Review A/B report for fulfilled first grocery orders in Atlanta before the decision deadline of 2026-07-08."
+      },
+      {
+        "source_id": "ab-test_200",
+        "detail": "A/B test comparing control ad_81 against treatment ad_170 in Atlanta."
+      },
+      {
+        "source_id": "scope_200",
+        "detail": "Atlanta campaign scope on Instagram feed for new Amazon Grocery customers."
+      }
+    ],
+    "rationale": "Although the proposed creative edit (ad_170) achieved a lower primary cost per outcome of USD 5.99 compared to the control ad_81 at USD 10.13, its secondary substitution rate remains pending as of the 2026-07-04 as-of date. Because the campaign brief requires orders from the comparison window to settle and decision metrics must verify all limits, allocation remains on the proven baseline variant ad_81 until substitution data is fully confirmed."
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "case_id": "case_326",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "timestamp": "2026-12-12T19:20:04.444241+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 3869,
+  "output_tokens": 1090,
+  "total_tokens": 4959,
+  "latency_ms": 2923.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 3869,
+      "output_tokens": 1090,
+      "latency_ms": 2923.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_162",
+      "ad_163",
+      "ad_58",
+      "ad_59",
+      "ad_60",
+      "ad_61",
+      "ad_62",
+      "case_326",
+      "delivery_2181",
+      "delivery_2182",
+      "delivery_2183",
+      "outcome-report_4582",
+      "outcome-report_4584",
+      "outcome-report_4586",
+      "scope_1240",
+      "scope_1241",
+      "secondary-report_2218",
+      "secondary-report_2219",
+      "secondary-report_2220"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "spend_usd": 216.54,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "spend_usd": 216.54,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_59",
+        "scope": {
+          "scope_id": "scope_1241"
+        },
+        "spend_usd": 228.54,
+        "qualifying_outcomes": 63,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "element": "ad copy",
+        "reference": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+        "proposed_change": "Keep ad_61 fully funded and visible as it incorporates both the scheduled-post preview wording and the scheduling checklist required for placement approval.",
+        "reason": "Placement approval requires the shipped creative to use scheduled-post preview wording with the checklist, making ad_61 the compliant and superior performing choice over ad_58.",
+        "source_id": "case_326"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_326",
+        "detail": "Placement approval requires the shipped creative to use scheduled-post preview wording with checklist."
+      },
+      {
+        "source_id": "scope_1240",
+        "detail": "Active and eligible scope for US Eastern region."
+      },
+      {
+        "source_id": "ad_61",
+        "detail": "Ad variant featuring scheduled post preview wording and scheduling checklist, meeting all placement criteria and secondary publication failure rate limits."
+      }
+    ],
+    "rationale": "Under the placement review criteria requiring scheduled-post preview wording and a scheduling checklist, ad_61 is funded for scope_1240 instead of ad_58. Ad_61 achieves the same primary cost per outcome of $4.81 while delivering a lower two-channel publication failure rate of 8.2%. The entire USD 135 budget is allocated to ad_61 within the eligible US Eastern scope."
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "case_id": "case_565",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "timestamp": "2026-12-12T19:37:15.065050+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 5422,
+  "output_tokens": 1056,
+  "total_tokens": 6478,
+  "latency_ms": 2866.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5422,
+      "output_tokens": 1056,
+      "latency_ms": 2866.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 4,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_565",
+      "ad_131",
+      "ad_132",
+      "ad_133",
+      "ad_134",
+      "ad_184",
+      "case_565",
+      "delivery_693",
+      "delivery_694",
+      "delivery_695",
+      "delivery_696",
+      "outcome-report_1442",
+      "outcome-report_1444",
+      "outcome-report_1446",
+      "outcome-report_1448",
+      "scope_239",
+      "scope_240",
+      "secondary-report_791",
+      "secondary-report_792",
+      "secondary-report_793",
+      "secondary-report_794"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_239"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_240"
+        },
+        "spend_usd": 510.45,
+        "qualifying_outcomes": 135,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_565",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption text"
+        ],
+        "held_fixed": [
+          "media",
+          "CTA",
+          "market",
+          "channel"
+        ],
+        "finding": "Ad 184 (arm_02) significantly outperformed ad 131 (arm_01) with a cost per outcome of 5.6 USD vs 11.2 USD, while maintaining a lower failure rate."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_565",
+        "detail": "Comparison between ad_131 and ad_184 in scope_239."
+      },
+      {
+        "source_id": "scope_239",
+        "detail": "Eligible scope for Texas B2B marketers."
+      }
+    ],
+    "rationale": "Ad 184 is the clear winner for the Texas scope, delivering a 50% reduction in cost per outcome compared to the incumbent ad 131. Given the performance data and the eligibility constraints, the full budget is allocated to ad 184 to maximize verified sandbox campaign publications. No further testing is proposed at this time as the current variant meets all performance and secondary failure rate limits."
+  }
+}

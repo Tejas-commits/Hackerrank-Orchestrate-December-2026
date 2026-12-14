@@ -1,0 +1,156 @@
+{
+  "case_id": "case_54",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "timestamp": "2026-12-12T19:05:09.831238+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 10883,
+  "output_tokens": 935,
+  "total_tokens": 11818,
+  "latency_ms": 2702.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10883,
+      "output_tokens": 935,
+      "latency_ms": 2702.7,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_713",
+      "ad-limit_715",
+      "ad_156",
+      "ad_194",
+      "ad_195",
+      "ad_41",
+      "ad_42",
+      "ad_43",
+      "ad_44",
+      "ad_45",
+      "case_54",
+      "delivery_825",
+      "delivery_826",
+      "delivery_827",
+      "outcome-report_1653",
+      "outcome-report_1654",
+      "outcome-report_1656",
+      "scope_336",
+      "scope_337",
+      "secondary-report_894",
+      "secondary-report_895",
+      "secondary-report_896"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 108,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 156,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_337"
+        },
+        "spend_usd": 1453.08,
+        "qualifying_outcomes": 288,
+        "primary": {
+          "name": "confirmed_outcomes",
+          "value": 288,
+          "unit": "outcomes",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_54",
+        "detail": "Client instruction to fund exactly one California Fold8 switcher booking block under the return-window ceiling."
+      },
+      {
+        "source_id": "ad-limit_713",
+        "detail": "Signed indivisible booking for ad_41 in scope_336 totaling $150."
+      },
+      {
+        "source_id": "scope_336",
+        "detail": "Eligible California YouTube scope for the campaign."
+      }
+    ],
+    "rationale": "Following the client's instructions and signed booking constraints, we allocated the $150 block for ad_41 in scope_336 which fully meets the return rate ceiling of 10% with a confirmed 7.63% return rate. The remaining $10 of the $160 budget is kept as unallocated budget. Both eligible options satisfied secondary return rate limits."
+  }
+}

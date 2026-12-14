@@ -1,0 +1,160 @@
+{
+  "case_id": "case_59",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "timestamp": "2026-12-12T19:05:12.841794+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6335,
+  "output_tokens": 1099,
+  "total_tokens": 7434,
+  "latency_ms": 2801.4,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6335,
+      "output_tokens": 1099,
+      "latency_ms": 2801.4,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_737",
+      "ad-limit_739",
+      "ad_101",
+      "ad_102",
+      "ad_103",
+      "ad_104",
+      "ad_105",
+      "ad_106",
+      "ad_175",
+      "ad_176",
+      "case_59",
+      "delivery_831",
+      "delivery_832",
+      "delivery_833",
+      "outcome-report_1666",
+      "outcome-report_1668",
+      "outcome-report_1671",
+      "scope_340",
+      "scope_341",
+      "secondary-report_900",
+      "secondary-report_901",
+      "secondary-report_902"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "spend_usd": 1024.2,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "spend_usd": 1024.2,
+        "qualifying_outcomes": 220,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_341"
+        },
+        "spend_usd": 1024.2,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_59",
+        "detail": "CHAGEE Los Angeles pickup placement evaluation using signed contribution terms and reservation prices."
+      },
+      {
+        "source_id": "ad-limit_737",
+        "detail": "Signed account finance terms for ad_101: $9.20 contribution per qualifying order for the $135 booking."
+      },
+      {
+        "source_id": "ad-limit_739",
+        "detail": "Signed account finance terms for ad_102: $6.30 contribution per qualifying order for the $135 booking."
+      },
+      {
+        "source_id": "scope_340",
+        "detail": "Eligible Los Angeles scope for campaign_22."
+      }
+    ],
+    "rationale": "For ad_101, projected outcomes = floor(135 * (160 / 1024.2)) = 21, net contribution = 21 * (9.20 - 0.55) - 135 = 46.65 USD. For ad_102, projected outcomes = floor(135 * (220 / 1024.2)) = 28, net contribution = 28 * (6.30 - 0.55) - 135 = 26.00 USD. Both options yield positive net value and meet the secondary cancellation rate limit of <=8.0% (ad_101 at 6.19% and ad_102 at 5.88%), but ad_101 delivers the better economic booking and is fully funded with the $135 budget."
+  }
+}

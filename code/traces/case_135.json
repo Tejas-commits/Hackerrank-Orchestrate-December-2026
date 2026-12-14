@@ -1,0 +1,169 @@
+{
+  "case_id": "case_135",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "timestamp": "2026-12-12T19:10:03.620562+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 8606,
+  "output_tokens": 1907,
+  "total_tokens": 10513,
+  "latency_ms": 5084.7,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 3816,
+      "output_tokens": 930,
+      "latency_ms": 2531.4,
+      "validation_errors": [
+        "decision_metrics ('ad_58', 'scope_385') secondary.status=None, expected 'confirmed'.",
+        "decision_metrics ('ad_58', 'scope_385') secondary.meets_limit=None, expected True.",
+        "decision_metrics ('ad_58', 'scope_385') secondary.value=None, expected 9.82."
+      ]
+    },
+    {
+      "attempt": 2,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 4790,
+      "output_tokens": 977,
+      "latency_ms": 2553.3,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad_162",
+      "ad_163",
+      "ad_58",
+      "ad_59",
+      "ad_60",
+      "ad_61",
+      "ad_62",
+      "case_135",
+      "delivery_898",
+      "delivery_899",
+      "delivery_900",
+      "outcome-report_1825",
+      "outcome-report_1826",
+      "outcome-report_1828",
+      "scope_384",
+      "scope_385",
+      "secondary-report_967",
+      "secondary-report_968",
+      "secondary-report_969"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_384"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_384"
+        },
+        "spend_usd": 388.88,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_384"
+        },
+        "spend_usd": 388.88,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_385"
+        },
+        "spend_usd": 388.88,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_135",
+        "detail": "Client asks why announcements scheduled and final result disagree, and where the next $135 should go."
+      },
+      {
+        "source_id": "delivery_898",
+        "detail": "Funnel diagnostics for ad_58 showing announcement_scheduled event count."
+      },
+      {
+        "source_id": "delivery_899",
+        "detail": "Funnel diagnostics for ad_61 showing announcement_scheduled event count."
+      },
+      {
+        "source_id": "scope_384",
+        "detail": "Eligible scope in US Eastern for Fanout composer setup prompt."
+      }
+    ],
+    "rationale": "The discrepancy between scheduled announcements and final outcomes occurs because scheduling happens earlier in the funnel, whereas a qualifying outcome only counts once a workspace confirms its first announcement live on both assigned channels. Ad variant ad_61 under scope_384 achieves the superior cost per qualifying outcome ($5.72) while satisfying the secondary limit. Consequently, the next $135 should be allocated entirely to ad_61."
+  }
+}

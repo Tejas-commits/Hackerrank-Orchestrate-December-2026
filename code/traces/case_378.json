@@ -1,0 +1,191 @@
+{
+  "case_id": "case_378",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "timestamp": "2026-12-12T19:22:14.390912+00:00",
+  "models_used": [
+    "gemini-3.5-flash-lite"
+  ],
+  "input_tokens": 6536,
+  "output_tokens": 1377,
+  "total_tokens": 7913,
+  "latency_ms": 3433.0,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6536,
+      "output_tokens": 1377,
+      "latency_ms": 3433.0,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 0,
+    "ab_tests_count": 1,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ab-test_378",
+      "ad_101",
+      "ad_102",
+      "ad_103",
+      "ad_104",
+      "ad_105",
+      "ad_106",
+      "ad_175",
+      "ad_176",
+      "case_378",
+      "delivery_657",
+      "delivery_658",
+      "delivery_659",
+      "outcome-report_1370",
+      "outcome-report_1372",
+      "outcome-report_1374",
+      "scope_215",
+      "scope_216",
+      "secondary-report_752",
+      "secondary-report_753",
+      "secondary-report_754"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_175",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "spend_usd": 637.14,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_175",
+        "scope": {
+          "scope_id": "scope_215"
+        },
+        "spend_usd": 637.14,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_216"
+        },
+        "spend_usd": 541.56,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_175",
+        "element": "caption opening line",
+        "reference": "Picking up one tiramisu tea? Check which drinks your shop has available.",
+        "proposed_change": "Maintain the intake availability hook 'Picking up one tiramisu tea? Check which drinks your shop has available.'",
+        "reason": "Adding this intake availability question to the caption significantly improved conversion efficiency, lowering the cost per fulfilled paid featured-drink order from USD 8.17 to USD 3.93 while keeping the cancellation rate below the 8% limit.",
+        "source_id": "ab-test_378"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_378",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Added an opening line to the existing ad copy asking about shop availability: 'Picking up one tiramisu tea? Check which drinks your shop has available.'"
+        ],
+        "held_fixed": [
+          "Audience eligibility",
+          "Platform and placement",
+          "Delivery dates",
+          "Media asset",
+          "Offer",
+          "Original body copy",
+          "CTA label",
+          "Total arm spend"
+        ],
+        "finding": "Adding the opening availability prompt reduced cost per fulfilled paid featured-drink order from USD 8.17 to USD 3.93, while maintaining a compliant paid pickup cancellation rate of 7.41%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_378",
+        "detail": "Campaign context regarding the creative edit evaluation for fulfilled paid featured-drink orders."
+      },
+      {
+        "source_id": "ab-test_378",
+        "detail": "A/B test comparing control ad_102 and treatment ad_175 demonstrating performance improvement from the caption edit."
+      },
+      {
+        "source_id": "scope_215",
+        "detail": "Los Angeles eligible scope for allocating the campaign budget."
+      },
+      {
+        "source_id": "ad_175",
+        "detail": "Winning treatment variant featuring the availability caption edit."
+      }
+    ],
+    "rationale": "We can claim that adding the intake availability question 'Picking up one tiramisu tea? Check which drinks your shop has available.' to the caption successfully improved performance, cutting the cost per fulfilled paid featured-drink order from USD 8.17 to USD 3.93 in Los Angeles while keeping cancellations within the 8% limit. This edit can be safely repeated across other active regional scopes where the creative is eligible. The entire USD 135 budget is allocated to the winning treatment ad_175 in scope_215."
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "case_id": "case_375",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "timestamp": "2026-12-12T19:22:16.900130+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 11084,
+  "output_tokens": 1114,
+  "total_tokens": 12198,
+  "latency_ms": 6959.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 11084,
+      "output_tokens": 1114,
+      "latency_ms": 6959.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 2,
+    "active_ad_limits_count": 2,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_554",
+      "ad-limit_555",
+      "ad_113",
+      "ad_114",
+      "ad_115",
+      "ad_116",
+      "ad_179",
+      "ad_180",
+      "ad_198",
+      "ad_199",
+      "case_375",
+      "delivery_2420",
+      "delivery_2421",
+      "outcome-report_5076",
+      "outcome-report_5078",
+      "scope_1415",
+      "scope_1416",
+      "secondary-report_2431",
+      "secondary-report_2432"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1415"
+        },
+        "allocation_usd": 82
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1416"
+        },
+        "allocation_usd": 63
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1415"
+        },
+        "spend_usd": 664.2,
+        "qualifying_outcomes": 102,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1416"
+        },
+        "spend_usd": 664.2,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "element": "workflow check callout",
+        "reference": "00:01–00:05",
+        "proposed_change": "Insert a visual overlay or voiceover prompt explicitly stating 'Check your workflow here' during the product demo phase.",
+        "reason": "To address the draft creative question regarding when the workflow check should appear, ensuring users verify the workflow before the final publish step.",
+        "source_id": "case_375"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad flow (no explicit workflow check prompt)",
+          "B: Modified ad flow (explicit workflow check prompt at 00:01)"
+        ],
+        "varied": [
+          "workflow check timing"
+        ],
+        "held_fixed": [
+          "creative assets",
+          "targeting",
+          "CTA"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "decision_rule": "Compare cost_per_outcome and post_publish_verification_failure_rate between arms to determine if early workflow prompting reduces verification failures."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_375",
+        "detail": "Client request regarding budget allocation and workflow check timing."
+      },
+      {
+        "source_id": "ad-limit_554",
+        "detail": "Current spend clearance for scope_1415."
+      },
+      {
+        "source_id": "ad-limit_555",
+        "detail": "Current spend clearance for scope_1416."
+      }
+    ],
+    "rationale": "The remaining $145 budget is fully allocated to the current high-performing placements (ad_113 and ad_114) based on their respective spend caps of $82 and $63. A creative test is proposed to address the workflow check timing, but it cannot be funded until the next budget cycle as current unallocated funds are $0. The recommendation focuses on integrating the workflow check prompt early in the video demo to improve verification rates."
+  }
+}

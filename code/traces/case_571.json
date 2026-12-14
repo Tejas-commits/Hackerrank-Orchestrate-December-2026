@@ -1,0 +1,181 @@
+{
+  "case_id": "case_571",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "timestamp": "2026-12-12T19:37:23.143876+00:00",
+  "models_used": [
+    "gemini-3.1-flash-lite"
+  ],
+  "input_tokens": 9082,
+  "output_tokens": 968,
+  "total_tokens": 10050,
+  "latency_ms": 2911.5,
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 9082,
+      "output_tokens": 968,
+      "latency_ms": 2911.5,
+      "validation_errors": []
+    }
+  ],
+  "fallback_used": false,
+  "final_validation_errors": [],
+  "evidence_summary": {
+    "scopes_count": 2,
+    "deliveries_count": 3,
+    "active_ad_limits_count": 1,
+    "ab_tests_count": 0,
+    "video_segments_count": 0,
+    "valid_source_ids": [
+      "ad-limit_123",
+      "ad_147",
+      "ad_148",
+      "ad_18",
+      "ad_19",
+      "ad_20",
+      "ad_21",
+      "ad_22",
+      "ad_23",
+      "case_571",
+      "delivery_1272",
+      "delivery_1273",
+      "delivery_1274",
+      "outcome-report_2672",
+      "outcome-report_2674",
+      "outcome-report_2676",
+      "scope_628",
+      "scope_629",
+      "secondary-report_1341",
+      "secondary-report_1342",
+      "secondary-report_1343"
+    ]
+  },
+  "final_plan": {
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_628"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_628"
+        },
+        "spend_usd": 444.6,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_628"
+        },
+        "spend_usd": 528,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_629"
+        },
+        "spend_usd": 222.3,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 18.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "video opening",
+        "reference": "00:00–00:01",
+        "proposed_change": "Replace the static booth reveal with a high-energy 'Secret Santa' animation sequence.",
+        "reason": "The current ad_21 has zero confirmed outcomes in scope_628; a more engaging hook is required to drive initial interest and conversion.",
+        "source_id": "ad_21"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current ad_21 (Control)",
+          "B: Revised ad_21 with new opening animation"
+        ],
+        "varied": [
+          "video opening"
+        ],
+        "held_fixed": [
+          "ad_copy",
+          "cta",
+          "target audience"
+        ],
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 68,
+        "fits_budget": true,
+        "decision_rule": "If arm B achieves a positive cost_per_outcome within 48 hours, replace ad_21 with the new variant."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_571",
+        "detail": "Client request regarding disappointing launch for ad_21."
+      },
+      {
+        "source_id": "ad-limit_123",
+        "detail": "Current spend ceiling for ad_23 in scope_628."
+      }
+    ],
+    "rationale": "Ad_21 has failed to generate confirmed outcomes in scope_628, necessitating a creative revision. We are maintaining the baseline allocation for the high-performing ad_23 while proposing an A/B test for a revised version of ad_21 to improve engagement. The remaining budget is held to support this test and potential scaling of successful variants before the 20 December deadline."
+  }
+}
